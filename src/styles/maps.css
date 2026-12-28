@@ -1,0 +1,113 @@
+.illustrated-map-card {
+  margin: 20px 0;
+  padding: clamp(18px, 3vw, 30px);
+}
+.illustrated-map-heading {
+  display: flex;
+  margin-bottom: 14px;
+  gap: 12px;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+}
+.illustrated-map-heading h2 {
+  margin: 0;
+}
+.illustrated-map-heading .eyebrow {
+  margin-bottom: 3px;
+}
+.illustrated-map-preview {
+  display: block;
+  width: 100%;
+  max-width: 100%;
+  margin: 0;
+  padding: 0;
+  overflow: hidden;
+  background: #f5eedc;
+  border: 1px solid rgba(52, 66, 57, 0.22);
+  border-radius: 12px;
+  cursor: zoom-in;
+}
+.illustrated-map-preview:focus-visible {
+  outline: 3px solid #9d332d;
+  outline-offset: 3px;
+}
+.illustrated-map-preview picture,
+.illustrated-map-preview img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+.illustrated-map-note {
+  margin: 12px 0 0;
+  color: #344d3e;
+  line-height: 1.5;
+}
+.illustrated-map-disclaimer {
+  margin: 8px 0 0;
+  color: var(--muted-ink);
+  font-size: 0.82rem;
+  line-height: 1.5;
+}
+.trail-map-lightbox {
+  position: fixed;
+  z-index: 120;
+  inset: 0;
+  display: flex;
+  overflow-y: auto;
+  padding: max(12px, env(safe-area-inset-top)) max(12px, env(safe-area-inset-right))
+    max(12px, env(safe-area-inset-bottom)) max(12px, env(safe-area-inset-left));
+  background: rgba(7, 27, 22, 0.86);
+  -webkit-backdrop-filter: blur(8px);
+  backdrop-filter: blur(8px);
+  overscroll-behavior: contain;
+  -webkit-overflow-scrolling: touch;
+  touch-action: pan-y pinch-zoom;
+}
+.trail-map-dialog {
+  position: relative;
+  width: min(1240px, 100%);
+  max-height: calc(100vh - 24px);
+  max-height: calc(100dvh - 24px);
+  margin: auto;
+  padding: clamp(18px, 3vw, 32px);
+  overflow: auto;
+  background: #fffaf0;
+  border: 1px solid #c99a3d;
+  border-radius: 18px;
+  box-shadow: 0 30px 70px rgba(0, 0, 0, 0.3);
+  overscroll-behavior: contain;
+  -webkit-overflow-scrolling: touch;
+  touch-action: pan-x pan-y pinch-zoom;
+}
+.trail-map-dialog > .eyebrow {
+  margin-right: 44px;
+}
+.trail-map-dialog h2 {
+  margin-right: 44px;
+  font-size: clamp(1.3rem, 3vw, 2rem);
+}
+.trail-map-close {
+  position: absolute;
+  z-index: 1;
+  top: 12px;
+  right: 12px;
+  color: #174939;
+  background: #f7f1e3;
+  border-color: rgba(52, 66, 57, 0.17);
+}
+.trail-map-large {
+  overflow: hidden;
+  background: #f5eedc;
+  border: 1px solid rgba(52, 66, 57, 0.2);
+  border-radius: 11px;
+}
+.trail-map-large picture,
+.trail-map-large img {
+  display: block;
+  width: 100%;
+  height: auto;
+  max-height: 72vh;
+  object-fit: contain;
+  touch-action: pan-x pan-y pinch-zoom;
+}

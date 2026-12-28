@@ -1,0 +1,76 @@
+import { describe, it, expect } from "vite-plus/test";
+import { existsSync, readFileSync } from "node:fs";
+import { adventures, guide, parseGuide } from "./catalog";
+import { emptyBook } from "../lib/storage";
+import { progress } from "../lib/progress";
+describe("field guide", () => {
+  it("retains stable references independent of order and allows growth", () => {
+    const input = structuredClone(guide);
+    input.adventures.reverse();
+    const original = input.adventures[0];
+    input.adventures.push({ ...original, id: "another-visit" });
+    input.programs.push({
+      ...guide.programs[0],
+      id: "another-program",
+      adventure: "another-visit",
+    });
+    expect(parseGuide(input).adventures).toHaveLength(adventures.length + 1);
+    expect(adventures.filter((a) => a.kind === "Flagship").length).toBeGreaterThanOrEqual(12);
+    expect(adventures.filter((a) => a.kind === "Bonus").length).toBeGreaterThanOrEqual(5);
+  });
+  it("upgrades the earlier bonus field", () => {
+    const legacy = {
+      ...guide,
+      version: 1,
+      adventures: guide.adventures.map(({ kind, ...a }) => ({ ...a, optional: kind === "Bonus" })),
+    };
+    expect(parseGuide(legacy)).toEqual(guide);
+  });
+  it("refuses duplicates, unsupported claims, broken references and missing verification", () => {
+    for (const mutate of [
+      (g: typeof guide) => g.adventures.push(g.adventures[0]),
+      (g: typeof guide) => (g.programs[0].checked = ""),
+      (g: typeof guide) => (g.programs[0].availability = "unknown"),
+      (g: typeof guide) => (g.collectibles[0].adventure = "missing"),
+      (g: typeof guide) => (g.adventures[0].park = "missing"),
+      (g: typeof guide) => (g.events[0].source = "javascript:bad"),
+      (g: typeof guide) => (g.adventures[0].missions = {}),
+    ]) {
+      const g = structuredClone(guide);
+      mutate(g);
+      expect(() => parseGuide(g)).toThrow();
+    }
+  });
+  it("keeps pending and historical events separate from confirmed windows", () => {
+    const g = structuredClone(guide);
+    expect(g.events.some((e) => e.status === "recurring")).toBe(true);
+    const event = g.events.find((e) => e.status === "pending")!;
+    expect(event.window).toBeUndefined();
+    event.status = "confirmed";
+    expect(() => parseGuide(g)).toThrow();
+  });
+  it("ships every scene, sketch, and pair of collectible images", () => {
+    for (const a of adventures) {
+      expect(existsSync("public/art/" + a.art + ".webp")).toBe(true);
+      if (a.trailMap)
+        for (const f of [a.trailMap.image, a.trailMap.fallbackImage])
+          expect(existsSync("public/" + f)).toBe(true);
+    }
+    for (const id of [
+      ...adventures.map((a) => a.art),
+      ...progress(emptyBook()).achievements.map((a) => a.id),
+    ])
+      for (const suffix of ["", "-locked"])
+        expect(
+          readFileSync("public/badges/" + id + suffix + ".webp").toString("ascii", 8, 12),
+        ).toBe("WEBP");
+  });
+  it("has a distinct installation and no forced worker takeover", () => {
+    const worker = readFileSync("scripts/service-worker.js", "utf8");
+    expect(worker).toContain("snally-ranger-quest-");
+    expect(worker).not.toMatch(/skipWaiting|christmas-hikes|navigate\(/);
+    const m = JSON.parse(readFileSync("public/branding/manifest.webmanifest", "utf8"));
+    expect(m.scope).toBe("/ranger-quest/");
+    expect(m.id).toBe(m.scope);
+  });
+});

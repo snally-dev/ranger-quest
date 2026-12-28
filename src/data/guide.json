@@ -1,0 +1,2190 @@
+{
+  "version": 2,
+  "parks": [
+    {
+      "id": "cato",
+      "name": "Catoctin Mountain Park",
+      "location": "Thurmont, MD",
+      "guide": "https://www.nps.gov/cato/index.htm",
+      "map": "https://www.nps.gov/cato/planyourvisit/maps.htm",
+      "directions": "https://www.nps.gov/cato/planyourvisit/directions.htm",
+      "checked": "2026-12-28"
+    },
+    {
+      "id": "anti",
+      "name": "Antietam National Battlefield",
+      "location": "Sharpsburg, MD",
+      "guide": "https://www.nps.gov/anti/index.htm",
+      "map": "https://www.nps.gov/anti/planyourvisit/maps.htm",
+      "directions": "https://www.nps.gov/anti/planyourvisit/directions.htm",
+      "checked": "2026-12-28"
+    },
+    {
+      "id": "choh",
+      "name": "C&O Canal National Historical Park",
+      "location": "Potomac, MD",
+      "guide": "https://www.nps.gov/choh/index.htm",
+      "map": "https://www.nps.gov/choh/planyourvisit/maps.htm",
+      "directions": "https://www.nps.gov/choh/planyourvisit/directions.htm",
+      "checked": "2026-12-28"
+    },
+    {
+      "id": "hafe",
+      "name": "Harpers Ferry National Historical Park",
+      "location": "Harpers Ferry, WV",
+      "guide": "https://www.nps.gov/hafe/index.htm",
+      "map": "https://www.nps.gov/hafe/planyourvisit/maps.htm",
+      "directions": "https://www.nps.gov/hafe/planyourvisit/directions.htm",
+      "checked": "2026-12-28"
+    },
+    {
+      "id": "grfa",
+      "name": "Great Falls Park",
+      "location": "McLean, VA",
+      "guide": "https://www.nps.gov/grfa/index.htm",
+      "map": "https://www.nps.gov/grfa/planyourvisit/maps.htm",
+      "directions": "https://www.nps.gov/grfa/planyourvisit/directions.htm",
+      "checked": "2026-12-28"
+    },
+    {
+      "id": "shen",
+      "name": "Shenandoah National Park",
+      "location": "Blue Ridge, VA",
+      "guide": "https://www.nps.gov/shen/index.htm",
+      "map": "https://www.nps.gov/shen/planyourvisit/maps.htm",
+      "directions": "https://www.nps.gov/shen/planyourvisit/directions.htm",
+      "checked": "2026-12-28"
+    },
+    {
+      "id": "gett",
+      "name": "Gettysburg National Military Park",
+      "location": "Gettysburg, PA",
+      "guide": "https://www.nps.gov/gett/index.htm",
+      "map": "https://www.nps.gov/gett/planyourvisit/maps.htm",
+      "directions": "https://www.nps.gov/gett/planyourvisit/directions.htm",
+      "checked": "2026-12-28"
+    },
+    {
+      "id": "fomc",
+      "name": "Fort McHenry",
+      "location": "Baltimore, MD",
+      "guide": "https://www.nps.gov/fomc/index.htm",
+      "map": "https://www.nps.gov/fomc/planyourvisit/maps.htm",
+      "directions": "https://www.nps.gov/fomc/planyourvisit/directions.htm",
+      "checked": "2026-12-28"
+    },
+    {
+      "id": "rocr",
+      "name": "Rock Creek Park",
+      "location": "Washington, DC",
+      "guide": "https://www.nps.gov/rocr/index.htm",
+      "map": "https://home.nps.gov/rocr/planyourvisit/maps.htm",
+      "directions": "https://www.nps.gov/rocr/planyourvisit/directions.htm",
+      "checked": "2026-12-28"
+    },
+    {
+      "id": "prwi",
+      "name": "Prince William Forest Park",
+      "location": "Triangle, VA",
+      "guide": "https://www.nps.gov/prwi/index.htm",
+      "map": "https://www.nps.gov/prwi/planyourvisit/maps.htm",
+      "directions": "https://www.nps.gov/prwi/planyourvisit/directions.htm",
+      "checked": "2026-12-28"
+    },
+    {
+      "id": "mana",
+      "name": "Manassas National Battlefield Park",
+      "location": "Manassas, VA",
+      "guide": "https://www.nps.gov/mana/index.htm",
+      "map": "https://www.nps.gov/mana/planyourvisit/maps.htm",
+      "directions": "https://www.nps.gov/mana/planyourvisit/directions.htm",
+      "checked": "2026-12-28"
+    },
+    {
+      "id": "cajo",
+      "name": "Captain John Smith Chesapeake Trail",
+      "location": "Wrightsville, PA",
+      "guide": "https://www.nps.gov/cajo/index.htm",
+      "map": "https://www.nps.gov/cajo/planyourvisit/maps.htm",
+      "directions": "https://home.nps.gov/places/zimmerman-center-for-heritage.htm",
+      "checked": "2026-12-28"
+    },
+    {
+      "id": "hamp",
+      "name": "Hampton National Historic Site",
+      "location": "Towson, MD",
+      "guide": "https://www.nps.gov/hamp/index.htm",
+      "map": "https://www.nps.gov/hamp/planyourvisit/maps.htm",
+      "directions": "https://www.nps.gov/hamp/planyourvisit/directions.htm",
+      "checked": "2026-12-28"
+    },
+    {
+      "id": "mono",
+      "name": "Monocacy National Battlefield",
+      "location": "Frederick, MD",
+      "guide": "https://www.nps.gov/mono/index.htm",
+      "map": "https://www.nps.gov/mono/planyourvisit/maps.htm",
+      "directions": "https://www.nps.gov/mono/planyourvisit/directions.htm",
+      "checked": "2026-12-28"
+    },
+    {
+      "id": "glec",
+      "name": "Glen Echo Park",
+      "location": "Glen Echo, MD",
+      "guide": "https://www.nps.gov/glec/index.htm",
+      "map": "https://www.nps.gov/glec/planyourvisit/maps.htm",
+      "directions": "https://www.nps.gov/glec/planyourvisit/directions.htm",
+      "checked": "2026-12-28"
+    },
+    {
+      "id": "wotr",
+      "name": "Wolf Trap",
+      "location": "Vienna, VA",
+      "guide": "https://www.nps.gov/wotr/index.htm",
+      "map": "https://www.nps.gov/wotr/planyourvisit/maps.htm",
+      "directions": "https://home.nps.gov/wotr/planyourvisit/directions.htm",
+      "checked": "2026-12-28"
+    },
+    {
+      "id": "gree",
+      "name": "Greenbelt Park",
+      "location": "Greenbelt, MD",
+      "guide": "https://www.nps.gov/gree/index.htm",
+      "map": "https://www.nps.gov/gree/planyourvisit/maps.htm",
+      "directions": "https://www.nps.gov/gree/planyourvisit/directions.htm",
+      "checked": "2026-12-28"
+    },
+    {
+      "id": "keaq",
+      "name": "Kenilworth Aquatic Gardens",
+      "location": "Washington, DC",
+      "guide": "https://www.nps.gov/keaq/index.htm",
+      "map": "https://www.nps.gov/keaq/planyourvisit/maps.htm",
+      "directions": "https://www.nps.gov/keaq/planyourvisit/directions.htm",
+      "checked": "2026-12-28"
+    },
+    {
+      "id": "fowa",
+      "name": "Fort Washington Park",
+      "location": "Fort Washington, MD",
+      "guide": "https://www.nps.gov/fowa/index.htm",
+      "map": "https://www.nps.gov/fowa/planyourvisit/maps.htm",
+      "directions": "https://www.nps.gov/fowa/planyourvisit/directions.htm",
+      "checked": "2026-12-28"
+    },
+    {
+      "id": "appa",
+      "name": "Appalachian Trail at Harpers Ferry",
+      "location": "Harpers Ferry, WV",
+      "guide": "https://www.nps.gov/appa/index.htm",
+      "map": "https://www.nps.gov/appa/planyourvisit/maps.htm",
+      "directions": "https://appalachiantrail.org/experience/visit-us/harpers-ferry-visitor-center/",
+      "checked": "2026-12-28"
+    },
+    {
+      "id": "seneca",
+      "name": "Seneca Creek State Park",
+      "location": "Gaithersburg, MD",
+      "guide": "https://dnr.maryland.gov/publiclands/PAGES/CENTRAL/SENECA.ASPX",
+      "map": "https://dnr.maryland.gov/publiclands/Documents/SenecaTrailMap-DayUse.pdf#page=1",
+      "directions": "https://dnr.maryland.gov/publiclands/PAGES/CENTRAL/SENECA.ASPX",
+      "checked": "2026-12-28"
+    },
+    {
+      "id": "patux",
+      "name": "Patuxent Research Refuge",
+      "location": "Laurel, MD",
+      "guide": "https://www.fws.gov/locations/patuxent-research-refuge/facilities/south-tract",
+      "map": "https://www.fws.gov/media/patuxent-south-tract-trail-map-regs-3-30-22",
+      "directions": "https://www.fws.gov/locations/patuxent-research-refuge/facilities/south-tract",
+      "checked": "2026-12-28"
+    },
+    {
+      "id": "sky",
+      "name": "Sky Meadows State Park",
+      "location": "Delaplane, VA",
+      "guide": "https://www.dcr.virginia.gov/state-parks/sky-meadows?rewrite_uri=state_park%2Fsky",
+      "map": "https://www.dcr.virginia.gov/state-parks/documents/data/trail-guide-skymeadows.pdf#page=2",
+      "directions": "https://www.dcr.virginia.gov/state-parks/sky-meadows?rewrite_uri=state_park%2Fsky",
+      "checked": "2026-12-28"
+    },
+    {
+      "id": "cebe",
+      "name": "Cedar Creek & Belle Grove",
+      "location": "Middletown, VA",
+      "guide": "https://www.nps.gov/cebe/index.htm",
+      "map": "https://www.nps.gov/cebe/planyourvisit/maps.htm",
+      "directions": "https://www.nps.gov/cebe/planyourvisit/directions.htm",
+      "checked": "2026-12-28"
+    },
+    {
+      "id": "oxhi",
+      "name": "Oxon Cove Park & Oxon Hill Farm",
+      "location": "Oxon Hill, MD",
+      "guide": "https://www.nps.gov/oxhi/index.htm",
+      "map": "https://www.nps.gov/oxhi/planyourvisit/maps.htm",
+      "directions": "https://www.nps.gov/oxhi/planyourvisit/directions.htm",
+      "checked": "2026-12-28"
+    },
+    {
+      "id": "gwmp",
+      "name": "George Washington Memorial Parkway",
+      "location": "McLean, VA",
+      "guide": "https://www.nps.gov/gwmp/index.htm",
+      "map": "https://www.nps.gov/gwmp/planyourvisit/maps.htm",
+      "directions": "https://www.nps.gov/gwmp/planyourvisit/directions.htm",
+      "checked": "2026-12-28"
+    },
+    {
+      "id": "hunt",
+      "name": "Fort Hunt Park",
+      "location": "Alexandria, VA",
+      "guide": "https://www.nps.gov/gwmp/planyourvisit/fort-hunt-park.htm",
+      "map": "https://www.nps.gov/gwmp/planyourvisit/maps.htm",
+      "directions": "https://www.nps.gov/gwmp/planyourvisit/forthunt.htm",
+      "checked": "2026-12-28"
+    },
+    {
+      "id": "this",
+      "name": "Theodore Roosevelt Island",
+      "location": "Washington, DC",
+      "guide": "https://www.nps.gov/this/index.htm",
+      "map": "https://www.nps.gov/this/planyourvisit/maps.htm",
+      "directions": "https://www.nps.gov/this/planyourvisit/directions.htm",
+      "checked": "2026-12-28"
+    },
+    {
+      "id": "arho",
+      "name": "Arlington House",
+      "location": "Arlington, VA",
+      "guide": "https://www.nps.gov/arho/planyourvisit/index.htm",
+      "map": "https://www.nps.gov/arho/planyourvisit/maps.htm",
+      "directions": "https://www.nps.gov/arho/planyourvisit/directions.htm",
+      "checked": "2026-12-28"
+    },
+    {
+      "id": "whho",
+      "name": "White House & President’s Park",
+      "location": "Washington, DC",
+      "guide": "https://www.nps.gov/whho/index.htm",
+      "map": "https://www.nps.gov/whho/planyourvisit/maps.htm",
+      "directions": "https://www.nps.gov/whho/planyourvisit/directions.htm",
+      "checked": "2026-12-28"
+    },
+    {
+      "id": "foth",
+      "name": "Ford’s Theatre",
+      "location": "Washington, DC",
+      "guide": "https://www.nps.gov/foth/index.htm",
+      "map": "https://www.nps.gov/foth/planyourvisit/maps.htm",
+      "directions": "https://www.nps.gov/foth/planyourvisit/directions.htm",
+      "checked": "2026-12-28"
+    },
+    {
+      "id": "nama",
+      "name": "National Mall & Memorial Parks",
+      "location": "Washington, DC",
+      "guide": "https://www.nps.gov/nama/index.htm",
+      "map": "https://www.nps.gov/nama/planyourvisit/maps.htm",
+      "directions": "https://www.nps.gov/nama/planyourvisit/directions.htm",
+      "checked": "2026-12-28"
+    },
+    {
+      "id": "frdo",
+      "name": "Frederick Douglass National Historic Site",
+      "location": "Washington, DC",
+      "guide": "https://www.nps.gov/frdo/index.htm",
+      "map": "https://www.nps.gov/frdo/planyourvisit/maps.htm",
+      "directions": "https://www.nps.gov/frdo/planyourvisit/directions.htm",
+      "checked": "2026-12-28"
+    },
+    {
+      "id": "mamc",
+      "name": "Mary McLeod Bethune Council House",
+      "location": "Washington, DC",
+      "guide": "https://www.nps.gov/mamc/index.htm",
+      "map": "https://www.nps.gov/mamc/planyourvisit/maps.htm",
+      "directions": "https://www.nps.gov/mamc/planyourvisit/directions.htm",
+      "checked": "2026-12-28"
+    },
+    {
+      "id": "cawo",
+      "name": "Carter G. Woodson Home",
+      "location": "Washington, DC",
+      "guide": "https://www.nps.gov/cawo/index.htm",
+      "map": "https://www.nps.gov/cawo/planyourvisit/maps.htm",
+      "directions": "https://www.nps.gov/cawo/planyourvisit/directions.htm",
+      "checked": "2026-12-28"
+    },
+    {
+      "id": "clba",
+      "name": "Clara Barton National Historic Site",
+      "location": "Glen Echo, MD",
+      "guide": "https://www.nps.gov/clba/index.htm",
+      "map": "https://www.nps.gov/clba/planyourvisit/maps.htm",
+      "directions": "https://www.nps.gov/clba/planyourvisit/directions.htm",
+      "checked": "2026-12-28"
+    },
+    {
+      "id": "howard",
+      "name": "Howard County Parks",
+      "location": "Howard County, MD",
+      "guide": "https://www.howardcountymd.gov/parks-playgrounds-trails",
+      "map": "https://www.howardcountymd.gov/recreation-parks/resource/printable-park-map",
+      "directions": "https://data.howardcountymd.gov/MapGallery/drivingdirections/07_CentennialParkSouth.pdf#page=1",
+      "checked": "2026-12-28"
+    },
+    {
+      "id": "bepa",
+      "name": "Belmont-Paul Women’s Equality",
+      "location": "Washington, DC",
+      "guide": "https://www.nps.gov/bepa/index.htm",
+      "map": "https://www.nps.gov/bepa/planyourvisit/maps.htm",
+      "directions": "https://www.nps.gov/bepa/planyourvisit/directions.htm",
+      "checked": "2026-12-28"
+    },
+    {
+      "id": "frsp",
+      "name": "Fredericksburg & Spotsylvania",
+      "location": "Fredericksburg area, VA",
+      "guide": "https://www.nps.gov/frsp/index.htm",
+      "map": "https://www.nps.gov/frsp/planyourvisit/maps.htm",
+      "directions": "https://www.nps.gov/frsp/planyourvisit/directions.htm",
+      "checked": "2026-12-28"
+    }
+  ],
+  "adventures": [
+    {
+      "id": "adv-catoctin",
+      "park": "cato",
+      "title": "Mountains & Monsters",
+      "art": "cato",
+      "kind": "Flagship",
+      "tags": ["Nature", "Hiking", "History", "Indoor", "Younger kids"],
+      "story": "Imagine a giant footprint in a patch of mud. Bigfoot makes a wonderful campfire tale, but some of the biggest changes here came from ordinary pairs of boots. During the Great Depression, workers in federal relief programs helped worn-out land become a forest park. Look closely at a trail and imagine all the hands that made it.",
+      "explore": "Start at the visitor center in Thurmont. Try a TRACK Trail booklet or ask about a short walk near Blue Blazes Creek. A quiet listening stop can be the whole adventure.",
+      "missions": {
+        "look": "Find three signs of an animal without moving a single leaf.",
+        "ask": "What would your imaginary forest monster eat? Find a clue."
+      },
+      "sketch": "blue-blazes",
+      "sketchTitle": "Blue Blazes Whiskey Still"
+    },
+    {
+      "id": "adv-antietam",
+      "park": "anti",
+      "title": "Smoke & Sabers",
+      "art": "anti",
+      "kind": "Flagship",
+      "tags": ["History", "Indoor", "Hiking", "Younger kids"],
+      "story": "Imagine trying to cross a creek with hundreds of others on one narrow stone bridge. At Antietam, that crossing became part of a devastating Civil War battle. The fighting stopped a Confederate invasion and helped Lincoln announce his plan to free enslaved people in the rebelling states. A quiet view can hold an enormous story.",
+      "explore": "Pick up a battlefield map at the visitor center. Compare an exhibit with the view outside, or visit Burnside Bridge and listen to Antietam Creek.",
+      "missions": {
+        "look": "Count the stone arches and sketch their reflections.",
+        "ask": "What could someone on the high bank see that a person below could not?"
+      },
+      "sketch": "antietam",
+      "sketchTitle": "Burnside Bridge and Snavely Ford"
+    },
+    {
+      "id": "adv-co-canal",
+      "park": "choh",
+      "title": "Towpath Time Machine",
+      "art": "choh",
+      "kind": "Flagship",
+      "tags": ["History", "Hiking", "Nature", "Indoor"],
+      "story": "Picture a heavy boat going uphill. A lock is a water elevator. The gates close around a boat and the water level changes until the next part of the canal is within reach. Boats carried coal, lumber and crops along the Potomac. For the families who worked on them, a boat could be home too.",
+      "explore": "Choose Great Falls Tavern on the Maryland side. Look for the level path where animals towed boats, or study the lock gates from the path.",
+      "missions": {
+        "look": "Find a straight line made by people and a curve made by water.",
+        "ask": "How could you lift a boat without picking it up?"
+      }
+    },
+    {
+      "id": "adv-harpers-ferry",
+      "park": "hafe",
+      "title": "River Crossroads",
+      "art": "hafe",
+      "kind": "Flagship",
+      "tags": ["History", "Hiking", "Nature", "Indoor", "Younger kids"],
+      "story": "The Potomac and Shenandoah meet here on the ancestral lands of Tuscarora and Shawnee people. Water, railroads and roads made this town a crossroads. John Brown tried to seize weapons here to fight slavery. What brings people to a place can change from one generation to the next.",
+      "explore": "Begin at the park visitor center for Lower Town access. Peek into an open exhibit or watch two rivers join from a public overlook.",
+      "missions": {
+        "look": "Spot signs of three ways people travel.",
+        "ask": "If a river could remember one person, whose story would you ask for?"
+      }
+    },
+    {
+      "id": "adv-great-falls",
+      "park": "grfa",
+      "title": "Waterfall Wonders",
+      "art": "grfa",
+      "kind": "Flagship",
+      "tags": ["Nature", "Hiking", "History"],
+      "story": "Listen for the river before you see it. The Potomac tumbles over rock ledges and squeezes into Mather Gorge. Boats carrying goods needed a way around that powerful water. The old Patowmack Canal is a clue to how people tackled the puzzle on this side of the river.",
+      "explore": "Use the Virginia entrance in McLean. Compare the sound at two designated overlooks. Stay behind barriers and away from the water.",
+      "missions": {
+        "look": "Follow a ribbon of white foam with your eyes.",
+        "ask": "Which would be louder here, a bird or the falls? Try listening for both."
+      }
+    },
+    {
+      "id": "adv-shenandoah",
+      "park": "shen",
+      "title": "Skyline Summits",
+      "art": "shen",
+      "kind": "Flagship",
+      "tags": ["Nature", "Hiking", "Ranger-led", "Indoor"],
+      "story": "From Skyline Drive a distant ridge looks like a blue paper cutout. Up close it becomes a tangle of bark, lichens, flowers and tracks. A hollow can shelter a stream even when a nearby ridge is dry. How many tiny worlds can fit in a single fold of these mountains?",
+      "explore": "Check road access and the ranger program before setting out. Pick one overlook or ask at Dickey Ridge about Fox Hollow. Leave room for a long look.",
+      "missions": {
+        "look": "Count the layers of mountains fading into the sky.",
+        "ask": "Where would a tiny salamander stay cool? Look without lifting rocks."
+      }
+    },
+    {
+      "id": "adv-gettysburg",
+      "park": "gett",
+      "title": "Battlefield Stories",
+      "art": "gett",
+      "kind": "Flagship",
+      "tags": ["History", "Hiking", "Indoor"],
+      "story": "What happened after the soldiers left? A town full of homes and farms had become a battlefield. The Union victory stopped a Confederate invasion, but families still had to tend the wounded and bury the dead. Lincoln spoke at the dedication of a cemetery here. His short speech asked the living to carry on the work of freedom.",
+      "explore": "Start at the visitor center information desk. Choose one monument to read slowly or take a quiet walk near the cemetery.",
+      "missions": {
+        "look": "Find a symbol carved into stone and draw it.",
+        "ask": "Who else helped here besides soldiers?"
+      }
+    },
+    {
+      "id": "adv-fort-mchenry",
+      "park": "fomc",
+      "title": "Star-Spangled Fortress",
+      "art": "fomc",
+      "kind": "Flagship",
+      "tags": ["History", "Indoor"],
+      "story": "Imagine watching a fort from a boat through a smoky night. How would you know who held it when daylight came? Francis Scott Key saw an American flag flying over Fort McHenry after the British bombardment. He turned what he saw into words that became the national anthem.",
+      "explore": "Try the visitor center exhibits before exploring the star fort. Face the harbor and imagine the same scene from the water.",
+      "missions": {
+        "look": "Trace the outline of the fort on the park map with your finger.",
+        "ask": "Which way is the wind blowing? Find two clues."
+      }
+    },
+    {
+      "id": "adv-rock-creek",
+      "park": "rocr",
+      "title": "Urban Forest",
+      "art": "rocr",
+      "kind": "Flagship",
+      "tags": ["Nature", "Indoor", "Hiking", "Younger kids"],
+      "story": "A city can have a wild heart. Rock Creek threads through Washington, connecting patches of woodland in the middle of neighborhoods and roads. To a bird flying above the rooftops those trees might look like a green highway. To a tiny beetle one fallen tree can be a whole neighborhood.",
+      "explore": "Ask at a visitor center about the Nature Center and planetarium. Try a short forest walk and stop where the city sounds begin to fade.",
+      "missions": {
+        "look": "Listen for a city sound and a forest sound at the same time.",
+        "ask": "How could an animal cross this busy city?"
+      }
+    },
+    {
+      "id": "adv-prince-william",
+      "park": "prwi",
+      "title": "Historic Campwoods",
+      "art": "prwi",
+      "kind": "Flagship",
+      "tags": ["Nature", "Hiking", "History", "Younger kids"],
+      "story": "Before it had its present name this forest was called Chopawamsic Recreation Area. During the Great Depression children came here to stay at camps away from home. Picture packing everything for camp in a single small bag. Which sounds outside your cabin would help you fall asleep?",
+      "explore": "Ask at the visitor center about the old camps. Follow a signed woodland path or pick a spot for a picnic under the trees.",
+      "missions": {
+        "look": "Find two kinds of tree bark and sketch their patterns.",
+        "ask": "What would you pack for a friend who had never been camping?"
+      }
+    },
+    {
+      "id": "adv-manassas",
+      "park": "mana",
+      "title": "Bull Run Battles",
+      "art": "mana",
+      "kind": "Flagship",
+      "tags": ["History", "Indoor", "Hiking", "Younger kids"],
+      "story": "One landscape, two battles. When armies first met near Bull Run, many people expected a short Civil War. The violence shattered that idea. The armies returned and fought again on this same ground. Imagine what it meant for a family to come back to a farm and hear soldiers approaching a second time.",
+      "explore": "Begin at Henry Hill Visitor Center. Compare a map with the hills outside, or look for the Stone House along the park tour.",
+      "missions": {
+        "look": "Find a hilltop that hides the land behind it.",
+        "ask": "How would you explain the shape of this land to someone who cannot see it?"
+      }
+    },
+    {
+      "id": "adv-chesapeake",
+      "park": "cajo",
+      "title": "River of Stories",
+      "art": "cajo",
+      "kind": "Flagship",
+      "tags": ["History", "Nature", "Indoor", "Hiking"],
+      "story": "Long before John Smith drew his maps, Indigenous communities knew the waterways of the Chesapeake. At the Zimmerman Center you can learn about the Susquehannock people. Try imagining a map that shows the best fishing places and meeting spots instead of highways. What would you draw first?",
+      "explore": "Choose the Zimmerman Center for Heritage on Long Level Road. Look for the Susquehannock Gallery or compare river paintings with the view outside.",
+      "missions": {
+        "look": "Sketch the river using only three colors.",
+        "ask": "What can a map leave out about the people who live there?"
+      }
+    },
+    {
+      "id": "adv-hampton",
+      "park": "hamp",
+      "title": "Beyond the Mansion",
+      "art": "hamp",
+      "kind": "Bonus",
+      "tags": ["History", "Indoor", "Ranger-led", "Younger kids"],
+      "story": "The mansion tells only part of Hampton’s story. Enslaved people were forced to work on this enormous plantation. Paid workers, indentured servants and tenant farmers also shaped the land. Look at a window or garden path. Whose work do you see, and whose name do you wish you knew?",
+      "explore": "Walk the grounds and Lower Farm at your own pace. Mansion entry requires a tour ticket. Ask about the stories of people who worked here.",
+      "missions": {
+        "look": "Find a detail that someone had to make by hand.",
+        "ask": "Can you learn the name of one worker and tell their story?"
+      }
+    },
+    {
+      "id": "adv-monocacy",
+      "park": "mono",
+      "title": "The Day That Bought Time",
+      "art": "mono",
+      "kind": "Bonus",
+      "tags": ["History", "Indoor", "Hiking", "Younger kids"],
+      "story": "What if losing a battle could help save a city? A Confederate army was heading for Washington. Union troops at Monocacy slowed its advance, giving defenders time to reach the capital. In the visitor center murals look for other layers of life on these farms, from stone tools to steam trains.",
+      "explore": "Try a puzzle in the children’s corner or ask about the farm trails. Check trail difficulty before choosing a walk.",
+      "missions": {
+        "look": "Spot the locomotive in a mural.",
+        "ask": "How would a family on a farm hear news from far away?"
+      },
+      "sketch": "monocacy",
+      "sketchTitle": "Brooks Hill Loop"
+    },
+    {
+      "id": "adv-glen-echo",
+      "park": "glec",
+      "title": "The Carousel That Changed",
+      "art": "glec",
+      "kind": "Bonus",
+      "tags": ["History", "Ranger-led", "Younger kids"],
+      "story": "This place began as a center for learning and grew into an amusement park. Black visitors were once refused the rides white visitors enjoyed. People challenged segregation at the carousel. A place built for play became a place where people stood up for equal rights.",
+      "explore": "Find the carousel and look for the Candy Corner Ranger Station. Ask about a civil rights walk or choose a booklet for little explorers.",
+      "missions": {
+        "look": "Look for a detail that shows this was an amusement park.",
+        "ask": "What would you put on a sign welcoming everyone?"
+      }
+    },
+    {
+      "id": "adv-wolf-trap",
+      "park": "wotr",
+      "title": "The Forest Stage",
+      "art": "wotr",
+      "kind": "Bonus",
+      "tags": ["Nature", "Hiking", "Younger kids"],
+      "story": "At Wolf Trap the outdoors is part of the theater. A breeze can stir leaves during a quiet piece of music. A bird can add a note that nobody rehearsed. Try listening to a meadow as if it were an orchestra. Which sound keeps the beat?",
+      "explore": "Check access to the grounds and ranger station. Explore the meadow or try a listening walk outside the performance areas.",
+      "missions": {
+        "look": "Find the lowest and highest sounds you can hear.",
+        "ask": "Can your family copy a rhythm from nature?"
+      }
+    },
+    {
+      "id": "adv-greenbelt",
+      "park": "gree",
+      "title": "The Hidden Camp",
+      "art": "gree",
+      "kind": "Bonus",
+      "tags": ["Nature", "Hiking", "Younger kids"],
+      "story": "Only a short distance from Washington, the forest at Greenbelt shelters a campground. Look down from the tree canopy to the leaf litter. What looks like a messy floor is a busy recycling station where tiny organisms help turn fallen leaves back into soil.",
+      "explore": "Ask at the ranger station near the campground for a booklet. Choose a signed path and hunt for patterns in the trees.",
+      "missions": {
+        "look": "Look for a leaf that is almost a skeleton.",
+        "ask": "Which forest creature might live under the leaves?"
+      }
+    },
+    {
+      "id": "adv-kenilworth",
+      "park": "keaq",
+      "title": "Lotus Lagoon",
+      "art": "keaq",
+      "kind": "Bonus",
+      "tags": ["Nature", "Younger kids"],
+      "story": "A lotus can rise out of dark mud and open high above a pond. Water lilies spread their pads on the surface. From the edge, the pond can look like a green carpet. For a turtle, a beaver or a dragonfly, each layer offers a different kind of shelter.",
+      "explore": "Start at the visitor center. Wander a pond path and look for a sunny log. A quiet wait can reveal more than a long walk.",
+      "missions": {
+        "look": "Look for ripples with no boat in sight.",
+        "ask": "If you were a dragonfly where would you land?"
+      }
+    },
+    {
+      "id": "adv-fort-washington",
+      "park": "fowa",
+      "title": "Guardians of the Potomac",
+      "art": "fowa",
+      "kind": "Bonus",
+      "tags": ["History", "Nature"],
+      "story": "A boat approaching Washington along the Potomac would pass this lookout. As weapons changed, builders switched from brick and stone to steel and concrete. Look for the joins between materials. The walls are like pages in a book about engineering.",
+      "explore": "Pick up a booklet at the visitor center. Look across the river from a public viewpoint or compare two sections of wall.",
+      "missions": {
+        "look": "Find an opening that frames the river.",
+        "ask": "Which building material seems oldest? What makes you think so?"
+      }
+    },
+    {
+      "id": "adv-appa",
+      "park": "appa",
+      "title": "One white blaze",
+      "art": "appa",
+      "kind": "Bonus",
+      "tags": ["Nature", "Hiking", "Indoor"],
+      "story": "Imagine a footpath so long that one person could never look after it alone. Ordinary people built the Appalachian Trail, and volunteers still care for it. A little white rectangle on a tree can speak to a walker without saying a single word.",
+      "explore": "Start at the Appalachian Trail Conservancy visitor center on Washington Street. Look closely at the model before choosing a short walk with your grown-up. Check the center’s opening days first.",
+      "missions": {
+        "notice": "Find the tiny shelter on the relief map.",
+        "wonder": "Invent a symbol for a place to rest.",
+        "imagine": "What would you carry if you had to carry everything?"
+      }
+    },
+    {
+      "id": "adv-seneca",
+      "park": "seneca",
+      "title": "A lake full of mirrors",
+      "art": "seneca",
+      "kind": "Bonus",
+      "tags": ["Nature", "Hiking", "Younger kids"],
+      "story": "Look down into Clopper Lake and you might see an upside-down forest. The trees beside the water give little creatures shade and cover. Even when the surface looks perfectly still, a breeze or a tiny swimmer can change the whole picture.",
+      "explore": "Pick a lakeside view or a stretch of open trail. Check park notices for closures. Bring the printed adventure booklet and a pencil.",
+      "missions": {
+        "notice": "Count the colors in a reflection.",
+        "wonder": "Watch one ripple until you lose it.",
+        "imagine": "Find a place a small creature could hide."
+      }
+    },
+    {
+      "id": "adv-patux",
+      "park": "patux",
+      "title": "A scientist’s quiet minute",
+      "art": "patux",
+      "kind": "Bonus",
+      "tags": ["Nature", "Indoor", "Hiking"],
+      "story": "To study a wild animal you have to let it do what it would have done without you. At this refuge, a lake and the woods around it offer very different hiding places. A quiet watcher can notice patterns that a quick visitor misses.",
+      "explore": "Use the South Tract entrance for the National Wildlife Visitor Center. The building keeps shorter hours than the grounds. Try an exhibit and a quiet view of the water.",
+      "missions": {
+        "notice": "Find a bird by sound before looking for it.",
+        "wonder": "Describe a beak or a foot like a tool.",
+        "imagine": "Compare two places an animal might find food."
+      }
+    },
+    {
+      "id": "adv-sky",
+      "park": "sky",
+      "title": "Where fields meet forest",
+      "art": "sky",
+      "kind": "Bonus",
+      "tags": ["Nature", "Hiking", "Younger kids", "History"],
+      "story": "A meadow can be a page in a history book. At Sky Meadows the open pastures are part of an old farm landscape. Look at the edges where the trees begin. What would happen to that line if people stopped tending the fields?",
+      "explore": "Choose a view of the rolling pastures or follow an open woodland trail. Look for ways people and animals use the same land.",
+      "missions": {
+        "notice": "Trace the shape of a hill in the air.",
+        "wonder": "Find a clue that this was a working farm.",
+        "imagine": "Compare the sounds in the shade and in the open."
+      }
+    },
+    {
+      "id": "adv-cebe",
+      "park": "cebe",
+      "title": "The valley that fed an army",
+      "art": "cebe",
+      "kind": "Bonus",
+      "tags": ["History", "Indoor"],
+      "story": "Before it was a battlefield, this valley was home. Indigenous people shaped it long before settlers grew fields of wheat here. During the Civil War, the grain that fed families could also feed armies. Imagine how a farmer and a soldier might see the very same field.",
+      "explore": "Begin at the national park visitor center. Pick a story in an exhibit, then see what the landscape adds to it. Ask which sites are open.",
+      "missions": {
+        "notice": "Find a clue about growing or moving food.",
+        "wonder": "Point to a place that would give a wide view.",
+        "imagine": "Tell the valley’s story from a child’s window."
+      }
+    },
+    {
+      "id": "adv-oxhi",
+      "park": "oxhi",
+      "title": "Who worked this farm?",
+      "art": "oxhi",
+      "kind": "Bonus",
+      "tags": ["History", "Nature", "Younger kids"],
+      "story": "A farm has many stories. This place was once a plantation, later a hospital farm and eventually a park. A barn or tool can tell you how a job was done. To find out whose hands did it, sometimes you have to ask another question.",
+      "explore": "Find the farm visitor center, then explore a building or watch the animals from the visitor areas. Ask how the work has changed.",
+      "missions": {
+        "notice": "Choose a farm job to learn about.",
+        "wonder": "Find a way the farm supplies food or water.",
+        "imagine": "Which animal would you draw first?"
+      }
+    },
+    {
+      "id": "adv-gwmp",
+      "park": "gwmp",
+      "title": "A road with secret rooms",
+      "art": "gwmp",
+      "kind": "Bonus",
+      "tags": ["History", "Nature", "Hiking"],
+      "story": "This road was designed for people to enjoy the journey. It ties together places where history happened and green spaces where animals live. Think of the road as the binding of a book. Each stop opens to a different page.",
+      "explore": "Download the parkway book before choosing a stop. Ask about staff availability at Turkey Run Park. Save your observations for a safe stop away from moving traffic.",
+      "missions": {
+        "notice": "Find two places linked by the parkway map.",
+        "wonder": "Spot a green corridor a bird could follow.",
+        "imagine": "Design a postcard for a favorite view."
+      }
+    },
+    {
+      "id": "adv-hunt",
+      "park": "hunt",
+      "title": "Secrets by the river",
+      "art": "hunt",
+      "kind": "Bonus",
+      "tags": ["History", "Nature"],
+      "story": "Imagine a picnic blanket beside an old defense battery. This land once belonged to George Washington’s estate. Later, soldiers guarded the river here. During World War II people at Fort Hunt studied captured documents for clues that might change the war.",
+      "explore": "Bring the Fort Hunt book and choose a picnic spot or a view of the old defenses. Read the signs from public paths. Watch for traffic on the shared loop.",
+      "missions": {
+        "notice": "Look for a building detail that suggests protection.",
+        "wonder": "Make up a secret message using three pictures.",
+        "imagine": "Find a sign of the park’s life today."
+      }
+    },
+    {
+      "id": "adv-this",
+      "park": "this",
+      "title": "A living memorial",
+      "art": "this",
+      "kind": "Bonus",
+      "tags": ["Nature", "Hiking", "History"],
+      "story": "How would you build a memorial to someone who loved the outdoors? Landscape designers turned old farmland into woodland on an island in the Potomac. Here the growing trees are as much a part of the tribute to Theodore Roosevelt as the stone and bronze.",
+      "explore": "Approach the footbridge from Virginia. Print the island booklet first and check for path closures. Listen to the city sounds as you move among trees.",
+      "missions": {
+        "notice": "Find a tree at the beginning of its life.",
+        "wonder": "Listen for the river and the city.",
+        "imagine": "Choose a living thing you would protect."
+      }
+    },
+    {
+      "id": "adv-arho",
+      "park": "arho",
+      "title": "More than one front door",
+      "art": "arho",
+      "kind": "Bonus",
+      "tags": ["History", "Indoor"],
+      "story": "Tall columns draw your eye to this hilltop house. The nearby quarters hold stories of people enslaved here, whose labor made life in the mansion possible. The same hill could mean privilege for one family and a life without freedom for another.",
+      "explore": "Enter through Arlington National Cemetery. Check access rules and allow time to reach the hill. Look for the stories in the quarters as well as the house.",
+      "missions": {
+        "notice": "Notice a difference between two buildings.",
+        "wonder": "Learn the name of someone who lived or worked here.",
+        "imagine": "What would you want a museum label to explain?"
+      }
+    },
+    {
+      "id": "adv-whho",
+      "park": "whho",
+      "title": "A house with many voices",
+      "art": "whho",
+      "kind": "Bonus",
+      "tags": ["History", "Indoor"],
+      "story": "The White House is a home and a workplace. Outside it, people have gathered to ask their government for change. Think about all the messages that might reach the same building, from a handwritten letter to a crowd speaking together.",
+      "explore": "Explore the White House Visitor Center. You can do this challenge inside the center without a White House tour.",
+      "missions": {
+        "notice": "Pick an object that makes this building feel like home.",
+        "wonder": "Find something used for a president’s work.",
+        "imagine": "What would you put in a letter to a president?"
+      }
+    },
+    {
+      "id": "adv-foth",
+      "park": "foth",
+      "title": "The night the play stopped",
+      "art": "foth",
+      "kind": "Bonus",
+      "tags": ["History", "Indoor"],
+      "story": "An audience came here expecting a play. Instead, President Abraham Lincoln was shot, and people nearby suddenly had to decide how to help. The theatre and the house across the street hold different pieces of that difficult story.",
+      "explore": "Check tickets and which buildings are open before going. Let your grown-up know if you want a break. You can focus on the theatre itself or a person who helped.",
+      "missions": {
+        "notice": "Find a detail a person on stage might see.",
+        "wonder": "Learn about someone who helped that night.",
+        "imagine": "Choose one object that could tell the story."
+      }
+    },
+    {
+      "id": "adv-nama",
+      "park": "nama",
+      "title": "How a city remembers",
+      "art": "nama",
+      "kind": "Bonus",
+      "tags": ["History", "Hiking"],
+      "story": "One memorial reaches into the sky. Another invites you to come close enough to read a name. On the National Mall, stone, water and open space help people remember. Imagine how a designer decides what you should notice first.",
+      "explore": "Choose a memorial together. Ask at the Martin Luther King, Jr. Memorial bookstore information window about the Mall book and where to return it. Allow breaks between sites.",
+      "missions": {
+        "notice": "Find a reflection that changes as you move.",
+        "wonder": "Read a few words aloud quietly.",
+        "imagine": "Design a memorial for someone you admire."
+      }
+    },
+    {
+      "id": "adv-frdo",
+      "park": "frdo",
+      "title": "The power of a voice",
+      "art": "frdo",
+      "kind": "Bonus",
+      "tags": ["History", "Indoor"],
+      "story": "Frederick Douglass escaped slavery and became a powerful speaker and writer against it. At Cedar Hill, imagine him preparing words that would travel far beyond this home. His grandchildren also knew this place as somewhere to visit their grandfather.",
+      "explore": "Start in the visitor center. Ask about house access or look at Cedar Hill from outside. Find a quieter place to practice saying something you care about.",
+      "missions": {
+        "notice": "Find a clue to how Douglass shared his ideas.",
+        "wonder": "Imagine a visit from a grandchild.",
+        "imagine": "Write a sentence that asks for fairness."
+      }
+    },
+    {
+      "id": "adv-mamc",
+      "park": "mamc",
+      "title": "Around the council table",
+      "art": "mamc",
+      "kind": "Bonus",
+      "tags": ["History", "Indoor"],
+      "story": "Mary McLeod Bethune’s Washington home was also the first headquarters of the National Council of Negro Women. Imagine a gathering here. One person brings an idea, another knows whom to call, and a third writes down the plan. Together they work for change.",
+      "explore": "Check house access first. Look for clues about meetings and home life, or request the activity book to explore together from home.",
+      "missions": {
+        "notice": "Find a way people shared ideas before video calls.",
+        "wonder": "Choose a community problem you would discuss.",
+        "imagine": "Who would you invite to the table?"
+      }
+    },
+    {
+      "id": "adv-cawo",
+      "park": "cawo",
+      "title": "The stories missing from books",
+      "art": "cawo",
+      "kind": "Bonus",
+      "tags": ["History", "Indoor"],
+      "story": "What if you opened a history book and could hardly find anyone like you? Carter G. Woodson worked to make Black history better researched and more widely known. His Washington home was a place where the work of changing those books happened.",
+      "explore": "Look up current tour arrangements. Download the book before going and choose one story you would like another child to discover.",
+      "missions": {
+        "notice": "Find a clue a historian could use.",
+        "wonder": "What would you keep in a family archive?",
+        "imagine": "Think of a question for an older relative."
+      }
+    },
+    {
+      "id": "adv-clba",
+      "park": "clba",
+      "title": "A traveler made of paper",
+      "art": "clba",
+      "kind": "Bonus",
+      "tags": ["History"],
+      "story": "When people needed help during the Civil War, Clara Barton went where she could be useful. Later she lived here in Glen Echo. Now a paper traveler can follow parts of her story, gathering marks from places that remember her work.",
+      "explore": "Print Traveling Clara Barton and the worksheet. Choose one stop or ask an adult to help send the traveler by post. Check site access and mailing instructions first.",
+      "missions": {
+        "notice": "Choose three supplies you would pack for a helper.",
+        "wonder": "Locate a place on the traveler you have heard of.",
+        "imagine": "Which mark would you like to collect next?"
+      }
+    },
+    {
+      "id": "adv-howard",
+      "park": "howard",
+      "title": "A ranger’s watchful eye",
+      "art": "howard",
+      "kind": "Bonus",
+      "tags": ["Nature", "Hiking"],
+      "story": "A park ranger can learn a lot from a patch of ground. Was the soil packed by footsteps? Where did the rain go? In a county full of parks and trails, small observations can help people care for the places that everyone shares.",
+      "explore": "Try Centennial Park South as a starting point, or choose another county park from the map. The directions link is for Centennial South. The county announces ceremony locations separately.",
+      "missions": {
+        "notice": "Look for a sign that helps protect wildlife.",
+        "wonder": "Find a place rainwater might collect.",
+        "imagine": "Choose one improvement you would suggest to a ranger."
+      }
+    },
+    {
+      "id": "adv-bepa",
+      "park": "bepa",
+      "title": "A house full of courage",
+      "art": "bepa",
+      "kind": "Bonus",
+      "tags": ["History", "Indoor"],
+      "story": "The National Woman’s Party worked from this house near the Capitol. Suffragists fought for women’s right to vote, and some went to jail for protesting. Look closely at the Junior Suffragist design. A little jail door remembers their courage.",
+      "explore": "Check when the house is open. Bring the activity book and pick a symbol or a story you want to understand better.",
+      "missions": {
+        "notice": "Find a symbol that carries a message.",
+        "wonder": "Design a banner for something fair.",
+        "imagine": "Ask why someone might wear a jail door pin."
+      }
+    },
+    {
+      "id": "adv-frsp",
+      "park": "frsp",
+      "title": "Four pieces of a story",
+      "art": "frsp",
+      "kind": "Bonus",
+      "tags": ["History", "Hiking", "Indoor"],
+      "story": "The Civil War reached homes, woods and roads around Fredericksburg. A wall that once marked a boundary could become a shelter in battle. Four different landscapes tell parts of this history, just as four curved patches fit around one central circle.",
+      "explore": "Choose one battlefield. Download its book or ask at the Fredericksburg or Chancellorsville visitor center. Check the route to your chosen site separately. You can return for other chapters whenever you like.",
+      "missions": {
+        "fredericksburg": "Fredericksburg — imagine how the fighting changed a family’s street.",
+        "chancellorsville": "Chancellorsville — look for where fields meet woods.",
+        "wilderness": "Wilderness — imagine trying to see through dense trees.",
+        "spotsylvania": "Spotsylvania — find a place where the ground tells a story."
+      }
+    }
+  ],
+  "programs": [
+    {
+      "id": "prog-catoctin-jr",
+      "adventure": "adv-catoctin",
+      "name": "Catoctin Mountain Park Junior Ranger",
+      "availability": "confirmed",
+      "details": "Pick up the all-ages activity book at the visitor center or download it. The park accepts completed books by mail and returns them with a badge.",
+      "source": "https://www.nps.gov/cato/learn/kidsyouth/index.htm",
+      "checked": "2026-12-28"
+    },
+    {
+      "id": "prog-angler",
+      "adventure": "adv-catoctin",
+      "name": "Junior Ranger Angler",
+      "availability": "confirmed",
+      "details": "Download the fishing booklet. Follow the mailing instructions on the park page for this separate national award.",
+      "source": "https://www.nps.gov/cato/learn/kidsyouth/index.htm",
+      "checked": "2026-12-28"
+    },
+    {
+      "id": "prog-antietam-jr",
+      "adventure": "adv-antietam",
+      "name": "Antietam National Battlefield Junior Ranger",
+      "availability": "confirmed",
+      "details": "Print the booklet for ages 6 and under, 6–8 or 9 and up. Show your work to a ranger or volunteer at the visitor center for a badge.",
+      "source": "https://www.nps.gov/anti/learn/kidsyouth/junior-ranger.htm",
+      "checked": "2026-12-28"
+    },
+    {
+      "id": "prog-co-canal-jr",
+      "adventure": "adv-co-canal",
+      "name": "C&O Canal Junior Ranger",
+      "availability": "confirmed",
+      "details": "Choose the English or Spanish book. An adult can send pictures of the finished pages by email or mail the book to request a signed certificate and badge.",
+      "source": "https://www.nps.gov/choh/learn/kidsyouth/junior-ranger.htm",
+      "checked": "2026-12-28"
+    },
+    {
+      "id": "prog-harpers-jr",
+      "adventure": "adv-harpers-ferry",
+      "name": "Harpers Ferry Junior Ranger",
+      "availability": "confirmed",
+      "details": "All ages can download the free booklet or ask at either information desk. Check with a ranger about review and badge pickup.",
+      "source": "https://www.nps.gov/hafe/learn/kidsyouth/beajuniorranger.htm",
+      "checked": "2026-12-28"
+    },
+    {
+      "id": "prog-greatfalls-jr",
+      "adventure": "adv-great-falls",
+      "name": "Great Falls Park Junior Ranger",
+      "availability": "confirmed",
+      "details": "Choose the Great Falls book from the Parkway collection. Return it to staff or mail it for a badge and certificate.",
+      "source": "https://www.nps.gov/gwmp/learn/kidsyouth/beajuniorranger.htm",
+      "checked": "2026-12-28"
+    },
+    {
+      "id": "prog-shenandoah-jr",
+      "adventure": "adv-shenandoah",
+      "name": "Shenandoah National Park Junior Ranger",
+      "availability": "confirmed",
+      "details": "Ages 7–12 with an adult. Pick up a book at Byrd or Dickey Ridge. Do Arrowhead Adventures and five more pages, attend a ranger program, get a signature and return for review.",
+      "source": "https://www.nps.gov/shen/learn/kidsyouth/junior-ranger.htm",
+      "checked": "2026-12-28"
+    },
+    {
+      "id": "prog-shen-virtual",
+      "adventure": "adv-shenandoah",
+      "name": "Shenandoah Virtual Junior Ranger",
+      "availability": "confirmed",
+      "details": "Finish the online activities and virtual pledge for a printable souvenir. This digital activity is separate from the in-person badge.",
+      "source": "https://www.nps.gov/articles/000/shen-virtual-jr-ranger.htm",
+      "checked": "2026-12-28"
+    },
+    {
+      "id": "prog-gettysburg",
+      "adventure": "adv-gettysburg",
+      "name": "Gettysburg National Military Park Junior Ranger",
+      "availability": "confirmed",
+      "details": "Ask at the visitor center desk for the candidate guide. Finish at least three of seven activities and bring it back for review.",
+      "source": "https://www.nps.gov/gett/learn/kidsyouth/beajuniorranger.htm",
+      "checked": "2026-12-28"
+    },
+    {
+      "id": "prog-mchenry",
+      "adventure": "adv-fort-mchenry",
+      "name": "Fort McHenry Junior Ranger",
+      "availability": "confirmed",
+      "details": "Download the activity booklet and bring it completed to the fort for your badge. Check for paper copies before you go.",
+      "source": "https://www.nps.gov/fomc/planyourvisit/justforkids.htm",
+      "checked": "2026-12-28"
+    },
+    {
+      "id": "prog-banner",
+      "adventure": "adv-fort-mchenry",
+      "name": "Star-Spangled Banner Trail",
+      "availability": "confirmed",
+      "details": "Follow the trail’s separate online activities about the flag and Chesapeake Bay. See the submission instructions for ranger review.",
+      "source": "https://www.nps.gov/thingstodo/star-spangled-banner-trail-junior-ranger.htm",
+      "checked": "2026-12-28"
+    },
+    {
+      "id": "prog-rockcreek-basic",
+      "adventure": "adv-rock-creek",
+      "name": "Basic Junior Ranger",
+      "availability": "confirmed",
+      "details": "Ask for a Basic book at a visitor center. Park pages disagree on ages and mail service. Check with staff for a younger child.",
+      "source": "https://www.nps.gov/rocr/learn/kidsyouth/index.htm",
+      "checked": "2026-12-28"
+    },
+    {
+      "id": "prog-rockcreek-adv",
+      "adventure": "adv-rock-creek",
+      "name": "Rock Creek Junior Ranger",
+      "availability": "confirmed",
+      "details": "Ask for the Advanced book for older children. Confirm the age cutoff and review process in person. Both books share one park award in this passport.",
+      "source": "https://www.nps.gov/rocr/learn/kidsyouth/junior-ranger.htm",
+      "checked": "2026-12-28"
+    },
+    {
+      "id": "prog-forest",
+      "adventure": "adv-prince-william",
+      "name": "Prince William Forest Park Junior Ranger",
+      "availability": "confirmed",
+      "details": "All ages can print the workbook or pick one up at the visitor center. Mailing the finished book is an option for the badge.",
+      "source": "https://www.nps.gov/prwi/learn/kidsyouth/junior-ranger.htm",
+      "checked": "2026-12-28"
+    },
+    {
+      "id": "prog-manassas-jr",
+      "adventure": "adv-manassas",
+      "name": "Manassas National Battlefield Junior Ranger",
+      "availability": "confirmed",
+      "details": "Ask at Henry Hill for the activity sheet for ages 3–12. Finish it and return for the pledge and badge.",
+      "source": "https://www.nps.gov/mana/planyourvisit/beajuniorranger.htm",
+      "checked": "2026-12-28"
+    },
+    {
+      "id": "prog-chesapeake",
+      "adventure": "adv-chesapeake",
+      "name": "Chesapeake Trail Junior Ranger",
+      "availability": "confirmed",
+      "details": "Choose the trailwide book or the Susquehanna scavenger hunt at the Zimmerman Center. An adult can submit by mail or email.",
+      "source": "https://www.nps.gov/cajo/learn/kidsyouth/junior-ranger.htm",
+      "checked": "2026-12-28"
+    },
+    {
+      "id": "prog-hampton-jr",
+      "adventure": "adv-hampton",
+      "name": "Hampton National Historic Site Junior Ranger",
+      "availability": "confirmed",
+      "details": "Download the booklet before visiting. A grown-up can submit the finished pages digitally to request a badge by mail.",
+      "source": "https://www.nps.gov/hamp/learn/kidsyouth/index.htm",
+      "checked": "2026-12-28"
+    },
+    {
+      "id": "prog-monocacy",
+      "adventure": "adv-monocacy",
+      "name": "Monocacy Junior Ranger",
+      "availability": "confirmed",
+      "details": "Pick up the booklet at the visitor center or request it by email. Complete five activities and mail it to the park for review. The park returns your book with a signed certificate and badge.",
+      "source": "https://www.nps.gov/mono/learn/kidsyouth/beajuniorranger.htm",
+      "checked": "2026-12-28"
+    },
+    {
+      "id": "prog-lil",
+      "adventure": "adv-glen-echo",
+      "name": "Lil’ Junior Ranger",
+      "availability": "confirmed",
+      "details": "Ages 3–6 can try the little explorers’ booklet. Pick one up or print it. Ask a ranger to review it or return by mail.",
+      "source": "https://www.nps.gov/glec/learn/kidsyouth/beajuniorranger.htm",
+      "checked": "2026-12-28"
+    },
+    {
+      "id": "prog-rights",
+      "adventure": "adv-glen-echo",
+      "name": "Civil Rights Junior Ranger",
+      "availability": "confirmed",
+      "details": "Pick up or print this separate booklet on civil rights. Return the finished activities for a special badge.",
+      "source": "https://www.nps.gov/glec/learn/kidsyouth/beajuniorranger.htm",
+      "checked": "2026-12-28"
+    },
+    {
+      "id": "prog-wolf",
+      "adventure": "adv-wolf-trap",
+      "name": "Wolf Trap Junior Ranger",
+      "availability": "confirmed",
+      "details": "Ask at the ranger station. Finish the half of the booklet for your age. The park offers a badge or patch. Record the one you receive.",
+      "source": "https://www.nps.gov/wotr/learn/kidsyouth/junior-ranger.htm",
+      "checked": "2026-12-28"
+    },
+    {
+      "id": "prog-greenbelt",
+      "adventure": "adv-greenbelt",
+      "name": "Greenbelt Park Junior Ranger",
+      "availability": "confirmed",
+      "details": "Ages 5 and up can get the free booklet near the campground at the ranger station. Ask which award is available.",
+      "source": "https://www.nps.gov/thingstodo/junior-ranger-booklet-free.htm",
+      "checked": "2026-12-28"
+    },
+    {
+      "id": "prog-keaq",
+      "adventure": "adv-kenilworth",
+      "name": "Kenilworth Aquatic Gardens Junior Ranger",
+      "availability": "confirmed",
+      "details": "Ask for the book at the visitor center. Try the puzzles and scavenger hunt, then bring your work back for a ranger to review.",
+      "source": "https://www.nps.gov/thingstodo/nace-junior-ranger.htm",
+      "checked": "2026-12-28"
+    },
+    {
+      "id": "prog-fowa",
+      "adventure": "adv-fort-washington",
+      "name": "Fort Washington Park Junior Ranger",
+      "availability": "confirmed",
+      "details": "Ask for the park booklet at the visitor center or contact the park to request one by mail. Check the activity requirements and award with staff.",
+      "source": "https://www.nps.gov/thingstodo/nace-junior-ranger.htm",
+      "checked": "2026-12-28"
+    },
+    {
+      "id": "prog-appa-jr",
+      "adventure": "adv-appa",
+      "name": "A.T. Adventure Guide",
+      "availability": "confirmed",
+      "details": "Complete the Harpers Ferry A.T. Adventure Guide and return it to the Conservancy. This is separate from the historical park program. Record whichever award you receive.",
+      "source": "https://appalachiantrail.org/experience/visit-us/harpers-ferry-visitor-center/",
+      "checked": "2026-12-28",
+      "more": "https://www.nps.gov/appa/learn/kidsyouth/upload/AT_HAFE_Adventure_Guide-2.pdf"
+    },
+    {
+      "id": "prog-seneca-jr",
+      "adventure": "adv-seneca",
+      "name": "Seneca Creek State Park Junior Ranger",
+      "availability": "confirmed",
+      "details": "In the adventure booklet, complete three activities through age six, five for ages seven to nine, or eight from age eleven. The instructions overlap at age ten, so check with the park. Show the office or have an adult email photos of your work. The six-signature adventure card is an alternative for the same program.",
+      "source": "https://dnr.maryland.gov/publiclands/Documents/Seneca-Creek/scsp_JR-Rangers-Booklet.pdf#page=2",
+      "checked": "2026-12-28",
+      "more": "https://dnr.maryland.gov/publiclands/Documents/Seneca-Creek/SCSP_Self-Guided-Junior-Rangers-Flyer-and-Handouts.pdf"
+    },
+    {
+      "id": "prog-patux-jr",
+      "adventure": "adv-patux",
+      "name": "Patuxent Research Refuge Junior Ranger",
+      "availability": "confirmed",
+      "details": "Ask inside the National Wildlife Visitor Center for the free self-guided Junior Ranger patch program. Check building hours before heading out.",
+      "source": "https://www.fws.gov/locations/patuxent-research-refuge/ranger-led-programs",
+      "checked": "2026-12-28"
+    },
+    {
+      "id": "prog-sky-jr",
+      "adventure": "adv-sky",
+      "name": "Sky Meadows State Park Junior Ranger",
+      "availability": "pending",
+      "details": "The park lists a self-guided badge for ages five through twelve. Download the booklet or ask at the visitor center. Confirm that the seasonal offer is running before making a special trip.",
+      "source": "https://www.dcr.virginia.gov/state-parks/junior-rangers",
+      "checked": "2026-12-28",
+      "more": "https://www.dcr.virginia.gov/state-parks/event?id=2026-02-13-12-25-37-384930-h8u"
+    },
+    {
+      "id": "prog-cebe-jr",
+      "adventure": "adv-cebe",
+      "name": "Cedar Creek & Belle Grove Junior Ranger",
+      "availability": "confirmed",
+      "details": "Ask for the all-ages book and return it to the national park visitor center. The park also offers mail review and an online activity.",
+      "source": "https://www.nps.gov/thingstodo/cebe-be-a-junior-ranger.htm",
+      "checked": "2026-12-28",
+      "more": "https://www.nps.gov/articles/000/online-junior-ranger-cedar-creek-and-belle-grove-national-historical-park.htm"
+    },
+    {
+      "id": "prog-oxhi-jr",
+      "adventure": "adv-oxhi",
+      "name": "Oxon Cove Park & Oxon Hill Farm Junior Ranger",
+      "availability": "confirmed",
+      "details": "Return the activity book to a ranger for a badge, patch and certificate. The park especially welcomes ages seven to thirteen and invites younger explorers too. Check each item you actually receive.",
+      "source": "https://www.nps.gov/oxhi/learn/kidsyouth/beajuniorranger.htm",
+      "checked": "2026-12-28"
+    },
+    {
+      "id": "prog-gwmp-jr",
+      "adventure": "adv-gwmp",
+      "name": "George Washington Memorial Parkway Junior Ranger",
+      "availability": "confirmed",
+      "details": "Choose the parkway-wide booklet. Give it to staff or mail it to park headquarters for review. Great Falls, Glen Echo and Fort Hunt have their own activities.",
+      "source": "https://www.nps.gov/gwmp/learn/kidsyouth/beajuniorranger.htm",
+      "checked": "2026-12-28"
+    },
+    {
+      "id": "prog-hunt-jr",
+      "adventure": "adv-hunt",
+      "name": "Fort Hunt Park Junior Ranger",
+      "availability": "confirmed",
+      "details": "Download the Fort Hunt activity book from the parkway list. Arrange review with park staff or mail the book to headquarters. This badge is separate from the general parkway award.",
+      "source": "https://www.nps.gov/gwmp/learn/kidsyouth/beajuniorranger.htm",
+      "checked": "2026-12-28"
+    },
+    {
+      "id": "prog-this-jr",
+      "adventure": "adv-this",
+      "name": "Theodore Roosevelt Island Junior Ranger",
+      "availability": "confirmed",
+      "details": "Complete the island book. Arrange badge review before visiting. Glen Echo lists occasional swearing-in opportunities for this booklet, so check with a ranger before traveling there.",
+      "source": "https://www.nps.gov/this/learn/kidsyouth/index.htm",
+      "checked": "2026-12-28",
+      "more": "https://www.nps.gov/glec/learn/kidsyouth/beajuniorranger.htm"
+    },
+    {
+      "id": "prog-arho-jr",
+      "adventure": "adv-arho",
+      "name": "Arlington House Junior Ranger",
+      "availability": "confirmed",
+      "details": "Take the Arlington House activity book to a park ranger for review and a Junior Ranger badge. Check the memorial’s own visitor information for access.",
+      "source": "https://www.nps.gov/arho/learn/kidsyouth/upload/ARHO_Junior_Ranger_Booklet_WEB_508.pdf#page=2",
+      "checked": "2026-12-28"
+    },
+    {
+      "id": "prog-whho-jr",
+      "adventure": "adv-whho",
+      "name": "White House & President’s Park Junior Ranger",
+      "availability": "confirmed",
+      "details": "Ask at the visitor center desk. Complete at least four activities and share something you learned there for a badge and a certificate you can stamp.",
+      "source": "https://www.nps.gov/whho/learn/kidsyouth/index.htm",
+      "checked": "2026-12-28"
+    },
+    {
+      "id": "prog-foth-jr",
+      "adventure": "adv-foth",
+      "name": "Ford’s Theatre Junior Ranger",
+      "availability": "confirmed",
+      "details": "Ask a ranger for the activity book or request it ahead. Explore the museum, theatre and Petersen House as available. Share your answers and take the pledge with a ranger.",
+      "source": "https://www.nps.gov/foth/learn/kidsyouth/kidsyouth.htm",
+      "checked": "2026-12-28",
+      "more": "https://www.nps.gov/foth/planyourvisit/index.htm"
+    },
+    {
+      "id": "prog-nama-jr",
+      "adventure": "adv-nama",
+      "name": "National Mall & Memorial Parks Junior Ranger",
+      "availability": "confirmed",
+      "details": "Look for the National Mall book. Check current badge supplies with staff. Exploring several memorials with this book earns one Mall award.",
+      "source": "https://www.nps.gov/mlkm/planyourvisit/things2do.htm",
+      "checked": "2026-12-28",
+      "more": "https://www.nps.gov/planyourvisit/event-details.htm?id=D53A5B25-094E-39B4-5E884BD2BAB0F9F7"
+    },
+    {
+      "id": "prog-frdo-jr",
+      "adventure": "adv-frdo",
+      "name": "Frederick Douglass National Historic Site Junior Ranger",
+      "availability": "confirmed",
+      "details": "Choose at least eight activities and return the booklet to the visitor center for a pledge and badge. The park also accepts work by email or post.",
+      "source": "https://www.nps.gov/frdo/learn/kidsyouth/index.htm",
+      "checked": "2026-12-28"
+    },
+    {
+      "id": "prog-mamc-jr",
+      "adventure": "adv-mamc",
+      "name": "Mary McLeod Bethune Council House Junior Ranger",
+      "availability": "confirmed",
+      "details": "Pick up or request the Council House booklet. Have an adult mail the finished book to the address on the program page for the signed certificate and badge.",
+      "source": "https://home.nps.gov/mamc/learn/kidsyouth/beajuniorranger.htm",
+      "checked": "2026-12-28",
+      "more": "https://www.nps.gov/thingstodo/nace-junior-ranger.htm"
+    },
+    {
+      "id": "prog-cawo-jr",
+      "adventure": "adv-cawo",
+      "name": "Carter G. Woodson Home Junior Ranger",
+      "availability": "confirmed",
+      "details": "Download the site booklet. Ask an adult to email or mail the finished work to the park for a badge and certificate. You can finish away from the house.",
+      "source": "https://www.nps.gov/cawo/learn/kidsyouth/index.htm",
+      "checked": "2026-12-28"
+    },
+    {
+      "id": "prog-clba-jr",
+      "adventure": "adv-clba",
+      "name": "Traveling Clara Barton",
+      "availability": "confirmed",
+      "details": "Gather the marks of all six listed sites in person or by mail. Return the traveler and worksheet to Clara Barton NHS. This Civil War award may take several outings.",
+      "source": "https://www.nps.gov/clba/learn/kidsyouth/travelingcb.htm",
+      "checked": "2026-12-28"
+    },
+    {
+      "id": "prog-howard-jr",
+      "adventure": "adv-howard",
+      "name": "Honorary Junior Park Ranger",
+      "availability": "confirmed",
+      "details": "Print the county book or ask at a pop-up. Complete five official tasks, then register for an awards ceremony to receive the honorary Junior Park Ranger badge. Check for openings first.",
+      "source": "https://www.howardcountymd.gov/natural-resources",
+      "checked": "2026-12-28"
+    },
+    {
+      "id": "prog-bepa-jr",
+      "adventure": "adv-bepa",
+      "name": "Junior Suffragist",
+      "availability": "confirmed",
+      "details": "Complete the activity book and take the pledge with staff. This special Junior Suffragist badge belongs in the collection and is separate from the Junior Ranger goal.",
+      "source": "https://www.nps.gov/bepa/learn/kidsyouth/upload/bepa_junior_suffragist_book.pdf#page=3",
+      "checked": "2026-12-28",
+      "more": "https://www.nps.gov/nama/learn/kidsyouth/beajuniorranger.htm"
+    },
+    {
+      "id": "prog-frsp-jr",
+      "adventure": "adv-frsp",
+      "name": "Battlefield patch collection",
+      "availability": "confirmed",
+      "details": "Each completed battlefield book earns its own curved rocker. Record the central park patch just once. Staff review books at the visitor centers or accept them by mail or email.",
+      "source": "https://www.nps.gov/thingstodo/frsp-junior-ranger.htm",
+      "checked": "2026-12-28",
+      "more": "https://www.nps.gov/frsp/learn/kidsyouth/junior-ranger.htm"
+    }
+  ],
+  "collectibles": [
+    {
+      "id": "cato-stamp",
+      "adventure": "adv-catoctin",
+      "type": "stamp",
+      "name": "Passport cancellation",
+      "status": "confirmed",
+      "source": "https://www.nps.gov/cato/planyourvisit/cognitive-learning-disabilities.htm",
+      "checked": "2026-12-28"
+    },
+    {
+      "id": "anti-stamp",
+      "adventure": "adv-antietam",
+      "type": "stamp",
+      "name": "Passport cancellation",
+      "status": "unknown"
+    },
+    {
+      "id": "choh-stamp",
+      "adventure": "adv-co-canal",
+      "type": "stamp",
+      "name": "Passport cancellation",
+      "status": "unknown"
+    },
+    {
+      "id": "hafe-stamp",
+      "adventure": "adv-harpers-ferry",
+      "type": "stamp",
+      "name": "Passport cancellation",
+      "status": "unknown"
+    },
+    {
+      "id": "grfa-stamp",
+      "adventure": "adv-great-falls",
+      "type": "stamp",
+      "name": "Passport cancellation",
+      "status": "unknown"
+    },
+    {
+      "id": "shen-stamp",
+      "adventure": "adv-shenandoah",
+      "type": "stamp",
+      "name": "Passport cancellation",
+      "status": "unknown"
+    },
+    {
+      "id": "gett-stamp",
+      "adventure": "adv-gettysburg",
+      "type": "stamp",
+      "name": "Passport cancellation",
+      "status": "unknown"
+    },
+    {
+      "id": "fomc-stamp",
+      "adventure": "adv-fort-mchenry",
+      "type": "stamp",
+      "name": "Passport cancellation",
+      "status": "unknown"
+    },
+    {
+      "id": "rocr-stamp",
+      "adventure": "adv-rock-creek",
+      "type": "stamp",
+      "name": "Passport cancellation",
+      "status": "unknown"
+    },
+    {
+      "id": "prwi-stamp",
+      "adventure": "adv-prince-william",
+      "type": "stamp",
+      "name": "Passport cancellation",
+      "status": "unknown"
+    },
+    {
+      "id": "mana-stamp",
+      "adventure": "adv-manassas",
+      "type": "stamp",
+      "name": "Passport cancellation",
+      "status": "unknown"
+    },
+    {
+      "id": "cajo-stamp",
+      "adventure": "adv-chesapeake",
+      "type": "stamp",
+      "name": "Passport cancellation",
+      "status": "unknown"
+    },
+    {
+      "id": "hamp-stamp",
+      "adventure": "adv-hampton",
+      "type": "stamp",
+      "name": "Passport cancellation",
+      "status": "unknown"
+    },
+    {
+      "id": "mono-stamp",
+      "adventure": "adv-monocacy",
+      "type": "stamp",
+      "name": "Passport cancellation",
+      "status": "unknown"
+    },
+    {
+      "id": "glec-stamp",
+      "adventure": "adv-glen-echo",
+      "type": "stamp",
+      "name": "Passport cancellation",
+      "status": "unknown"
+    },
+    {
+      "id": "wotr-stamp",
+      "adventure": "adv-wolf-trap",
+      "type": "stamp",
+      "name": "Passport cancellation",
+      "status": "unknown"
+    },
+    {
+      "id": "gree-stamp",
+      "adventure": "adv-greenbelt",
+      "type": "stamp",
+      "name": "Passport cancellation",
+      "status": "unknown"
+    },
+    {
+      "id": "keaq-stamp",
+      "adventure": "adv-kenilworth",
+      "type": "stamp",
+      "name": "Passport cancellation",
+      "status": "unknown"
+    },
+    {
+      "id": "fowa-stamp",
+      "adventure": "adv-fort-washington",
+      "type": "stamp",
+      "name": "Passport cancellation",
+      "status": "unknown"
+    },
+    {
+      "id": "catoctin-jr-badge",
+      "adventure": "adv-catoctin",
+      "program": "prog-catoctin-jr",
+      "type": "badge",
+      "name": "Junior Ranger",
+      "status": "confirmed"
+    },
+    {
+      "id": "angler-badge",
+      "adventure": "adv-catoctin",
+      "program": "prog-angler",
+      "type": "badge",
+      "name": "Junior Ranger Angler",
+      "status": "confirmed"
+    },
+    {
+      "id": "antietam-jr-badge",
+      "adventure": "adv-antietam",
+      "program": "prog-antietam-jr",
+      "type": "badge",
+      "name": "Junior Ranger",
+      "status": "confirmed"
+    },
+    {
+      "id": "co-canal-jr-badge",
+      "adventure": "adv-co-canal",
+      "program": "prog-co-canal-jr",
+      "type": "badge",
+      "name": "Junior Ranger",
+      "status": "confirmed"
+    },
+    {
+      "id": "co-canal-jr-certificate",
+      "adventure": "adv-co-canal",
+      "program": "prog-co-canal-jr",
+      "type": "certificate",
+      "name": "Junior Ranger",
+      "status": "confirmed"
+    },
+    {
+      "id": "harpers-jr-badge",
+      "adventure": "adv-harpers-ferry",
+      "program": "prog-harpers-jr",
+      "type": "badge",
+      "name": "Junior Ranger",
+      "status": "unknown"
+    },
+    {
+      "id": "greatfalls-jr-badge",
+      "adventure": "adv-great-falls",
+      "program": "prog-greatfalls-jr",
+      "type": "badge",
+      "name": "Junior Ranger",
+      "status": "confirmed"
+    },
+    {
+      "id": "greatfalls-jr-certificate",
+      "adventure": "adv-great-falls",
+      "program": "prog-greatfalls-jr",
+      "type": "certificate",
+      "name": "Junior Ranger",
+      "status": "confirmed"
+    },
+    {
+      "id": "shenandoah-jr-badge",
+      "adventure": "adv-shenandoah",
+      "program": "prog-shenandoah-jr",
+      "type": "badge",
+      "name": "Junior Ranger",
+      "status": "confirmed"
+    },
+    {
+      "id": "gettysburg-patch",
+      "adventure": "adv-gettysburg",
+      "program": "prog-gettysburg",
+      "type": "patch",
+      "name": "Junior Ranger",
+      "status": "confirmed"
+    },
+    {
+      "id": "gettysburg-certificate",
+      "adventure": "adv-gettysburg",
+      "program": "prog-gettysburg",
+      "type": "certificate",
+      "name": "Junior Ranger",
+      "status": "confirmed"
+    },
+    {
+      "id": "mchenry-badge",
+      "adventure": "adv-fort-mchenry",
+      "program": "prog-mchenry",
+      "type": "badge",
+      "name": "Junior Ranger",
+      "status": "confirmed"
+    },
+    {
+      "id": "banner-badge",
+      "adventure": "adv-fort-mchenry",
+      "program": "prog-banner",
+      "type": "badge",
+      "name": "Star-Spangled Banner Trail",
+      "status": "confirmed"
+    },
+    {
+      "id": "rockcreek-adv-badge",
+      "adventure": "adv-rock-creek",
+      "program": "prog-rockcreek-adv",
+      "type": "badge",
+      "name": "Rock Creek Junior Ranger",
+      "status": "confirmed"
+    },
+    {
+      "id": "forest-badge",
+      "adventure": "adv-prince-william",
+      "program": "prog-forest",
+      "type": "badge",
+      "name": "Junior Ranger",
+      "status": "confirmed"
+    },
+    {
+      "id": "manassas-jr-badge",
+      "adventure": "adv-manassas",
+      "program": "prog-manassas-jr",
+      "type": "badge",
+      "name": "Junior Ranger",
+      "status": "confirmed"
+    },
+    {
+      "id": "chesapeake-badge",
+      "adventure": "adv-chesapeake",
+      "program": "prog-chesapeake",
+      "type": "badge",
+      "name": "Chesapeake Trail Junior Ranger",
+      "status": "confirmed"
+    },
+    {
+      "id": "hampton-jr-badge",
+      "adventure": "adv-hampton",
+      "program": "prog-hampton-jr",
+      "type": "badge",
+      "name": "Junior Ranger",
+      "status": "confirmed"
+    },
+    {
+      "id": "lil-badge",
+      "adventure": "adv-glen-echo",
+      "program": "prog-lil",
+      "type": "badge",
+      "name": "Lil’ Junior Ranger",
+      "status": "confirmed"
+    },
+    {
+      "id": "rights-badge",
+      "adventure": "adv-glen-echo",
+      "program": "prog-rights",
+      "type": "badge",
+      "name": "Civil Rights Junior Ranger",
+      "status": "confirmed"
+    },
+    {
+      "id": "wolf-choice",
+      "adventure": "adv-wolf-trap",
+      "program": "prog-wolf",
+      "type": "choice",
+      "name": "Junior Ranger",
+      "status": "confirmed"
+    },
+    {
+      "id": "greenbelt-choice",
+      "adventure": "adv-greenbelt",
+      "program": "prog-greenbelt",
+      "type": "choice",
+      "name": "Junior Ranger",
+      "status": "confirmed"
+    },
+    {
+      "id": "keaq-badge",
+      "adventure": "adv-kenilworth",
+      "program": "prog-keaq",
+      "type": "badge",
+      "name": "Junior Ranger",
+      "status": "confirmed"
+    },
+    {
+      "id": "keaq-certificate",
+      "adventure": "adv-kenilworth",
+      "program": "prog-keaq",
+      "type": "certificate",
+      "name": "Junior Ranger",
+      "status": "unknown"
+    },
+    {
+      "id": "fowa-badge",
+      "adventure": "adv-fort-washington",
+      "program": "prog-fowa",
+      "type": "badge",
+      "name": "Junior Ranger",
+      "status": "confirmed"
+    },
+    {
+      "id": "fowa-certificate",
+      "adventure": "adv-fort-washington",
+      "program": "prog-fowa",
+      "type": "certificate",
+      "name": "Junior Ranger",
+      "status": "unknown"
+    },
+    {
+      "id": "monocacy-badge",
+      "adventure": "adv-monocacy",
+      "type": "badge",
+      "program": "prog-monocacy",
+      "name": "Junior Ranger",
+      "status": "confirmed"
+    },
+    {
+      "id": "monocacy-certificate",
+      "adventure": "adv-monocacy",
+      "type": "certificate",
+      "program": "prog-monocacy",
+      "name": "Junior Ranger",
+      "status": "confirmed"
+    },
+    {
+      "id": "harpers-jr-certificate",
+      "adventure": "adv-harpers-ferry",
+      "program": "prog-harpers-jr",
+      "type": "certificate",
+      "name": "Junior Ranger",
+      "status": "confirmed",
+      "source": "https://home.nps.gov/hafe/learn/kidsyouth/upload/HAFE_JuniorRangerBooklet_508Compliant-final.pdf#page=23",
+      "checked": "2026-12-28"
+    },
+    {
+      "id": "appa-jr-choice",
+      "adventure": "adv-appa",
+      "type": "choice",
+      "status": "confirmed",
+      "name": "Appalachian Trail",
+      "program": "prog-appa-jr",
+      "source": "https://www.nps.gov/appa/learn/kidsyouth/upload/AT_HAFE_Adventure_Guide-2.pdf#page=18",
+      "checked": "2026-12-28"
+    },
+    {
+      "id": "appa-passport-stamp",
+      "adventure": "adv-appa",
+      "type": "stamp",
+      "name": "Passport",
+      "status": "unknown"
+    },
+    {
+      "id": "seneca-jr-patch",
+      "adventure": "adv-seneca",
+      "type": "patch",
+      "status": "confirmed",
+      "name": "Junior Ranger",
+      "program": "prog-seneca-jr"
+    },
+    {
+      "id": "patux-jr-patch",
+      "adventure": "adv-patux",
+      "type": "patch",
+      "status": "confirmed",
+      "name": "Junior Ranger",
+      "program": "prog-patux-jr"
+    },
+    {
+      "id": "sky-jr-badge",
+      "adventure": "adv-sky",
+      "type": "badge",
+      "status": "pending",
+      "name": "Junior Ranger",
+      "program": "prog-sky-jr"
+    },
+    {
+      "id": "cebe-jr-badge",
+      "adventure": "adv-cebe",
+      "type": "badge",
+      "status": "confirmed",
+      "name": "Junior Ranger",
+      "program": "prog-cebe-jr"
+    },
+    {
+      "id": "cebe-passport-stamp",
+      "adventure": "adv-cebe",
+      "type": "stamp",
+      "name": "Passport",
+      "status": "unknown"
+    },
+    {
+      "id": "oxhi-jr-badge",
+      "adventure": "adv-oxhi",
+      "type": "badge",
+      "status": "confirmed",
+      "name": "Junior Ranger",
+      "program": "prog-oxhi-jr"
+    },
+    {
+      "id": "oxhi-jr-patch",
+      "adventure": "adv-oxhi",
+      "type": "patch",
+      "status": "confirmed",
+      "name": "Junior Ranger",
+      "program": "prog-oxhi-jr"
+    },
+    {
+      "id": "oxhi-jr-certificate",
+      "adventure": "adv-oxhi",
+      "type": "certificate",
+      "status": "confirmed",
+      "name": "Junior Ranger",
+      "program": "prog-oxhi-jr"
+    },
+    {
+      "id": "oxhi-passport-stamp",
+      "adventure": "adv-oxhi",
+      "type": "stamp",
+      "name": "Passport",
+      "status": "unknown"
+    },
+    {
+      "id": "gwmp-jr-badge",
+      "adventure": "adv-gwmp",
+      "type": "badge",
+      "status": "confirmed",
+      "name": "Junior Ranger",
+      "program": "prog-gwmp-jr"
+    },
+    {
+      "id": "gwmp-jr-certificate",
+      "adventure": "adv-gwmp",
+      "type": "certificate",
+      "status": "confirmed",
+      "name": "Junior Ranger",
+      "program": "prog-gwmp-jr"
+    },
+    {
+      "id": "gwmp-passport-stamp",
+      "adventure": "adv-gwmp",
+      "type": "stamp",
+      "name": "Passport",
+      "status": "unknown"
+    },
+    {
+      "id": "hunt-jr-badge",
+      "adventure": "adv-hunt",
+      "type": "badge",
+      "status": "confirmed",
+      "name": "Junior Ranger",
+      "program": "prog-hunt-jr"
+    },
+    {
+      "id": "hunt-jr-certificate",
+      "adventure": "adv-hunt",
+      "type": "certificate",
+      "status": "confirmed",
+      "name": "Junior Ranger",
+      "program": "prog-hunt-jr"
+    },
+    {
+      "id": "hunt-passport-stamp",
+      "adventure": "adv-hunt",
+      "type": "stamp",
+      "name": "Passport",
+      "status": "unknown"
+    },
+    {
+      "id": "this-jr-badge",
+      "adventure": "adv-this",
+      "type": "badge",
+      "status": "confirmed",
+      "name": "Junior Ranger",
+      "program": "prog-this-jr"
+    },
+    {
+      "id": "this-passport-stamp",
+      "adventure": "adv-this",
+      "type": "stamp",
+      "name": "Passport",
+      "status": "unknown"
+    },
+    {
+      "id": "arho-jr-badge",
+      "adventure": "adv-arho",
+      "type": "badge",
+      "status": "confirmed",
+      "name": "Junior Ranger",
+      "program": "prog-arho-jr"
+    },
+    {
+      "id": "arho-passport-stamp",
+      "adventure": "adv-arho",
+      "type": "stamp",
+      "name": "Passport",
+      "status": "unknown"
+    },
+    {
+      "id": "whho-jr-badge",
+      "adventure": "adv-whho",
+      "type": "badge",
+      "status": "confirmed",
+      "name": "Junior Ranger",
+      "program": "prog-whho-jr"
+    },
+    {
+      "id": "whho-jr-certificate",
+      "adventure": "adv-whho",
+      "type": "certificate",
+      "status": "confirmed",
+      "name": "Junior Ranger",
+      "program": "prog-whho-jr"
+    },
+    {
+      "id": "whho-passport-stamp",
+      "adventure": "adv-whho",
+      "type": "stamp",
+      "name": "Passport",
+      "status": "unknown"
+    },
+    {
+      "id": "foth-jr-badge",
+      "adventure": "adv-foth",
+      "type": "badge",
+      "status": "confirmed",
+      "name": "Junior Ranger",
+      "program": "prog-foth-jr",
+      "source": "https://www.nps.gov/foth/planyourvisit/index.htm",
+      "checked": "2026-12-28"
+    },
+    {
+      "id": "foth-passport-stamp",
+      "adventure": "adv-foth",
+      "type": "stamp",
+      "name": "Passport",
+      "status": "unknown"
+    },
+    {
+      "id": "nama-jr-badge",
+      "adventure": "adv-nama",
+      "type": "badge",
+      "status": "confirmed",
+      "name": "Junior Ranger",
+      "program": "prog-nama-jr",
+      "source": "https://www.nps.gov/planyourvisit/event-details.htm?id=D53A5B25-094E-39B4-5E884BD2BAB0F9F7",
+      "checked": "2026-12-28"
+    },
+    {
+      "id": "nama-passport-stamp",
+      "adventure": "adv-nama",
+      "type": "stamp",
+      "name": "Passport",
+      "status": "unknown"
+    },
+    {
+      "id": "frdo-jr-badge",
+      "adventure": "adv-frdo",
+      "type": "badge",
+      "status": "confirmed",
+      "name": "Junior Ranger",
+      "program": "prog-frdo-jr"
+    },
+    {
+      "id": "frdo-passport-stamp",
+      "adventure": "adv-frdo",
+      "type": "stamp",
+      "name": "Passport",
+      "status": "unknown"
+    },
+    {
+      "id": "mamc-jr-badge",
+      "adventure": "adv-mamc",
+      "type": "badge",
+      "status": "confirmed",
+      "name": "Junior Ranger",
+      "program": "prog-mamc-jr"
+    },
+    {
+      "id": "mamc-jr-certificate",
+      "adventure": "adv-mamc",
+      "type": "certificate",
+      "status": "confirmed",
+      "name": "Junior Ranger",
+      "program": "prog-mamc-jr"
+    },
+    {
+      "id": "mamc-passport-stamp",
+      "adventure": "adv-mamc",
+      "type": "stamp",
+      "name": "Passport",
+      "status": "unknown"
+    },
+    {
+      "id": "cawo-jr-badge",
+      "adventure": "adv-cawo",
+      "type": "badge",
+      "status": "confirmed",
+      "name": "Junior Ranger",
+      "program": "prog-cawo-jr"
+    },
+    {
+      "id": "cawo-jr-certificate",
+      "adventure": "adv-cawo",
+      "type": "certificate",
+      "status": "confirmed",
+      "name": "Junior Ranger",
+      "program": "prog-cawo-jr"
+    },
+    {
+      "id": "cawo-passport-stamp",
+      "adventure": "adv-cawo",
+      "type": "stamp",
+      "name": "Passport",
+      "status": "unknown"
+    },
+    {
+      "id": "clba-jr-badge",
+      "adventure": "adv-clba",
+      "type": "badge",
+      "status": "confirmed",
+      "name": "Civil War Junior Ranger",
+      "program": "prog-clba-jr"
+    },
+    {
+      "id": "clba-passport-stamp",
+      "adventure": "adv-clba",
+      "type": "stamp",
+      "name": "Passport",
+      "status": "unknown"
+    },
+    {
+      "id": "howard-jr-badge",
+      "adventure": "adv-howard",
+      "type": "badge",
+      "status": "confirmed",
+      "name": "Honorary Junior Park Ranger",
+      "program": "prog-howard-jr"
+    },
+    {
+      "id": "bepa-jr-badge",
+      "adventure": "adv-bepa",
+      "type": "badge",
+      "status": "confirmed",
+      "name": "Junior Suffragist",
+      "program": "prog-bepa-jr",
+      "countsTowardGoal": false
+    },
+    {
+      "id": "bepa-passport-stamp",
+      "adventure": "adv-bepa",
+      "type": "stamp",
+      "name": "Passport",
+      "status": "unknown"
+    },
+    {
+      "id": "frsp-jr-center",
+      "adventure": "adv-frsp",
+      "type": "patch",
+      "status": "confirmed",
+      "name": "Park center",
+      "program": "prog-frsp-jr"
+    },
+    {
+      "id": "frsp-jr-fredericksburg",
+      "adventure": "adv-frsp",
+      "type": "patch",
+      "status": "confirmed",
+      "name": "Fredericksburg rocker",
+      "program": "prog-frsp-jr"
+    },
+    {
+      "id": "frsp-jr-chancellorsville",
+      "adventure": "adv-frsp",
+      "type": "patch",
+      "status": "confirmed",
+      "name": "Chancellorsville rocker",
+      "program": "prog-frsp-jr"
+    },
+    {
+      "id": "frsp-jr-wilderness",
+      "adventure": "adv-frsp",
+      "type": "patch",
+      "status": "confirmed",
+      "name": "Wilderness rocker",
+      "program": "prog-frsp-jr"
+    },
+    {
+      "id": "frsp-jr-spotsylvania",
+      "adventure": "adv-frsp",
+      "type": "patch",
+      "status": "confirmed",
+      "name": "Spotsylvania rocker",
+      "program": "prog-frsp-jr"
+    },
+    {
+      "id": "frsp-passport-stamp",
+      "adventure": "adv-frsp",
+      "type": "stamp",
+      "name": "Passport",
+      "status": "unknown"
+    }
+  ],
+  "events": [
+    {
+      "id": "event-njr-day",
+      "name": "National Junior Ranger Day",
+      "adventure": null,
+      "status": "pending",
+      "registration": "Unknown",
+      "source": "https://www.nps.gov/subjects/npscelebrates/national-junior-ranger-day.htm",
+      "checked": "2026-12-28",
+      "details": "Check the park for announcements."
+    },
+    {
+      "id": "event-hampton-holidays",
+      "name": "Holidays at Hampton",
+      "adventure": "adv-hampton",
+      "status": "confirmed",
+      "registration": "Ticket required",
+      "window": ["2026-12-03", "2027-01-10"],
+      "source": "https://www.nps.gov/hamp/planyourvisit/holidays-at-hampton.htm",
+      "checked": "2026-12-28",
+      "details": "Look for the mansion decorated for the holidays. Check tour availability and ticket information with the park."
+    },
+    {
+      "id": "event-antietam-civilwar",
+      "name": "Antietam Civil War Living History",
+      "adventure": "adv-antietam",
+      "status": "recurring",
+      "registration": "Unknown",
+      "source": "https://www.nps.gov/anti/index.htm",
+      "checked": "2026-12-28",
+      "details": "Check the park for announcements."
+    },
+    {
+      "id": "event-monocacy-civilwar",
+      "name": "Monocacy living history",
+      "adventure": "adv-monocacy",
+      "status": "recurring",
+      "registration": "Unknown",
+      "source": "https://www.nps.gov/mono/index.htm",
+      "checked": "2026-12-28",
+      "details": "Check the park for announcements."
+    },
+    {
+      "id": "event-npw-2027",
+      "name": "National Park Week",
+      "adventure": null,
+      "status": "pending",
+      "registration": "Unknown",
+      "source": "https://www.nps.gov/subjects/npscelebrates/national-park-week.htm",
+      "checked": "2026-12-28",
+      "details": "Check the park for announcements."
+    },
+    {
+      "id": "event-stargazing-greatfalls",
+      "name": "Astronomy Night (Great Falls)",
+      "adventure": "adv-great-falls",
+      "status": "recurring",
+      "registration": "Unknown",
+      "source": "https://www.nps.gov/grfa/index.htm",
+      "checked": "2026-12-28",
+      "details": "Check the park for announcements."
+    },
+    {
+      "id": "event-plantrip-rockcreek",
+      "name": "Rock Creek Night Sky Program",
+      "adventure": "adv-rock-creek",
+      "status": "recurring",
+      "registration": "Unknown",
+      "source": "https://www.nps.gov/rocr/index.htm",
+      "checked": "2026-12-28",
+      "details": "Check the park for announcements."
+    },
+    {
+      "id": "event-gwmp-parkweek",
+      "name": "Parkway Junior Ranger activities",
+      "adventure": "adv-great-falls",
+      "status": "recurring",
+      "registration": "Unknown",
+      "source": "https://www.nps.gov/grfa/index.htm",
+      "checked": "2026-12-28",
+      "details": "Check the park for announcements."
+    },
+    {
+      "id": "event-nama-jr",
+      "adventure": "adv-nama",
+      "name": "Cherry Blossom Festival Junior Ranger",
+      "status": "recurring",
+      "registration": "Check with the organizer",
+      "details": "Confirm availability with the organizer before traveling.",
+      "source": "https://www.nps.gov/featurecontent/cherryblossom/events-and-activities.html",
+      "checked": "2026-12-28"
+    },
+    {
+      "id": "event-this-jr",
+      "adventure": "adv-this",
+      "name": "Candy Corner swearing-in at Glen Echo",
+      "status": "recurring",
+      "registration": "Check with the organizer",
+      "details": "Confirm availability with the organizer before traveling.",
+      "source": "https://www.nps.gov/glec/learn/kidsyouth/beajuniorranger.htm",
+      "checked": "2026-12-28"
+    },
+    {
+      "id": "event-howard-jr",
+      "adventure": "adv-howard",
+      "name": "Junior Ranger awards ceremony",
+      "status": "pending",
+      "registration": "Check with the organizer",
+      "details": "Confirm availability with the organizer before traveling.",
+      "source": "https://www.howardcountymd.gov/natural-resources",
+      "checked": "2026-12-28"
+    }
+  ]
+}

@@ -1,0 +1,178 @@
+import { chromium, webkit } from "playwright-core";
+import assert from "node:assert/strict";
+import { readFileSync, readdirSync, mkdirSync } from "node:fs";
+const url = "http://localhost:4173/ranger-quest/";
+const engine = process.env.BROWSER === "webkit" ? "webkit" : "chromium";
+const browser =
+  engine === "webkit"
+    ? await webkit.launch()
+    : await chromium.launch({
+        executablePath: process.env.CHROME_PATH || "/usr/bin/google-chrome",
+      });
+const context = await browser.newContext({
+  hasTouch: true,
+  isMobile: true,
+  viewport: { width: 390, height: 844 },
+});
+const p = await context.newPage();
+p.setDefaultTimeout(5000);
+const errors = [];
+p.on("pageerror", (e) => errors.push(e.message));
+p.on("dialog", async (d) => {
+  errors.push(d.message());
+  await d.dismiss();
+});
+p.on("request", (r) => {
+  if (!r.url().startsWith(url) && !r.url().startsWith("blob:")) errors.push(r.url());
+});
+const click = (name) => p.getByRole("button", { name, exact: true }).click();
+const nav = (name) => p.getByRole("navigation").getByText(name, { exact: true }).click();
+const snap = async (name) => {
+  await p.evaluate(() => document.fonts.ready);
+  assert(
+    await p.evaluate(() => document.documentElement.scrollWidth <= innerWidth),
+    "Overflow " + name,
+  );
+  await p.screenshot({
+    path: "temp/qa/" + engine + "-" + name + "-" + p.viewportSize().height + ".png",
+  });
+};
+mkdirSync("temp/qa", { recursive: true });
+try {
+  await p.goto(url);
+  assert.equal(await p.locator('link[rel="apple-touch-icon"]').count(), 1);
+  const manifest = JSON.parse(readFileSync("dist/branding/manifest.webmanifest", "utf8"));
+  assert.equal(manifest.display, "standalone");
+  assert.equal(new URL(manifest.start_url, url).href, url);
+  await p.waitForSelector("h1");
+  const scope = await p.evaluate(async () => (await navigator.serviceWorker.ready).scope);
+  assert.equal(scope, url);
+  await p.waitForFunction(() => navigator.serviceWorker.controller);
+  const cached = await p.evaluate(async () => {
+    const keys = await caches.keys();
+    const cache = await caches.open(keys.find((k) => k.startsWith("snally-ranger-quest-")));
+    return (await cache.keys()).map((r) => r.url);
+  });
+  for (const f of readdirSync("dist", { recursive: true, withFileTypes: true }).filter(
+    (e) => e.isFile() && e.name !== "sw.js",
+  )) {
+    const name = f.parentPath.replace(/^dist\/?/, "");
+    assert(cached.includes(url + (name ? name + "/" : "") + f.name), "Not cached " + f.name);
+  }
+  await context.setOffline(true);
+  await p.reload();
+  await p.waitForSelector("h1");
+  await snap("phone");
+  await nav("Adventures");
+  await p.waitForSelector("article");
+  await snap("browse");
+  await p.getByRole("heading", { name: "Catoctin Mountain Park" }).click();
+  await p.waitForSelector(".detail");
+  await snap("park");
+  await click("View full map");
+  await p.keyboard.press("Escape");
+  await p.getByText("Record visit", { exact: true }).click();
+  await click("Ranger 2");
+  await click("Happy");
+  await click("Disliked it");
+  await p.getByLabel("My favorite memory").fill("Test memory");
+  await p.getByLabel("Junior Ranger badge", { exact: true }).first().check();
+  await p.locator("h1").scrollIntoViewIfNeeded();
+  await snap("editor");
+  await click("Save entry");
+  await p.waitForSelector("dialog[open]");
+  await snap("award");
+  await click("Keep exploring");
+  await p.waitForSelector(".entry");
+  await p.reload();
+  await p.getByText("Test memory", { exact: true }).waitFor();
+  await snap("journal");
+  await nav("Collection");
+  await click("Official awards");
+  await p.getByText(/toward the quest · 1 of/).waitFor();
+  await p.selectOption('select[aria-label="Active ranger"]', "two");
+  await p.getByText(/toward the quest · 0 of/).waitFor();
+  await snap("collection");
+  await nav("Settings");
+  await p.getByText(/^Ready offline/).waitFor();
+  await p.getByRole("textbox", { name: "Ranger 1" }).fill("Explorer");
+  await click("Save settings");
+  await snap("saved");
+  await p.getByText("Saved", { exact: true }).waitFor();
+  const [file] = await Promise.all([p.waitForEvent("download"), click("Export JSON")]);
+  const buffer = readFileSync(await file.path());
+  assert.equal(JSON.parse(buffer).visits.length, 1);
+  await p
+    .getByLabel("Choose JSON backup")
+    .setInputFiles({ buffer, name: "test.json", mimeType: "application/json" });
+  await click("Replace passport");
+  await p.getByText("Passport restored.").waitFor();
+  for (const [width, height] of [
+    [375, 812],
+    [844, 390],
+    [507, 1024],
+    [834, 1210],
+    [1210, 834],
+    [1032, 1376],
+    [1376, 1032],
+    [1024, 1366],
+    [1366, 1024],
+    [820, 1180],
+    [1180, 820],
+    [1024, 768],
+    [1440, 1000],
+  ]) {
+    await p.setViewportSize({ width, height });
+    for (const name of ["Home", "Adventures", "Collection", "Journal", "Settings"]) {
+      await nav(name);
+      await p.waitForFunction(
+        (n) => document.querySelector("nav [aria-current]")?.textContent === n,
+        name,
+      );
+      await snap(name + width);
+    }
+  }
+  await nav("Adventures");
+  await p.getByLabel("Search adventures").fill("rocker");
+  await p.locator("article h3").click();
+  await p.getByText("Wilderness rocker patch", { exact: true }).waitFor();
+  await p.locator(".back-link").click();
+  await p.locator("article").first().waitFor();
+  assert.equal(await p.locator("article").count(), 1);
+  await click("Clear filters");
+  const guide = JSON.parse(readFileSync("src/data/guide.json", "utf8"));
+  assert.equal(await p.locator("article").count(), guide.adventures.length);
+  for (const [width, height] of [
+    [834, 1210],
+    [1376, 1032],
+  ]) {
+    await p.setViewportSize({ width, height });
+    await p.getByRole("heading", { name: "Oxon Cove Park & Oxon Hill Farm" }).click();
+    await p.waitForSelector(".detail");
+    await snap("farm" + width);
+    await p.getByText("Record visit", { exact: true }).click();
+    await p.waitForSelector(".record-page");
+    await snap("farm-entry" + width);
+    await nav("Adventures");
+  }
+  for (const adventure of guide.adventures) {
+    await p.evaluate((id) => {
+      location.hash = "adventure/" + id;
+    }, adventure.id);
+    const hero = p.locator('.detail img[src$="/art/' + adventure.art + '.webp"]');
+    await hero.waitFor();
+    await hero.evaluate((img) => img.decode());
+    assert(
+      await p.evaluate(() => document.documentElement.scrollWidth <= innerWidth),
+      adventure.id,
+    );
+  }
+  assert.deepEqual(errors, []);
+  console.log(
+    "Offline checks passed for " +
+      cached.length +
+      " resources, shared entry, award, reload, backup/restore and navigation.",
+  );
+} finally {
+  await browser.close();
+}

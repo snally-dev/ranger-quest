@@ -1,0 +1,384 @@
+:root {
+  --green: #154737;
+  --ink: #193e33;
+  --muted-ink: #616354;
+  --line: #d9ceb3;
+  --paper: #fffaf0;
+  --gold: #edbb5e;
+  --rust: #95511e;
+  --display: "Fraunces Variable", Georgia, serif;
+  font:
+    16px/1.5 "Nunito Sans Variable",
+    sans-serif;
+  color: #383d31;
+  background: #f6efdd;
+  font-synthesis: none;
+}
+* {
+  box-sizing: border-box;
+}
+body {
+  margin: 0;
+  background:
+    url("./contours.svg") repeat,
+    linear-gradient(96deg, #efe6ce50, #fffaf298 46%, #f5ebcc40);
+  min-height: 100vh;
+}
+img {
+  max-width: 100%;
+}
+svg {
+  vertical-align: middle;
+  flex-shrink: 0;
+}
+a,
+button,
+select,
+summary {
+  cursor: pointer;
+  touch-action: manipulation;
+}
+a {
+  color: var(--green);
+  font-weight: 800;
+  text-underline-offset: 4px;
+}
+button,
+input,
+textarea,
+select {
+  font: inherit;
+  color: inherit;
+}
+button,
+select {
+  border-radius: 10px;
+  padding: 9px 16px;
+  border: 1px solid #cdbf9d;
+  background: var(--paper);
+  font-weight: 750;
+  min-height: 44px;
+  max-width: 100%;
+}
+button:hover,
+select:hover {
+  border-color: var(--green);
+}
+button:disabled {
+  opacity: 0.5;
+}
+:focus-visible {
+  outline: 3px solid #d47b28;
+  outline-offset: 3px;
+}
+main:focus {
+  outline: none;
+}
+h1,
+h2,
+h3,
+blockquote,
+footer {
+  font-family: var(--display);
+  color: var(--ink);
+  margin: 0;
+  line-height: 1.15;
+  letter-spacing: -0.035em;
+}
+h1 {
+  font-size: clamp(2.4rem, 4.3vw, 3.75rem);
+  margin: 0.12em 0 0.52em;
+  font-weight: 760;
+}
+h2 {
+  font-size: clamp(1.45rem, 2.3vw, 1.9rem);
+  font-weight: 710;
+}
+h3 {
+  font-size: 1.34rem;
+  margin: 0.9em 0 0.4em;
+}
+h2 svg {
+  width: 25px;
+  height: 25px;
+  margin: -4px 10px 0 0;
+  color: var(--green);
+}
+p {
+  margin: 10px 0 18px;
+}
+p:last-child {
+  margin-bottom: 0;
+}
+blockquote {
+  margin: 1em 0;
+  font-size: 1.45rem;
+  line-height: 1.4;
+  font-style: italic;
+}
+summary {
+  padding: 12px 0;
+  font-weight: 800;
+  color: var(--green);
+}
+details {
+  margin: 12px 0;
+}
+.wrap {
+  width: min(1180px, 91%);
+  margin: auto;
+}
+main.wrap {
+  padding: 32px 0 52px;
+  min-height: 72vh;
+  overflow-wrap: anywhere;
+}
+.site-header {
+  background: #113f32;
+  color: var(--paper);
+  border-bottom: 3px solid #c69b50;
+  padding-top: env(safe-area-inset-top);
+}
+.site-header .wrap,
+.brand,
+nav,
+nav a,
+.profile,
+.button,
+.back-link,
+.textlink,
+.meta,
+.row,
+.heading,
+.heading > a {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+.site-header .wrap,
+.heading {
+  justify-content: space-between;
+}
+.site-header .wrap {
+  min-height: 84px;
+}
+.site-header a,
+.button,
+.back-link,
+.textlink,
+.heading > a {
+  text-decoration: none;
+}
+.site-header a {
+  color: inherit;
+}
+.brand img {
+  width: 57px;
+  height: 57px;
+  filter: drop-shadow(0 1px 1px #0006);
+}
+.brand strong {
+  font: 750 1.7rem/1 var(--display);
+  letter-spacing: -0.035em;
+  color: #fff5d8;
+}
+.brand span {
+  display: block;
+  font-size: 0.77rem;
+  font-weight: 650;
+  letter-spacing: 0.025em;
+  color: #eee3c5;
+  margin-top: 3px;
+}
+nav {
+  gap: clamp(12px, 2.3vw, 36px);
+  align-self: stretch;
+}
+nav a {
+  gap: 7px;
+  font-weight: 700;
+  font-size: 0.96rem;
+  height: 100%;
+  position: relative;
+}
+nav a[aria-current],
+nav a:hover {
+  color: #ffcf74;
+}
+nav a[aria-current]:after {
+  content: "";
+  position: absolute;
+  bottom: 0;
+  height: 4px;
+  background: #f4bd56;
+  left: 0;
+  right: 0;
+  border-radius: 4px 4px 0 0;
+}
+.profile {
+  position: relative;
+  border-radius: 40px;
+  background: #fff1;
+  border: 1px solid #f7db9944;
+  padding: 5px 12px 5px 5px;
+  font-size: 0.94rem;
+  gap: 8px;
+}
+.profile img {
+  border-radius: 50%;
+  height: 35px;
+  width: 35px;
+  object-fit: cover;
+  border: 1.5px solid #fed785;
+}
+.profile b {
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  max-width: 95px;
+}
+.profile select {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  opacity: 0;
+}
+.profile:focus-within {
+  outline: 2px solid var(--gold);
+}
+.skip-link {
+  position: absolute;
+  top: -90px;
+  background: white;
+  padding: 12px;
+  z-index: 40;
+}
+.skip-link:focus {
+  top: 0;
+}
+footer {
+  font-size: 1.05rem;
+  text-align: center;
+  padding: 24px 16px 42px;
+  color: #4d5946;
+}
+footer small {
+  display: block;
+  font:
+    normal 0.8rem/1.5 "Nunito Sans Variable",
+    sans-serif;
+  margin-top: 8px;
+  letter-spacing: 0;
+}
+.eyebrow {
+  color: var(--rust);
+  font-size: 0.76rem;
+  font-weight: 900;
+  text-transform: uppercase;
+  letter-spacing: 0.13em;
+}
+.button,
+.back-link,
+.textlink {
+  width: fit-content;
+}
+.button {
+  background: var(--green);
+  border: 1px solid #0b3428;
+  color: white;
+  border-radius: 10px;
+  padding: 13px 21px;
+  font-weight: 800;
+  box-shadow: 0 2px 3px #42280726;
+  justify-content: center;
+}
+.button:hover {
+  background: #24624d;
+}
+.button--secondary {
+  background: #f6eedc;
+  color: var(--green);
+  border-color: var(--line);
+}
+.button--secondary:hover {
+  background: white;
+}
+.back-link {
+  margin-bottom: 20px;
+}
+.paper-card {
+  background: #fffbf0f5;
+  border: 1px solid var(--line);
+  box-shadow:
+    0 3px 8px #4f390e0b,
+    0 1px 1px #4d340d0a;
+  border-radius: 18px;
+  overflow: hidden;
+}
+.panel {
+  padding: clamp(20px, 2.4vw, 32px);
+  margin-bottom: 22px;
+}
+.panel p {
+  line-height: 1.65;
+}
+.illustrated-map-card {
+  margin: 20px 0;
+  padding: 24px;
+}
+.row {
+  flex-wrap: wrap;
+  gap: 16px;
+}
+.muted,
+.meta {
+  color: var(--muted-ink);
+  font-size: 0.94rem;
+  font-weight: 600;
+}
+.meta {
+  gap: 6px;
+  flex-wrap: wrap;
+}
+.heading {
+  margin-bottom: 16px;
+  flex-wrap: wrap;
+}
+.heading > a {
+  font-size: 0.93rem;
+  gap: 3px;
+}
+.heading > a svg {
+  width: 18px;
+}
+.heading > a:hover,
+.textlink:hover {
+  text-decoration: underline;
+}
+.notice {
+  background: #ffdeb8;
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  padding: 12px;
+  text-align: center;
+}
+dialog {
+  width: min(460px, 90vw);
+  text-align: center;
+  padding: 32px;
+  border: 2px solid var(--gold);
+  border-radius: 22px;
+  background: var(--paper);
+}
+dialog::backdrop {
+  background: #092c23aa;
+}
+dialog h2 {
+  margin: 12px 0 24px;
+}
+dialog .row {
+  justify-content: center;
+  margin-top: 20px;
+}
