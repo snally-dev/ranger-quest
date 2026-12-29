@@ -18,13 +18,21 @@ describe("field guide", () => {
     expect(adventures.filter((a) => a.kind === "Flagship").length).toBeGreaterThanOrEqual(12);
     expect(adventures.filter((a) => a.kind === "Bonus").length).toBeGreaterThanOrEqual(5);
   });
-  it("upgrades the earlier bonus field", () => {
-    const legacy = {
-      ...guide,
-      version: 1,
-      adventures: guide.adventures.map(({ kind, ...a }) => ({ ...a, optional: kind === "Bonus" })),
-    };
-    expect(parseGuide(legacy)).toEqual(guide);
+  it("requires NPS evidence for the history and confirmed program at every stop", () => {
+    for (const a of adventures) {
+      expect(new URL(a.historySource).hostname).toMatch(/\.nps\.gov$/);
+      expect(a.story.trim().split(/\s+/).length).toBeGreaterThanOrEqual(100);
+      expect(a.story.trim().split(/\s+/).length).toBeLessThanOrEqual(160);
+      expect(a.facts.length).toBeGreaterThanOrEqual(5);
+      expect(a.facts.length).toBeLessThanOrEqual(8);
+      expect(a.discover.length).toBeGreaterThanOrEqual(3);
+      expect(a.discover.length).toBeLessThanOrEqual(5);
+      expect(
+        a.programs.some(
+          (p) => p.availability === "confirmed" && new URL(p.source).hostname.endsWith(".nps.gov"),
+        ),
+      ).toBe(true);
+    }
   });
   it("refuses duplicates, unsupported claims, broken references and missing verification", () => {
     for (const mutate of [
@@ -33,21 +41,20 @@ describe("field guide", () => {
       (g: typeof guide) => (g.programs[0].availability = "unknown"),
       (g: typeof guide) => (g.collectibles[0].adventure = "missing"),
       (g: typeof guide) => (g.adventures[0].park = "missing"),
-      (g: typeof guide) => (g.events[0].source = "javascript:bad"),
+      (g: typeof guide) => (g.adventures[0].historySource = "https://example.com"),
+      (g: typeof guide) => (g.adventures[0].facts = g.adventures[0].facts.slice(0, 4)),
+      (g: typeof guide) =>
+        g.programs
+          .filter((p) => p.adventure === g.adventures[0].id)
+          .forEach((p) => {
+            p.source = "https://nps.gov.example.org/adventure";
+          }),
       (g: typeof guide) => (g.adventures[0].missions = {}),
     ]) {
       const g = structuredClone(guide);
       mutate(g);
       expect(() => parseGuide(g)).toThrow();
     }
-  });
-  it("keeps pending and historical events separate from confirmed windows", () => {
-    const g = structuredClone(guide);
-    expect(g.events.some((e) => e.status === "recurring")).toBe(true);
-    const event = g.events.find((e) => e.status === "pending")!;
-    expect(event.window).toBeUndefined();
-    event.status = "confirmed";
-    expect(() => parseGuide(g)).toThrow();
   });
   it("ships every scene, sketch, and pair of collectible images", () => {
     for (const a of adventures) {

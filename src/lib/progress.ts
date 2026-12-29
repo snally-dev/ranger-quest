@@ -1,21 +1,21 @@
-import { findAdventure, findItem, goals } from "../data/catalog";
+import { findAdventure, findItem, guide, goals } from "../data/catalog";
 import type { Book, Claim } from "./storage";
-export const isBadge = (a: Claim) => a.type === "badge" || a.type === "patch";
-export function progress(b: Book, child = b.active) {
-  const profile = b.profiles.find((p) => p.id === child)!;
-  const visits = b.visits.filter((v) => v.children.includes(child));
-  const previous = b.previous.filter((a) => a.child === child);
-  const awards = new Map(
-    [...previous, ...visits.flatMap((v) => v.awards.filter((a) => a.child === child))].map((c) => [
-      c.item,
-      c,
-    ]),
+const qualifiesForNpsGoal = (claim: Claim) => {
+  const item = findItem(claim.item);
+  const program = guide.programs.find((p) => p.id === item?.program);
+  if (!item || item.status !== "confirmed" || !program || program.availability !== "confirmed")
+    return false;
+  const host = new URL(program.source).hostname;
+  return (
+    (claim.type === "badge" || claim.type === "patch") &&
+    (host === "nps.gov" || host.endsWith(".nps.gov"))
   );
+};
+export function progress(b: Book) {
+  const { profile, visits, previous } = b;
+  const awards = new Map([...previous, ...visits.flatMap((v) => v.awards)].map((c) => [c.item, c]));
   const badges = [...awards.values()].filter(
-    (a) =>
-      isBadge(a) &&
-      findItem(a.item)?.countsTowardGoal !== false &&
-      !previous.some((c) => c.item === a.item),
+    (a) => qualifiesForNpsGoal(a) && !previous.some((c) => c.item === a.item),
   ).length;
   const places = visits.map((v) => findAdventure(v.adventure)!);
   const parks = new Set(places.map((a) => a.park));
@@ -66,5 +66,16 @@ export function progress(b: Book, child = b.active) {
       earned: complete,
     },
   ];
-  return { profile, visits, awards, previous, badges, parks, complete, achievements };
+  return {
+    profile,
+    visits,
+    qualifyingVisits: visits,
+    adventuresCompleted: visits.length,
+    awards,
+    previous,
+    badges,
+    parks,
+    complete,
+    achievements,
+  };
 }

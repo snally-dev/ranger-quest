@@ -237,16 +237,6 @@ nav a[aria-current]:after {
   text-overflow: ellipsis;
   max-width: 95px;
 }
-.profile select {
-  position: absolute;
-  inset: 0;
-  width: 100%;
-  height: 100%;
-  opacity: 0;
-}
-.profile:focus-within {
-  outline: 2px solid var(--gold);
-}
 .skip-link {
   position: absolute;
   top: -90px;

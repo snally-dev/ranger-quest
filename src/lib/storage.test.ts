@@ -11,26 +11,21 @@ import {
   createExport,
   type Claim,
 } from "./storage";
-const badge: Claim = { child: "one", item: "catoctin-jr-badge", type: "badge" };
+const badge: Claim = { item: "catoctin-jr-badge", type: "badge" };
 const angler: Claim = { ...badge, item: "angler-badge" };
 beforeEach(() => localStorage.clear());
-it("shares a visit but keeps ownership separate and counts multiple awards", () => {
+it("counts multiple awards on one outing", () => {
   const b = emptyBook();
-  const v = newVisit("adv-catoctin", "one");
-  v.children.push("two");
-  v.awards = [badge, angler, { ...badge, child: "two" }];
+  const v = newVisit("adv-catoctin");
+  v.awards = [badge, angler];
   b.visits = [v];
-  const next = parseBackup(b);
-  expect(next.visits).toHaveLength(1);
-  expect(progress(next).badges).toBe(2);
-  expect(progress(next, "two").badges).toBe(1);
-  expect(progress(next, "two").visits).toHaveLength(1);
+  expect(progress(parseBackup(b)).badges).toBe(2);
 });
 it("counts repeats, never counts earlier or duplicate awards or stamps as new badges", () => {
   const b = emptyBook();
   b.previous = [badge];
   for (let i = 0; i < 16; i++) {
-    const v = newVisit("adv-catoctin", "one");
+    const v = newVisit("adv-catoctin");
     v.awards = [badge, angler, { ...badge, item: "cato-stamp", type: "stamp" }];
     b.visits.push(v);
   }
@@ -40,13 +35,12 @@ it("counts repeats, never counts earlier or duplicate awards or stamps as new ba
   expect(s.parks.size).toBe(1);
   expect(s.complete).toBe(false);
   expect(s.achievements.find((a) => a.id === "dozen")?.earned).toBe(true);
-  expect(progress(b, "two").visits).toHaveLength(0);
 });
 it("visits and discovery missions do not issue official awards", () => {
   const b = emptyBook();
   b.visits = [
     {
-      ...newVisit("adv-catoctin", "one"),
+      ...newVisit("adv-catoctin"),
       missions: ["look"],
       discovery: "Pines",
       miles: 2,
@@ -67,10 +61,10 @@ it("visits and discovery missions do not issue official awards", () => {
 it("opens a certificate at both thresholds and retains progress above them", () => {
   const b = emptyBook();
   for (const a of adventures) {
-    const v = newVisit(a.id, "one");
+    const v = newVisit(a.id);
     for (const c of a.items)
       if (c.status === "confirmed" && c.type !== "choice")
-        v.awards.push({ item: c.id, child: "one", type: c.type });
+        v.awards.push({ item: c.id, type: c.type });
     b.visits.push(v);
   }
   expect(progress({ ...b, visits: b.visits.slice(0, goals.adventures - 1) }).complete).toBe(false);
@@ -80,11 +74,10 @@ it("opens a certificate at both thresholds and retains progress above them", () 
   expect(s.achievements.every((a) => !["history", "discovery"].includes(a.id) || a.earned)).toBe(
     true,
   );
-  expect(progress(b, "two").complete).toBe(false);
 });
 it("counts a patch but excludes the accompanying certificate", () => {
   const b = emptyBook();
-  const v = newVisit("adv-gettysburg", "one");
+  const v = newVisit("adv-gettysburg");
   v.awards = [
     { ...badge, type: "patch", item: "gettysburg-patch" },
     { ...badge, type: "certificate", item: "gettysburg-certificate" },
@@ -92,9 +85,24 @@ it("counts a patch but excludes the accompanying certificate", () => {
   b.visits = [v];
   expect(progress(parseBackup(b)).badges).toBe(1);
 });
+it("keeps unverified physical award records out of the NPS badge goal", () => {
+  const b = emptyBook();
+  for (const [adventure, item] of [
+    ["adv-harpers-ferry", "harpers-jr-badge"],
+    ["adv-nama", "nama-jr-badge"],
+    ["adv-eisenhower", "eise-jr-badge"],
+  ]) {
+    const v = newVisit(adventure);
+    v.awards = [{ item, type: "badge" }];
+    b.visits.push(v);
+  }
+  const stats = progress(parseBackup(b));
+  expect(stats.awards.size).toBe(3);
+  expect(stats.badges).toBe(0);
+});
 it("preserves feelings, older missions and private fields across save and restore", () => {
   const b = emptyBook();
-  const v = newVisit("adv-catoctin", "one");
+  const v = newVisit("adv-catoctin");
   v.feelings = ["happy", "tired", "disliked"];
   v.notes = "local only";
   v.missions = ["retired"];
@@ -107,34 +115,23 @@ it("preserves feelings, older missions and private fields across save and restor
   expect(parseBackup(JSON.parse(createExport(b)))).toEqual(b);
   expect(localStorage.getItem(other)).toBe("untouched");
 });
-it("migrates a single feeling without rewriting on read and respects an explicit empty array", () => {
+it("keeps an optional nickname and certificate memory in one passport", () => {
   const b = emptyBook();
-  const v = newVisit("adv-catoctin", "one");
-  const raw = JSON.stringify({
-    ...b,
-    schemaVersion: 1,
-    visits: [{ ...v, feelings: undefined, feeling: "proud" }],
-  });
-  localStorage.setItem(storageKey, raw);
-  expect(loadRecords().book.visits[0].feelings).toEqual(["proud"]);
-  expect(localStorage.getItem(storageKey)).toBe(raw);
-  expect(
-    parseBackup({ ...b, schemaVersion: 1, visits: [{ ...v, feeling: "happy" }] }).visits[0]
-      .feelings,
-  ).toEqual([]);
+  b.profile = { name: "Explorer", memory: "A hawk" };
+  expect(parseBackup(JSON.parse(createExport(b))).profile).toEqual(b.profile);
 });
 it("rejects incompatible formats, duplicate visits, broken award links and wrong types", () => {
   const b = emptyBook(),
-    v = newVisit("adv-antietam", "one");
+    v = newVisit("adv-antietam");
   for (const changes of [
-    { schemaVersion: 3 },
+    { schemaVersion: 2 },
     { app: "other" },
-    { active: "someone" },
+    { profile: { name: "  " } },
     { visits: [v, v] },
     { visits: [{ ...v, awards: [badge] }] },
     { previous: [badge, badge] },
     { previous: [{ ...badge, type: "stamp" }] },
-    { visits: [{ ...v, children: [] }] },
+    { saved: ["unknown"] },
     { visits: [{ ...v, feelings: ["bad"] }] },
   ])
     expect(() => parseBackup({ ...b, ...changes })).toThrow();
@@ -146,23 +143,19 @@ it("protects damaged data and refuses stale saves", () => {
   expect(localStorage.getItem(storageKey)).toBe("?");
 });
 
-it("keeps the battlefield center unique, both farm awards and the separate suffragist badge", () => {
+it("deduplicates official awards across repeated visits without losing distinct awards", () => {
   const b = emptyBook();
-  for (const [park, items] of [
-    ["frsp", ["center", "wilderness"]],
-    ["frsp", ["center", "spotsylvania"]],
-    ["oxhi", ["badge", "patch", "certificate"]],
-    ["bepa", ["badge"]],
-  ] as const) {
-    const v = newVisit("adv-" + park, "one");
-    v.awards = items.map((item) => ({
-      child: "one",
-      item: park + "-jr-" + item,
-      type: park === "frsp" ? "patch" : (item as Claim["type"]),
-    }));
-    b.visits.push(v);
-  }
+  const first = newVisit("adv-oxhi");
+  first.awards = [
+    { item: "oxhi-jr-badge", type: "badge" },
+    { item: "oxhi-jr-patch", type: "patch" },
+    { item: "oxhi-jr-certificate", type: "certificate" },
+  ];
+  const repeat = newVisit("adv-oxhi");
+  repeat.awards = [{ item: "oxhi-jr-badge", type: "badge" }];
+  b.visits = [first, repeat];
   const stats = progress(parseBackup(b));
-  expect(stats.awards.size).toBe(7);
-  expect(stats.badges).toBe(5);
+  expect(stats.visits).toHaveLength(2);
+  expect(stats.awards.size).toBe(3);
+  expect(stats.badges).toBe(2);
 });

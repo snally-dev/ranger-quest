@@ -9,7 +9,6 @@ export function JournalPage() {
   const { book, commit } = useRecords();
   const [adding, show] = useState(false);
   const [id, set] = useState(adventures[0].id);
-  const name = (child: string) => book.profiles.find((p) => p.id === child)?.name;
   return (
     <div className="record-page">
       <div className="eyebrow">Family memories</div>
@@ -45,7 +44,6 @@ export function JournalPage() {
       {book.visits.map((v) => {
         const a = findAdventure(v.adventure)!;
         const details = [
-          ...v.children.map(name),
           v.family,
           v.miles != null ? v.miles + " mi" : "",
           formatDuration(v.minutes),
@@ -71,8 +69,8 @@ export function JournalPage() {
             ))}
             {v.care && <p>✓ I helped care for the park.</p>}
             {v.awards.map((c) => (
-              <p key={c.item + c.child}>
-                {name(c.child)} · {findItem(c.item)?.name} {c.type}
+              <p key={c.item}>
+                {findItem(c.item)?.name} {c.type}
               </p>
             ))}
             {v.notes && (
@@ -89,11 +87,7 @@ export function JournalPage() {
               <button
                 className="plain"
                 onClick={() => {
-                  if (
-                    confirm(
-                      "Delete this shared entry and its award links for everyone? This cannot be undone.",
-                    )
-                  )
+                  if (confirm("Delete this entry and its award links? This cannot be undone."))
                     commit({ ...book, visits: book.visits.filter((x) => x !== v) });
                 }}
               >

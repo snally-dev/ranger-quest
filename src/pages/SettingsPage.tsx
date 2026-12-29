@@ -13,7 +13,7 @@ function download(text: string) {
   setTimeout(() => URL.revokeObjectURL(url), 60000);
 }
 export function SettingsPage() {
-  const { book, commit, blocked, raw } = useRecords();
+  const { book, stats, commit, blocked, raw } = useRecords();
   const [backup, stage] = useState<Book>();
   const [message, say] = useState("");
   const [saved, mark] = useState(false);
@@ -28,32 +28,31 @@ export function SettingsPage() {
         onSubmit={(e) => {
           e.preventDefault();
           const form = new FormData(e.currentTarget);
-          const profiles = book.profiles.map((p) => ({
-            ...p,
-            name: (form.get(p.id) as string).trim(),
-          }));
+          const name = (form.get("nickname") as string).trim() || "Junior Ranger";
+          const profile = { ...book.profile, name };
           const distances = { ...book.distances };
           for (const a of adventures) {
             const val = form.get(a.id);
             if (val) distances[a.id] = Number(val);
             else delete distances[a.id];
           }
-          mark(commit({ ...book, profiles, distances }));
+          mark(commit({ ...book, profile, distances }));
         }}
       >
-        <h2>Family rangers</h2>
+        <h2>My passport</h2>
+        <label>
+          Ranger name (optional)
+          <input
+            name="nickname"
+            maxLength={40}
+            placeholder="Junior Ranger"
+            autoComplete="off"
+            defaultValue={stats.profile.name === "Junior Ranger" ? "" : stats.profile.name}
+          />
+        </label>
         <p>
-          Use nicknames if you like. Switch passports from the top of the page. The journal is
-          shared.
+          A nickname appears on your passport and certificate. Leave it blank to use Junior Ranger.
         </p>
-        <div className="memory-fields">
-          {book.profiles.map((p, i) => (
-            <label key={p.id}>
-              Ranger {i + 1}
-              <input name={p.id} required pattern=".*\S.*" maxLength={40} defaultValue={p.name} />
-            </label>
-          ))}
-        </div>
         <details>
           <summary>Distance from home</summary>
           <p>
@@ -86,7 +85,7 @@ export function SettingsPage() {
         <p>
           Everything stays in this browser. Clearing website data, removing the app or running low
           on space can erase your passport. Keep regular backups in a private place. The file
-          includes both rangers and private notes in plain text.
+          includes the journal and private notes in plain text.
         </p>
         {blocked ? (
           raw && <button onClick={() => download(raw)}>Download unreadable data</button>
@@ -116,8 +115,8 @@ export function SettingsPage() {
         {backup && (
           <>
             <p>
-              Replace all local data with {backup.visits.length} entries for{" "}
-              {backup.profiles.length} rangers? Export first to keep your current copy.
+              Replace the passport with this backup ({backup.visits.length} journal entries)? Export
+              first to keep your current copy.
             </p>
             <div className="row">
               <button

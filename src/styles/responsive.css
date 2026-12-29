@@ -27,16 +27,6 @@
   .metrics a {
     padding: 0 7%;
   }
-  .next > div {
-    padding: 18px;
-  }
-  .next {
-    grid-template-columns: 41% 1fr;
-  }
-  .next .eyebrow {
-    letter-spacing: 0.06em;
-    font-size: 0.68rem;
-  }
   .split {
     gap: 18px;
   }
@@ -142,19 +132,6 @@
   .heading > a {
     font-size: 0.83rem;
   }
-  .next {
-    grid-template-columns: 43% 1fr;
-  }
-  .next > div {
-    padding: 15px;
-  }
-  .next h3 {
-    font-size: 1.32rem;
-  }
-  .next p {
-    font-size: 0.84rem;
-    margin-bottom: 14px;
-  }
   .textlink {
     font-size: 0.88rem;
   }
@@ -176,9 +153,6 @@
   }
   .home > section {
     margin-bottom: 22px;
-  }
-  .next {
-    grid-template-columns: 47% 1fr;
   }
   .metrics h3 {
     font-size: 0.94rem;
@@ -384,6 +358,14 @@
     font-size: 0.85rem;
     padding: 8px 13px;
   }
+  .collection-shelf-tools {
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 0;
+  }
+  .collection-shelf-tools .chips {
+    margin-bottom: 8px;
+  }
   .filters select {
     width: 100%;
   }
@@ -410,22 +392,6 @@
   .badge-image span {
     width: 22px;
     height: 22px;
-  }
-  .next h3 {
-    font-size: 1.18rem;
-  }
-  .next .eyebrow {
-    font-size: 0.59rem;
-  }
-  .next > div {
-    padding: 13px;
-  }
-  .next {
-    grid-template-columns: 43% 1fr;
-  }
-  .next p,
-  .next .textlink {
-    font-size: 0.8rem;
   }
   .choice-button strong {
     font-size: 0.72rem;

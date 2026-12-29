@@ -14,7 +14,7 @@ function usePassport() {
     }
     try {
       const result = saveRecords(next, state.raw);
-      if (!restore && next.active === book.active) {
+      if (!restore) {
         const unlocked = progress(next).achievements.filter(
           (a) => a.earned && !stats.achievements.some((b) => b.id === a.id && b.earned),
         );

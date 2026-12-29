@@ -19,17 +19,18 @@ afterEach(() => {
 it("renders the five navigation links and an undated passport", () => {
   open("home");
   expect(screen.getByRole("navigation").querySelectorAll("a")).toHaveLength(5);
-  expect(document.body.textContent).not.toMatch(/2027|month|deadline/i);
+  expect(document.body.textContent).not.toMatch(
+    /2027|month|deadline|next adventure|park happenings|ranger 2/i,
+  );
 });
-it("saves mixed feelings in one shared entry, with no automatic award", async () => {
+it("saves mixed feelings in one entry, with no automatic award", async () => {
   open("record/adv-catoctin");
-  for (const name of ["Ranger 2", "Happy", "Disliked it", "Save entry"])
+  for (const name of ["Happy", "Disliked it", "Save entry"])
     fireEvent.click(screen.getByRole("button", { name }));
   expect(await screen.findByRole("heading", { name: "Journal" })).toBeVisible();
   const b = loadRecords().book;
   expect(b.visits).toHaveLength(1);
   expect(b.visits[0]).toMatchObject({
-    children: ["one", "two"],
     feelings: ["happy", "disliked"],
     awards: [],
   });
@@ -65,4 +66,19 @@ it("keeps a badge recorded before the quest out of new progress after a repeat",
   open("collection/official");
   expect(screen.getByText(/toward the quest · 0 of/)).toBeVisible();
   expect(screen.getByText(/Junior Ranger badge · earlier/)).toBeVisible();
+});
+
+it("uses one optional local ranger name without a participant picker", () => {
+  open("settings");
+  const field = screen.getByLabelText("Ranger name (optional)");
+  fireEvent.change(field, { target: { value: "Explorer" } });
+  fireEvent.click(screen.getByRole("button", { name: "Save settings" }));
+  expect(loadRecords().book.profile.name).toBe("Explorer");
+  fireEvent.change(screen.getByLabelText("Ranger name (optional)"), { target: { value: "" } });
+  fireEvent.click(screen.getByRole("button", { name: "Save settings" }));
+  expect(loadRecords().book.profile.name).toBe("Junior Ranger");
+  cleanup();
+  open("record/adv-antietam");
+  expect(screen.queryByLabelText("Active ranger")).toBeNull();
+  expect(screen.getByLabelText("Family and friends")).toBeVisible();
 });

@@ -63,14 +63,11 @@ The report’s first six briefs informed the rock outcrop, wildlife, bridge, boa
 
 ## Expanded guide
 
-Five original ImageGen sheets use the following shared prompt. Each panel was extracted with a small inset and processed with the same park-art script as the original destinations. Subjects are illustrative, including the imagined interiors and bridges.
+Five original ImageGen sheets use the following shared prompt. Each included panel was extracted with a small inset and processed with the same park-art script as the original destinations. Subjects are illustrative, including the imagined interiors and bridges.
 
 A single landscape aspect 3:2 sprite atlas with EXACT 2x2 GRID of FOUR equal-sized separate full bleed rectangular illustrations, hard cuts at exact vertical and horizontal midlines, no gaps, no borders, no text, no signage, no lettering, no emblems or logos. All four in same beautiful detailed vintage national park WPA silkscreen travel poster style, rich deep spruce green silhouettes, textured warm ivory highlights, layered flat colors, golden amber sunshine, turquoise blue sky with streaks of cream clouds, rich atmospheric perspective, painterly field guide, bold central subjects each centered for circular cropping. In reading order, upper left then upper right then lower left then lower right:
 
 - `appa` — Appalachian Trail white paint blaze on tree with path across Blue Ridge overlook
-- `seneca` — orange canoe on still blue lake in golden fall woods
-- `patux` — handsome male wood duck swimming in reeds
-- `sky` — rolling Virginia blue mountain pasture with a rustic wood rail fence and golden meadow wildflowers
 - `cebe` — old water-powered mill wheel by a Virginia creek
 - `oxhi` — black and white dairy cow in front of a red barn
 - `gwmp` — stone arch bridge curving forest parkway along Potomac River
@@ -84,6 +81,5 @@ A single landscape aspect 3:2 sprite atlas with EXACT 2x2 GRID of FOUR equal-siz
 - `mamc` — wide brimmed elegant violet ladies hat draped with purple ribbon resting on a wooden table by meeting chairs
 - `cawo` — stack of scholarly old brown leather books with antique round gold wire spectacles in golden window light
 - `clba` — roll of white bandage and vintage brown leather medical satchel on wooden bench amid meadow
-- `howard` — smiling river otter with whiskers on rock by forest stream
-- `bepa` — purple white and gold striped suffragist banner waving over red brick colonial house
-- `frsp` — historic Virginia Civil War battlefield dry stacked stone wall with split rail fence and rolling fields at sunset
+
+The pre-release Fredericksburg and Spotsylvania art is not part of the current catalog and its WebP assets were removed. The Eisenhower poster was created as a separate single-scene illustration for the newly added destination: `eise` — an American presidential-era farm in Gettysburg, with a red bank barn, a white farmhouse, a subtle five-star motif in the sky and rolling Pennsylvania fields. It contains no portrait, seal or government insignia.

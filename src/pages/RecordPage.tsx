@@ -18,7 +18,7 @@ export function RecordPage({ slug }: { slug: string }) {
   const { book, commit } = useRecords();
   const existing = book.visits.find((v) => v.id === slug);
   const a = findAdventure(existing?.adventure ?? slug);
-  const [state, setState] = useState(() => existing ?? newVisit(a?.id ?? "missing", book.active));
+  const [state, setState] = useState(() => existing ?? newVisit(a?.id ?? "missing"));
   const [dirty, mark] = useState(false);
   useEffect(() => {
     if (!dirty) return;
@@ -50,11 +50,7 @@ export function RecordPage({ slug }: { slug: string }) {
   const others = book.visits.filter((v) => v.id !== state.id);
   const owned = [...book.previous, ...others.flatMap((v) => v.awards)];
   const save = () => {
-    if (!state.children.length) return;
-    const entry = {
-      ...state,
-      awards: state.awards.filter((c) => state.children.includes(c.child)),
-    };
+    const entry = state;
     const visits = existing
       ? book.visits.map((v) => (v.id === entry.id ? entry : v))
       : [entry, ...others];
@@ -73,7 +69,7 @@ export function RecordPage({ slug }: { slug: string }) {
         <div>
           <span className="eyebrow">{existing ? "Edit entry" : "New journal entry"}</span>
           <h1>{a.name}</h1>
-          <p>Just pick who came. Everything else is optional.</p>
+          <p>Save the visit now or add a story. Every field is optional.</p>
         </div>
       </header>
       <form
@@ -84,28 +80,12 @@ export function RecordPage({ slug }: { slug: string }) {
       >
         <JournalSection
           number="01"
-          title="Who came along?"
-          subtitle="One shared story for everyone who joined."
+          title="About my adventure"
+          subtitle="Who came along? How far did you explore?"
         >
-          <div className="chips">
-            {book.profiles.map((p) => (
-              <button
-                type="button"
-                key={p.id}
-                aria-pressed={state.children.includes(p.id)}
-                onClick={() => setField("children", toggle(state.children, p.id))}
-              >
-                {p.name}
-              </button>
-            ))}
-          </div>
-          {!state.children.length && <p role="alert">Choose at least one ranger.</p>}
-          {state.awards.some((c) => !state.children.includes(c.child)) && (
-            <p role="alert">Saving will unlink this visit’s awards for any ranger you removed.</p>
-          )}
           <div className="field-grid field-grid--three">
             <label>
-              <span>Other family members</span>
+              <span>Family and friends</span>
               <input value={state.family} onChange={(e) => setField("family", e.target.value)} />
             </label>
             {(["miles", "minutes"] as const).map((key) => (
@@ -169,7 +149,11 @@ export function RecordPage({ slug }: { slug: string }) {
             </div>
           </fieldset>
         </JournalSection>
-        <JournalSection number="03" title="My story" subtitle="A few words can bring it all back.">
+        <JournalSection
+          number="03"
+          title="My story"
+          subtitle="A few words can bring it all back. Write it your way, with your dad, mom, or whoever came along."
+        >
           <div className="memory-fields">
             {(Object.keys(prompts) as Array<keyof typeof prompts>).map((key) => (
               <label key={key}>
@@ -177,6 +161,7 @@ export function RecordPage({ slug }: { slug: string }) {
                 <textarea
                   rows={3}
                   value={state[key]}
+                  placeholder={key === "question" ? a.rideQuestion : undefined}
                   onChange={(e) => setField(key, e.target.value)}
                 />
               </label>
@@ -205,26 +190,18 @@ export function RecordPage({ slug }: { slug: string }) {
         <JournalSection
           number="05"
           title="Official collectibles"
-          subtitle="Check only awards actually received. You can link a keepsake to several visits. It counts once per ranger."
+          subtitle="Check only awards actually received. You can link a keepsake to several visits. Each award counts once."
         >
-          {book.profiles
-            .filter((p) => state.children.includes(p.id))
-            .map((p) => (
-              <div key={p.id}>
-                <h3>{p.name}</h3>
-                <AwardPicker
-                  items={a.items}
-                  child={p.id}
-                  claims={state.awards}
-                  change={(v) => setField("awards", v)}
-                  owned={owned}
-                />
-              </div>
-            ))}
+          <AwardPicker
+            items={a.items}
+            claims={state.awards}
+            change={(v) => setField("awards", v)}
+            owned={owned}
+          />
           <p>Already had an award before this quest? Mark it in Collection.</p>
         </JournalSection>
         <div className="save">
-          <button className="button" disabled={!state.children.length}>
+          <button className="button">
             <Save /> Save entry
           </button>
         </div>

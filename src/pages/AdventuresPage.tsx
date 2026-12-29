@@ -1,5 +1,5 @@
 import { Bookmark, Check, MapPin, Search } from "lucide-react";
-import { adventures, tags, poster } from "../data/catalog";
+import { adventures, guide, tags, poster } from "../data/catalog";
 import { useRecords } from "../context/RecordsContext";
 export const initialBrowse = { search: "", filter: "All", distance: "" };
 type Browse = typeof initialBrowse;
@@ -124,6 +124,28 @@ export function AdventuresPage({
         })}
       </div>
       {!results.length && <p>No matches. Try another filter or bookmark a park to save it here.</p>}
+      <details className="paper-card panel other-programs">
+        <summary>National and thematic NPS programs</summary>
+        <p>
+          These official programs are separate from destination visits. The Night Explorer currently
+          offers a digital award, and the Chesapeake Bay booklet needs a fresh review before its
+          physical award can be confirmed.
+        </p>
+        <div className="supplemental-list">
+          {guide.supplementalPrograms.map((program) => (
+            <div className="supplemental-item" key={program.id}>
+              <span className="eyebrow">
+                {program.classification.replaceAll("-", " ")} · {program.availability}
+              </span>
+              <h3>{program.name}</h3>
+              <p>{program.details}</p>
+              <a href={program.source} target="_blank" rel="noreferrer">
+                Official program source
+              </a>
+            </div>
+          ))}
+        </div>
+      </details>
     </>
   );
 }

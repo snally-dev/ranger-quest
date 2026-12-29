@@ -7,7 +7,12 @@ export function CollectionPage({ official }: { official: boolean }) {
   const { stats, book, commit } = useRecords();
   const [tab, setTab] = useState(official ? "Official awards" : "Achievements");
   const [selected, select] = useState(adventures[0].id);
+  const [shelf, setShelf] = useState<"all" | "earned" | "waiting">("all");
   const a = adventures.find((p) => p.id === selected)!;
+  const displayedAdventures = adventures.filter((p) => {
+    const earned = p.items.some((item) => stats.awards.has(item.id));
+    return shelf === "all" || (shelf === "earned" ? earned : !earned);
+  });
   return (
     <>
       <div className="eyebrow">{stats.profile.name}’s passport</div>
@@ -66,8 +71,30 @@ export function CollectionPage({ official }: { official: boolean }) {
             New badges and patches toward the quest · {stats.badges} of {goals.badges}. Record an
             award through a journal entry. The park illustrations are our own.
           </p>
+          <div
+            className="collection-shelf-tools"
+            role="group"
+            aria-label="Filter official award collection"
+          >
+            <div className="chips">
+              {(
+                [
+                  ["all", "All places"],
+                  ["earned", "In my book"],
+                  ["waiting", "Still to discover"],
+                ] as const
+              ).map(([value, label]) => (
+                <button key={value} aria-pressed={shelf === value} onClick={() => setShelf(value)}>
+                  {label}
+                </button>
+              ))}
+            </div>
+            <span aria-live="polite">
+              {displayedAdventures.length} {displayedAdventures.length === 1 ? "place" : "places"}
+            </span>
+          </div>
           <div className="paper-card album badges">
-            {adventures.map((p) => {
+            {displayedAdventures.map((p) => {
               const owned = p.items.filter((c) => stats.awards.has(c.id));
               return (
                 <a href={"#adventure/" + p.id} key={p.id}>
@@ -90,7 +117,7 @@ export function CollectionPage({ official }: { official: boolean }) {
                       {p.items
                         .filter((c) => c.status === "confirmed")
                         .map(awardName)
-                        .join(" · ") || "Check with the park"}
+                        .join(" · ") || "Ask the park about its program award"}
                     </span>
                   )}
                 </a>
@@ -102,8 +129,8 @@ export function CollectionPage({ official }: { official: boolean }) {
         <div className="paper-card panel">
           <h2>Before this quest</h2>
           <p>
-            Check what {stats.profile.name} already had. These go into the collection but never
-            count as new. Changes save immediately.
+            Check the awards you already had. These go into the collection but never count as new.
+            Changes save immediately.
           </p>
           <select
             aria-label="Earlier award destination"
@@ -118,7 +145,6 @@ export function CollectionPage({ official }: { official: boolean }) {
           </select>
           <AwardPicker
             items={a.items}
-            child={book.active}
             claims={book.previous}
             owned={book.visits.flatMap((v) => v.awards)}
             change={(previous) => commit({ ...book, previous })}

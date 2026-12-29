@@ -1,5 +1,5 @@
 import type { ReactNode } from "react";
-import { House, Compass, Award, BookOpen, Settings, ChevronDown } from "lucide-react";
+import { House, Compass, Award, BookOpen, Settings } from "lucide-react";
 import { useRecords } from "../context/RecordsContext";
 import { assetUrl, poster } from "../data/catalog";
 import type { Route } from "../lib/router";
@@ -13,7 +13,7 @@ const navItems = [
 ] as const;
 
 export function Layout({ route, children }: { route: Route; children: ReactNode }) {
-  const { book, stats, commit, blocked, error, setError } = useRecords();
+  const { stats, blocked, error, setError } = useRecords();
   const activePage =
     route.page === "adventure"
       ? "adventures"
@@ -55,23 +55,10 @@ export function Layout({ route, children }: { route: Route; children: ReactNode 
               </a>
             ))}
           </nav>
-          <label className="profile">
-            <img src={poster(book.active === "one" ? "rocr" : "cato")} alt="" />
+          <div className="profile">
+            <img src={poster("rocr")} alt="" />
             <b>{stats.profile.name}</b>
-            <ChevronDown size={16} />
-            <select
-              aria-label="Active ranger"
-              value={book.active}
-              disabled={route.page === "record" || blocked}
-              onChange={(e) => commit({ ...book, active: e.target.value })}
-            >
-              {book.profiles.map((p) => (
-                <option key={p.id} value={p.id}>
-                  {p.name}
-                </option>
-              ))}
-            </select>
-          </label>
+          </div>
         </div>
       </header>
       {blocked && (

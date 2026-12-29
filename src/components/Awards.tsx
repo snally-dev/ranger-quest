@@ -6,13 +6,11 @@ export const awardName = (item: Item) =>
   item.name + " " + (item.type === "choice" ? "badge or patch" : item.type);
 export function AwardPicker({
   items,
-  child,
   claims,
   change,
   owned,
 }: {
   items: Item[];
-  child: string;
   claims: Claim[];
   change: (claims: Claim[]) => void;
   owned: Claim[];
@@ -20,12 +18,12 @@ export function AwardPicker({
   return (
     <div className="award-list">
       {items.map((item) => {
-        const inUse = owned.find((a) => a.child === child && a.item === item.id);
-        const picked = claims.find((c) => c.child === child && c.item === item.id);
+        const inUse = owned.find((a) => a.item === item.id);
+        const picked = claims.find((c) => c.item === item.id);
         const Icon = types[picked?.type ?? (item.type === "choice" ? "badge" : item.type)];
         const set = (type?: Claim["type"]) => {
           const others = claims.filter((c) => c !== picked);
-          change(type ? [...others, { child, item: item.id, type }] : others);
+          change(type ? [...others, { item: item.id, type }] : others);
         };
         return (
           <div key={item.id} className={"award " + item.type}>

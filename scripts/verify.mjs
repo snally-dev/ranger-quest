@@ -63,6 +63,7 @@ try {
   await p.reload();
   await p.waitForSelector("h1");
   await snap("phone");
+  assert.equal(await p.getByText(/Next adventure|Park happenings/i).count(), 0);
   await nav("Adventures");
   await p.waitForSelector("article");
   await snap("browse");
@@ -72,7 +73,7 @@ try {
   await click("View full map");
   await p.keyboard.press("Escape");
   await p.getByText("Record visit", { exact: true }).click();
-  await click("Ranger 2");
+  await p.getByLabel("Family and friends").fill("Grandma");
   await click("Happy");
   await click("Disliked it");
   await p.getByLabel("My favorite memory").fill("Test memory");
@@ -90,18 +91,28 @@ try {
   await nav("Collection");
   await click("Official awards");
   await p.getByText(/toward the quest · 1 of/).waitFor();
-  await p.selectOption('select[aria-label="Active ranger"]', "two");
-  await p.getByText(/toward the quest · 0 of/).waitFor();
+  assert.equal(await p.getByLabel("Active ranger").count(), 0);
+  await click("In my book");
+  await p.getByText("1 place", { exact: true }).waitFor();
+  assert.equal(await p.locator(".album.badges > a").count(), 1);
+  await click("Still to discover");
+  await p.getByText("33 places", { exact: true }).waitFor();
+  assert.equal(await p.locator(".album.badges > a").count(), 33);
+  await click("All places");
+  await p.getByText("34 places", { exact: true }).waitFor();
   await snap("collection");
   await nav("Settings");
   await p.getByText(/^Ready offline/).waitFor();
-  await p.getByRole("textbox", { name: "Ranger 1" }).fill("Explorer");
+  await p.getByRole("textbox", { name: "Ranger name (optional)" }).fill("Explorer");
   await click("Save settings");
   await snap("saved");
   await p.getByText("Saved", { exact: true }).waitFor();
   const [file] = await Promise.all([p.waitForEvent("download"), click("Export JSON")]);
   const buffer = readFileSync(await file.path());
-  assert.equal(JSON.parse(buffer).visits.length, 1);
+  const exported = JSON.parse(buffer);
+  assert.equal(exported.visits.length, 1);
+  assert.equal(exported.visits[0].family, "Grandma");
+  assert.equal(exported.profile.name, "Explorer");
   await p
     .getByLabel("Choose JSON backup")
     .setInputFiles({ buffer, name: "test.json", mimeType: "application/json" });
@@ -133,9 +144,9 @@ try {
     }
   }
   await nav("Adventures");
-  await p.getByLabel("Search adventures").fill("rocker");
+  await p.getByLabel("Search adventures").fill("Eisenhower");
   await p.locator("article h3").click();
-  await p.getByText("Wilderness rocker patch", { exact: true }).waitFor();
+  await p.getByText("Eisenhower National Historic Site Junior Ranger", { exact: true }).waitFor();
   await p.locator(".back-link").click();
   await p.locator("article").first().waitFor();
   assert.equal(await p.locator("article").count(), 1);
@@ -162,6 +173,12 @@ try {
     const hero = p.locator('.detail img[src$="/art/' + adventure.art + '.webp"]');
     await hero.waitFor();
     await hero.evaluate((img) => img.decode());
+    await p.getByText("A little history", { exact: true }).waitFor();
+    const disclosures = p.locator(".story details");
+    assert.equal(await disclosures.count(), 6, "Field-guide sections " + adventure.id);
+    await disclosures.nth(0).locator("summary").click();
+    await disclosures.nth(0).locator("a").first().waitFor();
+    assert.equal(await p.getByText("Park happenings").count(), 0);
     assert(
       await p.evaluate(() => document.documentElement.scrollWidth <= innerWidth),
       adventure.id,
@@ -171,7 +188,7 @@ try {
   console.log(
     "Offline checks passed for " +
       cached.length +
-      " resources, shared entry, award, reload, backup/restore and navigation.",
+      " resources, solo entry, award, reload, backup/restore and navigation.",
   );
 } finally {
   await browser.close();

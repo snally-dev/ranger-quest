@@ -20,8 +20,8 @@ export function CertificatePage() {
             <img src={badgeUrl("discovery")} width="150" alt="" />
             <h2>{stats.profile.name}</h2>
             <p>
-              For exploring {stats.parks.size} parks, completing {stats.visits.length} adventures
-              and earning {stats.badges} new Junior Ranger badges or patches.
+              For exploring {stats.parks.size} parks, completing {stats.adventuresCompleted}{" "}
+              adventures and earning {stats.badges} new Junior Ranger badges or patches.
             </p>
             {stats.profile.memory && <blockquote>“{stats.profile.memory}”</blockquote>}
             <p>With love, from your family</p>
@@ -34,7 +34,7 @@ export function CertificatePage() {
               mark(
                 commit({
                   ...book,
-                  profiles: book.profiles.map((p) => (p.id === book.active ? { ...p, memory } : p)),
+                  profile: { ...book.profile, memory },
                 }),
               );
             }}

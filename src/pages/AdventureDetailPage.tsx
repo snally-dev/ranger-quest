@@ -4,56 +4,12 @@ import {
   Map as MapIcon,
   ExternalLink,
   NotebookPen,
-  Flag,
   Signpost,
 } from "lucide-react";
-import { findAdventure, guide, poster } from "../data/catalog";
+import { findAdventure, poster } from "../data/catalog";
 import { IllustratedTrailMap } from "../components/IllustratedTrailMap";
 import { awardName } from "../components/Awards";
 import { useRecords } from "../context/RecordsContext";
-export function Events({ id }: { id?: string }) {
-  const today = new Date().toISOString().slice(0, 10);
-  const relevant = guide.events.filter((e) => !id || !e.adventure || e.adventure === id);
-  const confirmed = relevant.filter(
-    (e) => e.status === "confirmed" && e.window && e.window[1] >= today,
-  );
-  const others = relevant.filter((e) => ["pending", "recurring"].includes(e.status));
-  return (
-    <section className="paper-card panel">
-      <h2>
-        <Flag />
-        Park happenings
-      </h2>
-      {confirmed.length ? (
-        confirmed.map((e) => (
-          <div key={e.id}>
-            <a href={e.source} target="_blank" rel="noreferrer">
-              {e.name} <ExternalLink size={14} />
-            </a>
-            <p>
-              {e.details} {e.registration}.
-            </p>
-          </div>
-        ))
-      ) : (
-        <p>No upcoming events confirmed here.</p>
-      )}
-      {!!others.length && (
-        <details>
-          <summary>Events to watch · unconfirmed</summary>
-          {others.map((e) => (
-            <p key={e.id}>
-              <a href={e.source} target="_blank" rel="noreferrer">
-                {e.name}
-              </a>{" "}
-              · {e.status === "recurring" ? "Past tradition" : "Awaiting announcement"}
-            </p>
-          ))}
-        </details>
-      )}
-    </section>
-  );
-}
 export function Missing() {
   return (
     <>
@@ -99,16 +55,54 @@ export function AdventureDetailPage({ slug }: { slug: string }) {
       <div className="split">
         <div>
           <section className="paper-card panel story">
-            <span className="eyebrow">The story</span>
+            <span className="eyebrow">A little history</span>
             <h2>{a.title}</h2>
             <p>{a.story}</p>
-            <h3>Discovery missions</h3>
-            <p>Try one if it catches your eye.</p>
-            <ol>
-              {Object.entries(a.missions).map(([key, text]) => (
-                <li key={key}>{text}</li>
-              ))}
-            </ol>
+            <a className="textlink" href={a.historySource} target="_blank" rel="noreferrer">
+              More from the National Park Service <ExternalLink size={15} />
+            </a>
+            <details className="field-guide-section">
+              <summary>Did you know? · {a.facts.length} facts</summary>
+              <ul className="fact-list">
+                {a.facts.map((fact, i) => (
+                  <li key={fact.source + i}>
+                    {fact.text}{" "}
+                    <a href={fact.source} target="_blank" rel="noreferrer">
+                      Official source <ExternalLink size={13} />
+                    </a>
+                  </li>
+                ))}
+              </ul>
+            </details>
+            <details className="field-guide-section">
+              <summary>Hidden detail</summary>
+              <p>{a.hiddenDetail}</p>
+            </details>
+            <details className="field-guide-section">
+              <summary>Things to discover</summary>
+              <ul>
+                {a.discover.map((item) => (
+                  <li key={item}>{item}</li>
+                ))}
+              </ul>
+            </details>
+            <details className="field-guide-section">
+              <summary>Exploration missions</summary>
+              <p>Try one if it catches your eye.</p>
+              <ol>
+                {Object.entries(a.missions).map(([key, text]) => (
+                  <li key={key}>{text}</li>
+                ))}
+              </ol>
+            </details>
+            <details className="field-guide-section ride-question">
+              <summary>Question for the ride home</summary>
+              <p>{a.rideQuestion}</p>
+            </details>
+            <details className="field-guide-section little-explorer">
+              <summary>Little explorer</summary>
+              <p>{a.littleExplorer}</p>
+            </details>
           </section>
           <section className="paper-card panel">
             <h2>Explore at your own pace</h2>
@@ -136,7 +130,7 @@ export function AdventureDetailPage({ slug }: { slug: string }) {
         </div>
         <div>
           <section className="paper-card panel">
-            <h2>Junior Ranger programs</h2>
+            <h2>NPS Junior Ranger</h2>
             {a.programs.map((p) => (
               <div key={p.id} className="program">
                 <span className="eyebrow">{p.availability}</span>
@@ -173,7 +167,6 @@ export function AdventureDetailPage({ slug }: { slug: string }) {
               <NotebookPen /> Add a journal entry
             </a>
           </section>
-          <Events id={a.id} />
         </div>
       </div>
     </>

@@ -10,10 +10,21 @@ import { JournalPage } from "./pages/JournalPage";
 import { RecordPage } from "./pages/RecordPage";
 import { SettingsPage } from "./pages/SettingsPage";
 import { parseHash } from "./lib/router";
-import { useRecords } from "./context/RecordsContext";
+
+import { adventures } from "./data/catalog";
+
+function shuffledParks() {
+  const deck = [...adventures];
+  for (let i = deck.length - 1; i > 0; i--) {
+    const j = Math.floor(Math.random() * (i + 1));
+    [deck[i], deck[j]] = [deck[j], deck[i]];
+  }
+  return deck;
+}
 
 export default function App() {
-  const { book } = useRecords();
+  const [deck] = useState(shuffledParks);
+  const [index, advance] = useState(0);
   const [browse, update] = useState(initialBrowse);
   const catalogScroll = useRef(0);
   const [route, setRoute] = useState(() => parseHash(window.location.hash));
@@ -28,6 +39,7 @@ export default function App() {
         catalogScroll.current = 0;
         update(initialBrowse);
       }
+      if (next.page === "home" && from.page !== "home") advance((i) => i + 1);
       setRoute(next);
     };
     window.addEventListener("hashchange", onHashChange);
@@ -50,13 +62,18 @@ export default function App() {
   let page;
   switch (route.page) {
     case "home":
-      page = <HomePage />;
+      page = (
+        <HomePage
+          park={deck[index % deck.length]}
+          shuffle={deck.length > 1 ? () => advance((i) => i + 1) : undefined}
+        />
+      );
       break;
     case "collection":
       page = <CollectionPage key={String(route.official)} official={route.official} />;
       break;
     case "certificate":
-      page = <CertificatePage key={book.active} />;
+      page = <CertificatePage />;
       break;
     case "journal":
       page = <JournalPage />;
