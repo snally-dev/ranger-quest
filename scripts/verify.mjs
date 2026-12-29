@@ -40,6 +40,56 @@ const snap = async (name) => {
     path: "temp/qa/" + engine + "-" + name + "-" + p.viewportSize().height + ".png",
   });
 };
+async function checkTabletRestore(buffer) {
+  const tablet = await browser.newContext({
+    hasTouch: true,
+    isMobile: true,
+    viewport: { width: 1032, height: 1376 },
+  });
+  try {
+    const page = await tablet.newPage();
+    page.setDefaultTimeout(10000);
+    page.on("pageerror", (e) => errors.push(e.message));
+    await page.goto(url + "#settings");
+    await page.getByText(/^Ready offline/).waitFor({ timeout: 30000 });
+    await tablet.setOffline(true);
+    await page.reload();
+    await page.getByText("Restore a backup", { exact: true }).tap();
+    await page.getByLabel("Choose JSON backup").setInputFiles({
+      buffer,
+      name: "phone.json",
+      mimeType: "application/json",
+    });
+    await page.getByRole("button", { name: "Replace passport" }).tap();
+    await page.getByText("Passport restored.").waitFor();
+    await page.getByRole("navigation").getByText("Journal").tap();
+    await page.getByText("Test memory", { exact: true }).waitFor();
+    await page.getByText("Edit entry", { exact: true }).tap();
+    const memory = page.getByLabel("My favorite memory");
+    await memory.tap();
+    await memory.fill("Updated on a tablet");
+    for (const [width, height] of [
+      [1376, 1032],
+      [375, 1024],
+      [834, 1210],
+    ]) {
+      await page.setViewportSize({ width, height });
+      await memory.tap();
+      assert.equal(await memory.inputValue(), "Updated on a tablet");
+      assert(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth));
+    }
+    await page.screenshot({ path: "temp/qa/" + engine + "-tablet-edit.png" });
+    await page.getByRole("button", { name: "Save entry" }).tap();
+    await page.getByText("Updated on a tablet", { exact: true }).waitFor();
+    await page.reload();
+    await page.getByText("Updated on a tablet", { exact: true }).waitFor();
+    assert.equal(await page.locator(".entry").count(), 1);
+    await page.locator(".private summary").tap();
+    await page.getByText("Synthetic private note").waitFor();
+  } finally {
+    await tablet.close();
+  }
+}
 mkdirSync("temp/qa", { recursive: true });
 try {
   await p.goto(url);
@@ -154,14 +204,28 @@ try {
   assert.equal(exported.visits[0].family, "Grandma");
   assert.equal(exported.profile.name, undefined);
   assert.equal(exported.distances, undefined);
+  await checkTabletRestore(buffer);
+  await p.bringToFront();
   await p.getByText("Restore a backup", { exact: true }).click();
   await p
     .getByLabel("Choose JSON backup")
     .setInputFiles({ buffer, name: "test.json", mimeType: "application/json" });
   await click("Replace passport");
   await p.getByText("Passport restored.").waitFor();
+  await nav("Journal");
+  await p.getByText("Test memory", { exact: true }).waitFor();
+  await p.getByText("Edit entry", { exact: true }).tap();
+  await p.getByLabel("My favorite memory").tap();
+  await p.setViewportSize({ width: 844, height: 390 });
+  await p.getByLabel("My favorite memory").tap();
+  await snap("landscape-editor");
+  await p.getByRole("button", { name: "Save entry" }).tap();
+  await p.getByText("Test memory", { exact: true }).waitFor();
   for (const [width, height] of [
+    [320, 568],
     [375, 812],
+    [430, 932],
+    [932, 430],
     [844, 390],
     [507, 1024],
     [834, 1210],
@@ -269,6 +333,17 @@ try {
   await p.emulateMedia({ media: "print" });
   assert.equal(await p.locator("form").isVisible(), false);
   assert.equal(await p.locator(".recipient-line").isVisible(), true);
+  if (engine === "chromium") {
+    const pdf = await p.pdf({
+      format: "Letter",
+      margin: { top: "0.5in", bottom: "0.5in", left: "0.5in", right: "0.5in" },
+    });
+    assert.equal(
+      pdf.toString("latin1").match(/\/Type\s*\/Page\b/g)?.length,
+      1,
+      "Certificate pages",
+    );
+  }
   await p.emulateMedia({ media: "screen" });
   await p.setViewportSize({ width: 390, height: 844 });
   await snap("certificate");

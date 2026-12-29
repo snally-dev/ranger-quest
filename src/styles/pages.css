@@ -401,17 +401,30 @@ a:hover > .badge-image {
   border-radius: 16px;
   object-fit: cover;
 }
-.save {
+.editor-actions {
   position: sticky;
-  bottom: max(12px, env(safe-area-inset-bottom));
+  top: env(safe-area-inset-top);
+  z-index: 5;
   display: flex;
-  justify-content: end;
-  pointer-events: none;
+  justify-content: space-between;
+  align-items: center;
+  padding: 6px 0;
+  margin: -6px 0 16px;
+  background: var(--paper);
+  border-bottom: 1px solid var(--line);
+  box-shadow: 0 0 0 100vmax var(--paper);
+  clip-path: inset(0 -100vmax);
 }
-.save button {
-  pointer-events: auto;
-  box-shadow: 0 2px 14px #0004;
-  border: 2px solid white;
+.editor-actions .back-link {
+  min-height: 44px;
+  margin: 0;
+}
+.editor-actions button {
+  padding: 9px 16px;
+}
+#visit-editor :is(input, textarea, select, button, label) {
+  scroll-margin-block: calc(70px + env(safe-area-inset-top))
+    calc(80px + env(safe-area-inset-bottom));
 }
 .entry img {
   width: 160px;

@@ -61,9 +61,14 @@ export function RecordPage({ slug }: { slug: string }) {
   };
   return (
     <div className="record-page">
-      <a className="back-link" href={existing ? "#journal" : "#adventure/" + a.id}>
-        <ArrowLeft /> Back
-      </a>
+      <div className="editor-actions">
+        <a className="back-link" href={existing ? "#journal" : "#adventure/" + a.id}>
+          <ArrowLeft /> Back
+        </a>
+        <button className="button" form="visit-editor" type="submit">
+          <Save /> Save entry
+        </button>
+      </div>
       <header className="record-heading">
         <img src={poster(a.art)} alt="" />
         <div>
@@ -73,6 +78,7 @@ export function RecordPage({ slug }: { slug: string }) {
         </div>
       </header>
       <form
+        id="visit-editor"
         onSubmit={(e) => {
           e.preventDefault();
           save();
@@ -200,11 +206,6 @@ export function RecordPage({ slug }: { slug: string }) {
           />
           <p>Already had an award before this quest? Mark it in Collection.</p>
         </JournalSection>
-        <div className="save">
-          <button className="button">
-            <Save /> Save entry
-          </button>
-        </div>
       </form>
     </div>
   );

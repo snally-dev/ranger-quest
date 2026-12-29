@@ -87,9 +87,6 @@
   main.wrap {
     padding: 22px 0 32px;
   }
-  .save {
-    bottom: calc(80px + env(safe-area-inset-bottom));
-  }
   .cover {
     min-height: 260px;
   }
@@ -407,6 +404,7 @@
   }
 }
 @media print {
+  .skip-link,
   .site-header,
   footer,
   .button,
@@ -414,10 +412,15 @@
   form,
   .back-link,
   .private,
+  .editor-actions,
   .journal-picker,
   .notice,
   dialog {
     display: none !important;
+  }
+  body,
+  main.wrap {
+    min-height: 0;
   }
   body {
     background: white;
@@ -430,6 +433,23 @@
   .entry {
     break-inside: avoid;
     box-shadow: none;
+  }
+  article.certificate {
+    margin: 0;
+    padding: 22pt;
+  }
+  .certificate h1 {
+    font-size: 26pt;
+  }
+  .certificate img {
+    width: 90pt;
+  }
+  .certificate blockquote {
+    font-size: 13pt;
+    line-height: 1.3;
+  }
+  .certificate p {
+    font-size: 14pt;
   }
 }
 @media (max-height: 480px) and (orientation: landscape) and (max-width: 1000px) {
@@ -474,8 +494,5 @@
   }
   .cover p {
     margin: 9px 0 14px;
-  }
-  .save {
-    bottom: calc(54px + env(safe-area-inset-bottom));
   }
 }

@@ -39,7 +39,7 @@ export function SettingsPage() {
       <section className="paper-card panel">
         <h2>Back up your passport</h2>
         <p>
-          Your journal lives in this browser. Clearing site data or running low on space can erase
+          Each device keeps its own journal. Clearing site data or running low on space can erase
           it. Keep backups private. They include your notes in plain text.
         </p>
         {blocked ? (
