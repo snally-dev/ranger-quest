@@ -107,7 +107,12 @@ export function parseGuide(raw: unknown) {
   };
   const isOfficialSource = (url: string) =>
     isNps(url) || new URL(url).hostname === "appalachiantrail.org";
+  for (const p of [...g.programs, ...g.supplementalPrograms]) {
+    if (p.availability === "confirmed" && !isNps(p.source))
+      throw Error("Missing NPS program source for " + p.id);
+  }
   for (const a of g.adventures) {
+    if (!!a.sketch !== !!a.sketchTitle) throw Error("Incomplete sketch for " + a.id);
     if (
       !isNps(a.historySource) ||
       a.facts.some((fact) => !isOfficialSource(fact.source)) ||

@@ -20,7 +20,8 @@ export function AwardPicker({
       {items.map((item) => {
         const inUse = owned.find((a) => a.item === item.id);
         const picked = claims.find((c) => c.item === item.id);
-        const Icon = types[picked?.type ?? (item.type === "choice" ? "badge" : item.type)];
+        const Icon =
+          types[picked?.type ?? inUse?.type ?? (item.type === "choice" ? "badge" : item.type)];
         const set = (type?: Claim["type"]) => {
           const others = claims.filter((c) => c !== picked);
           change(type ? [...others, { item: item.id, type }] : others);
@@ -50,7 +51,7 @@ export function AwardPicker({
                     set(picked ? undefined : (inUse?.type ?? (item.type as Claim["type"])))
                   }
                 />
-                {awardName(item)}
+                {inUse ? item.name + " " + inUse.type : awardName(item)}
                 {item.status !== "confirmed" && !inUse ? " · availability " + item.status : ""}
                 {inUse ? " · already recorded" : ""}
               </label>

@@ -9,9 +9,6 @@
     font-size: 0.89rem;
     gap: 5px;
   }
-  .profile b {
-    max-width: 72px;
-  }
   .cover h1 {
     font-size: 5.65vw;
   }
@@ -42,7 +39,8 @@
 }
 @media (max-width: 1000px) {
   .site-header .wrap {
-    min-height: 74px;
+    min-height: 68px;
+    justify-content: center;
   }
   .site-header {
     padding: 0 3%;
@@ -233,7 +231,7 @@
     padding-inline: 4%;
   }
   .site-header .wrap {
-    min-height: 68px;
+    min-height: 60px;
   }
   .brand {
     gap: 7px;
@@ -248,18 +246,6 @@
   .brand span {
     font-size: 0.61rem;
     margin: 1px 0;
-  }
-  .profile {
-    font-size: 0.8rem;
-    gap: 4px;
-    padding: 3px 7px 3px 3px;
-  }
-  .profile img {
-    width: 29px;
-    height: 29px;
-  }
-  .profile b {
-    max-width: 60px;
   }
   nav a {
     font-size: clamp(0.61rem, 2.8vw, 0.75rem);
@@ -366,9 +352,6 @@
   .collection-shelf-tools .chips {
     margin-bottom: 8px;
   }
-  .filters select {
-    width: 100%;
-  }
   .album {
     grid-template-columns: 1fr 1fr;
     padding: 18px 14px;
@@ -416,9 +399,6 @@
   }
 }
 @media (max-width: 365px) {
-  .profile b {
-    display: none;
-  }
   .metrics h3 {
     font-size: 3.2vw;
   }
@@ -434,6 +414,7 @@
   form,
   .back-link,
   .private,
+  .journal-picker,
   .notice,
   dialog {
     display: none !important;

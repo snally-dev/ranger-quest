@@ -109,17 +109,17 @@ The search considered Maryland, Pennsylvania, Virginia, West Virginia, Washingto
 
 ## Passport cancellation audit
 
-A Passport cancellation is not a Junior Ranger award. The guide currently has **8 verified stamp records** (collections/locations, not eight total stamp designs); the other 27 stamp slots are explicitly `unknown` and are not presented as confirmed opportunities.
+A Passport cancellation is not a Junior Ranger award. The guide currently has **9 verified stamp records** with offline location notes. Some cover several designs. The other 26 stamp slots remain `unknown`.
 
-- [Catoctin](https://www.nps.gov/cato/planyourvisit/cognitive-learning-disabilities.htm): NPS identifies a passport station at the Visitor Center information desk.
+- [Catoctin](https://www.nps.gov/cato/planyourvisit/cognitive-learning-disabilities.htm): NPS identifies a passport station inside the visitor center.
 - [C&O Canal](https://www.nps.gov/choh/planyourvisit/passport-stamps.htm): NPS lists Georgetown, Great Falls Tavern, Brunswick, Williamsport and Cumberland as visitor-center stamp locations. It does not say every cancellation is at every stop.
 - [Harpers Ferry NHP](https://www.nps.gov/hafe/planyourvisit/passportstamps.htm): Lower Town Bookshop lists seven distinct cancellations: park, 75th anniversary, Junior Ranger, Appalachian Trail, C&O Canal, Potomac Heritage and Underground Railroad. Mailing can be requested if stamp access is unavailable.
 - [Rock Creek](https://www.nps.gov/rocr/planyourvisit/passportstamps.htm): NPS lists 11 at the Nature Center, 7 at Old Stone House and 2 at Peirce Mill (with overlap); it explicitly says there is no cancellation stamp at Klingle Mansion. The Nature Center location is currently closed; do not imply it is accessible.
 - [George Washington Memorial Parkway](https://www.nps.gov/gwmp/planyourvisit/passport_stamps.htm): NPS identifies 32 Parkway-related designs and a few special Junior Ranger/Centennial stamps. A selection is available at Parkway headquarters on weekdays and at some partner desks. The app keeps one collection-level item instead of generating repetitive entries for every design.
 - [White House Visitor Center](https://www.nps.gov/whho/learn/kidsyouth/index.htm): the information desk has separate President’s Park/White House and World War I Memorial cancellations.
 - [Eisenhower](https://www.nps.gov/articles/000/top-ten-tips-for-visiting-eisenhower-nhs.htm): on-site visitor contact station on house-tour days or the Gettysburg Museum and Visitor Center ranger desk.
-- Appalachian Trail stamps are separately identified by the authorized Appalachian Trail Conservancy and are not merged with Harpers Ferry NHP cancellations.
-- The remaining 27 catalog stamp entries have no sufficiently specific current public location source verified and remain unknown.
+- The [Appalachian Trail Conservancy visitor center](https://appalachiantrail.org/experience/visit-us/harpers-ferry-visitor-center/) lists a National Scenic Trail cancellation and two designs for the separate A.T. Passport. Only the national parks cancellation occupies a slot in this book.
+- The program at Oxon Cove and all nine confirmed stamp records were rechecked on 2026-12-29. The guide now shows stamp pickup details alongside the collectible.
 
 ## Historical and natural-history corrections and coverage
 

@@ -1,5 +1,5 @@
 import { it, expect, afterEach, vi } from "vite-plus/test";
-import { render, screen, fireEvent, cleanup } from "@testing-library/react";
+import { render, screen, fireEvent, cleanup, act } from "@testing-library/react";
 import App from "./App";
 import { RecordsProvider } from "./context/RecordsContext";
 import { loadRecords, storageKey } from "./lib/storage";
@@ -80,15 +80,63 @@ it("keeps a badge recorded before the quest out of new progress after a repeat",
   expect(screen.getByText(/Junior Ranger badge · earlier/)).toBeVisible();
 });
 
-it("uses one optional local ranger name without a participant picker", () => {
+it("finds both award options and remembers the chosen type on a repeat visit", async () => {
+  open("adventures");
+  for (const value of ["Junior Ranger patch", "Junior Ranger badge"]) {
+    fireEvent.change(screen.getByRole("searchbox"), { target: { value } });
+    expect(screen.getByRole("heading", { name: "Wolf Trap" })).toBeVisible();
+  }
+  cleanup();
+  open("record/adv-wolf-trap");
+  fireEvent.change(screen.getByLabelText("Junior Ranger award"), { target: { value: "patch" } });
+  fireEvent.click(screen.getByRole("button", { name: "Save entry" }));
+  expect(await screen.findByRole("heading", { name: "Journal" })).toBeVisible();
+  cleanup();
+  open("record/adv-wolf-trap");
+  fireEvent.click(screen.getByLabelText("Junior Ranger patch · already recorded"));
+  fireEvent.click(screen.getByRole("button", { name: "Save entry" }));
+  expect(await screen.findByRole("heading", { name: "Journal" })).toBeVisible();
+  expect(loadRecords().book.visits).toHaveLength(2);
+  cleanup();
+  open("collection/official");
+  expect(screen.getByText(/toward the quest · 1 of/)).toBeVisible();
+});
+it("only restores the last backup selected, even when an earlier read finishes later", async () => {
   open("settings");
-  const field = screen.getByLabelText("Ranger name (optional)");
-  fireEvent.change(field, { target: { value: "Explorer" } });
-  fireEvent.click(screen.getByRole("button", { name: "Save settings" }));
-  expect(loadRecords().book.profile.name).toBe("Explorer");
-  fireEvent.change(screen.getByLabelText("Ranger name (optional)"), { target: { value: "" } });
-  fireEvent.click(screen.getByRole("button", { name: "Save settings" }));
-  expect(loadRecords().book.profile.name).toBe("Junior Ranger");
+  fireEvent.click(screen.getByText("Restore a backup"));
+  const original = loadRecords().book;
+  let resolveFirst!: (value: string) => void;
+  const first = new Promise<string>((resolve) => {
+    resolveFirst = resolve;
+  });
+  const select = (name: string, text: Promise<string>) =>
+    fireEvent.change(screen.getByLabelText("Choose JSON backup"), {
+      target: { files: [{ name, text: () => text }] },
+    });
+  select("slow.json", first);
+  select("chosen.json", Promise.resolve(JSON.stringify({ ...original, saved: ["adv-catoctin"] })));
+  expect(await screen.findByText("chosen.json")).toBeVisible();
+  await act(async () => {
+    resolveFirst(JSON.stringify(original));
+    await first;
+  });
+  expect(loadRecords().book.saved).toEqual([]);
+  fireEvent.click(screen.getByRole("button", { name: "Replace passport" }));
+  expect(loadRecords().book.saved).toEqual(["adv-catoctin"]);
+});
+it("opens without profile or mileage setup and keeps browsing filters temporary", () => {
+  open("settings");
+  expect(screen.queryByLabelText(/Ranger name/i)).toBeNull();
+  expect(screen.queryByText("Junior Ranger")).toBeNull();
+  expect(screen.queryByText("Distance from home")).toBeNull();
+  cleanup();
+  open("adventures");
+  fireEvent.click(screen.getByRole("button", { name: "Hiking" }));
+  expect(screen.getByRole("button", { name: "Hiking" })).toHaveAttribute("aria-pressed", "true");
+  expect(localStorage.getItem(storageKey)).toBeNull();
+  cleanup();
+  open("adventures");
+  expect(screen.getByRole("button", { name: "All" })).toHaveAttribute("aria-pressed", "true");
   cleanup();
   open("record/adv-antietam");
   expect(screen.queryByLabelText("Active ranger")).toBeNull();

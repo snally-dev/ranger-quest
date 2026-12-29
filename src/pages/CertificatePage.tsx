@@ -18,7 +18,7 @@ export function CertificatePage() {
             <div className="eyebrow">Ranger Quest · Our Junior Ranger Adventures</div>
             <h1>Certificate of Discovery</h1>
             <img src={badgeUrl("discovery")} width="150" alt="" />
-            <h2>{stats.profile.name}</h2>
+            <div className="recipient-line">Presented to</div>
             <p>
               For exploring {stats.parks.size} parks, completing {stats.adventuresCompleted}{" "}
               adventures and earning {stats.badges} new Junior Ranger badges or patches.

@@ -295,7 +295,6 @@ a:hover > .badge-image {
   grid-template-columns: repeat(3, 1fr);
   gap: 24px;
 }
-.filters,
 .chips {
   display: flex;
   gap: 10px;
@@ -303,9 +302,8 @@ a:hover > .badge-image {
   margin: 16px 0 24px;
 }
 .search {
+  display: block;
   position: relative;
-  flex: 1;
-  min-width: 230px;
 }
 .search svg {
   position: absolute;
@@ -449,8 +447,20 @@ article.certificate {
   border: 8px double #bd933b;
   margin: 20px 0;
 }
-.certificate h2 {
-  font-size: 2.6rem;
+.recipient-line {
+  margin: 1rem auto;
+  width: min(90%, 25rem);
+  padding-bottom: 3rem;
+  border-bottom: 1px solid var(--ink);
+  font:
+    italic 1.25rem Georgia,
+    serif;
+}
+.empty-shelf {
+  grid-column: 1 / -1;
+}
+.empty-shelf a {
+  text-decoration: underline;
 }
 .certificate p {
   font:

@@ -38,6 +38,9 @@ describe("field guide", () => {
     for (const mutate of [
       (g: typeof guide) => g.adventures.push(g.adventures[0]),
       (g: typeof guide) => (g.programs[0].checked = ""),
+      (g: typeof guide) =>
+        (g.programs.find((p) => p.id === "prog-angler")!.source = "https://example.com"),
+      (g: typeof guide) => delete g.adventures.find((a) => a.sketch)!.sketchTitle,
       (g: typeof guide) => (g.programs[0].availability = "unknown"),
       (g: typeof guide) => (g.collectibles[0].adventure = "missing"),
       (g: typeof guide) => delete g.collectibles.find((c) => c.id === "cato-stamp")!.details,

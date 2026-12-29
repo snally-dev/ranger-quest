@@ -31,19 +31,19 @@ Open [the production preview](http://localhost:4173/ranger-quest/). With this pr
 
 ## Using the passport
 
-- Add one optional private nickname in Settings. Leave it blank for Junior Ranger. Optional miles from home are entered locally under **Distance from home**. Unknown distances stay out of radius results. The app never asks for a home address or location permission.
+- Start exploring right away. All adventures are visible by default. Filters last only while you browse. No profile, home address, location access or mileage setup is needed.
 - Search by park, place or award. Returning from a park preserves your filters and position. Bookmark adventures for later. Every destination includes a brief history lesson and an NPS Junior Ranger program. Tap **Record visit** and save. Include family and friends if you like. Miles, duration, weather, feelings, stories, missions, ratings and award confirmations are optional. Tap a feeling again to clear it. Mixed feelings are welcome.
 - Use **Edit entry** to finish a story or confirm a badge that arrived later. Saving another visit creates another story. Removing the last confirmation of an award removes it from progress.
 - **Collection → Earlier awards** records what a ranger had before the quest. The same award can be linked to several visits without inflating the total. Certificates and cancellation stamps have their own counts. Destination medallions are family illustrations. A color medallion indicates a recorded collectible at that park. The individual items below it show exactly what was received.
-- The eight original achievement patches are separate from official awards. View the printable family certificate under Achievements after meeting both goals. Add a favorite moment before printing. Printing the journal omits private notes.
+- The eight original achievement patches are separate from official awards. View the printable family certificate under Achievements after meeting both goals. Add a favorite moment before printing and write the recipient’s name by hand. Printing the journal omits private notes.
 
 ## Local data and recovery
 
-React and TypeScript render hash routes. The records provider validates and writes one versioned JSON envelope to `snally.ranger-quest.passport.v3` in localStorage. This keeps visits, awards, a private nickname, bookmarks, certificate memories and preferences together. The guide lives in a separate compiled file. Stable IDs survive reordering. New content does not require a personal schema version change.
+React and TypeScript render hash routes. The records provider validates and writes one versioned JSON envelope to `snally.ranger-quest.passport.v3` in localStorage. This keeps visits, awards, bookmarks and certificate memories together. Earlier v3 nicknames and distances survive backup and restore but are no longer displayed or used. The guide lives in a separate compiled file. Stable IDs survive reordering. New content does not require a personal schema version change.
 
 Save explicitly before closing. Clearing site data, private browsing, uninstalling, storage pressure or a change of origin can make records unavailable. Browser storage is not encrypted by this app. Anyone using this browser can read the journal, including its private notes. No accounts, tracking, analytics, photo uploads or cloud sync are involved.
 
-In **Settings → Export JSON**, save the file in a private folder outside the repository. Export before updates and after special trips. The backup contains the entire family passport in plain text. Choose a file under **Restore a backup**, review the counts and confirm **Replace passport**. Restore replaces the entire journal. It does not merge. Invalid backups are rejected. Unreadable existing data blocks ordinary saves and can be downloaded for recovery. If another tab changed storage, copy any unsaved notes before reopening. Use backups to move between browsers, ports, devices or separate Safari and Home Screen storage.
+In **Settings → Export JSON**, save the file in a private folder outside the repository. Export before updates and after special trips. Export reads the latest saved passport from this browser, including changes from other windows. Unsaved drafts are excluded. If another window saved changes, reopen the older window before editing. The backup contains the entire family passport in plain text. Choose a file under **Restore a backup**, review the counts and confirm **Replace passport**. Restore replaces the entire journal. It does not merge. Invalid backups are rejected. Unreadable existing data blocks ordinary saves and can be downloaded for recovery. If another tab changed storage, copy any unsaved notes before reopening. Use backups to move between browsers, ports, devices or separate Safari and Home Screen storage.
 
 ## Maintaining the guide
 
@@ -63,7 +63,19 @@ Example request for a future update
 
 Build with `vp run build`. Publish only `dist/` as one release at **/ranger-quest/** on an HTTPS host with a directory index. Serve the manifest as `application/manifest+json` and let `index.html` and `sw.js` revalidate. The optional GitHub Pages workflow runs on manual dispatch from main for a project site at this path. There is no push deployment. Review the public file list and enable Pages only when ready to publish.
 
+### GitHub Pages launch
+
+The intended address is [snally.com/ranger-quest/](https://snally.com/ranger-quest/). The account site already uses `snally.com`. Project sites [inherit the account domain](https://docs.github.com/en/pages/configuring-a-custom-domain-for-your-github-pages-site/about-custom-domains-and-github-pages). Leave this repository’s custom domain blank and keep the existing DNS records. Use the same HTTPS address for every launch to keep browser data together.
+
+1. Make sure the reviewed version is on GitHub’s `main` branch. In [Pages settings](https://github.com/snally-dev/ranger-quest/settings/pages), select **GitHub Actions** as the source.
+2. Open [Deploy GitHub Pages](https://github.com/snally-dev/ranger-quest/actions/workflows/pages.yml) and run the workflow from `main`. It checks the lockfile, runs checks and tests, builds for `/ranger-quest/` and publishes only `dist/`.
+3. Follow the deployment link. Verify the HTTPS address and open a park directly via `/ranger-quest/#adventure/adv-catoctin`. Check the artwork, stamp location and journal, then try the installed app offline.
+
+### Install and update
+
 In iPhone or iPad Safari use **Share → Add to Home Screen**. Keep **Open as Web App** enabled if offered. Launch the icon online first. Wait for **Ready offline** under **Settings → Take it offline**. Switch to Airplane Mode and reopen. Try a park and an entry, then export a backup. Linked park websites and their navigational maps require connectivity. Three local schematic illustrations are for storytelling only.
+
+Settings checks the active release’s file list before showing **Ready offline**. If the browser removes files, reconnect and open Settings. The worker tries to replace missing files and checks their contents against the release hashes. Use **Check again** to retry. Repairing the guide cannot recover erased journal records.
 
 The build hashes the complete static release. A new worker waits for older windows to close. Save edits, back up and open online. When Settings shows **Update ready**, close all Ranger Quest windows and reopen to adopt the release. Avoid uninstalling or clearing website data. Keep the same origin and path for updates.
 

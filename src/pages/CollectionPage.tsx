@@ -15,7 +15,7 @@ export function CollectionPage({ official }: { official: boolean }) {
   });
   return (
     <>
-      <div className="eyebrow">{stats.profile.name}’s passport</div>
+      <div className="eyebrow">Adventure passport</div>
       <h1>Collection</h1>
       <div className="chips">
         {["Achievements", "Official awards", "Earlier awards"].map((t) => (
@@ -94,6 +94,25 @@ export function CollectionPage({ official }: { official: boolean }) {
             </span>
           </div>
           <div className="paper-card album badges">
+            {!displayedAdventures.length && (
+              <div className="empty-shelf">
+                {shelf === "earned" ? (
+                  <>
+                    <h3>Your first keepsake goes here</h3>
+                    <p>
+                      Record what you collected in your journal, or add an award you already had
+                      under Earlier awards.
+                    </p>
+                    <a href="#journal">Open journal</a>
+                  </>
+                ) : (
+                  <>
+                    <h3>A keepsake from every place!</h3>
+                    <button onClick={() => setShelf("all")}>See the whole book</button>
+                  </>
+                )}
+              </div>
+            )}
             {displayedAdventures.map((p) => {
               const owned = p.items.filter((c) => stats.awards.has(c.id));
               return (

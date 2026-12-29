@@ -100,6 +100,7 @@ try {
   await click("Happy");
   await click("Disliked it");
   await p.getByLabel("My favorite memory").fill("Test memory");
+  await p.getByLabel("Private notes").fill("Synthetic private note");
   await p.getByLabel("Junior Ranger badge", { exact: true }).first().check();
   await p.locator("h1").scrollIntoViewIfNeeded();
   await snap("editor");
@@ -111,6 +112,14 @@ try {
   await p.reload();
   await p.getByText("Test memory", { exact: true }).waitFor();
   await snap("journal");
+  await p.locator(".private summary").click();
+  await click("New entry");
+  await p.getByText("Synthetic private note").waitFor();
+  await p.emulateMedia({ media: "print" });
+  assert.equal(await p.locator(".private").isVisible(), false);
+  assert.equal(await p.getByLabel("Choose an adventure").isVisible(), false);
+  assert.equal(await p.getByText("Test memory", { exact: true }).isVisible(), true);
+  await p.emulateMedia({ media: "screen" });
   await stale.bringToFront();
   const [fresh] = await Promise.all([
     stale.waitForEvent("download"),
@@ -136,16 +145,16 @@ try {
   await snap("collection");
   await nav("Settings");
   await p.getByText(/^Ready offline/).waitFor();
-  await p.getByRole("textbox", { name: "Ranger name (optional)" }).fill("Explorer");
-  await click("Save settings");
-  await snap("saved");
-  await p.getByText("Saved", { exact: true }).waitFor();
+  assert.equal(await p.getByLabel(/Ranger name/i).count(), 0);
+  assert.equal(await p.getByText("Distance from home").count(), 0);
   const [file] = await Promise.all([p.waitForEvent("download"), click("Export JSON")]);
   const buffer = readFileSync(await file.path());
   const exported = JSON.parse(buffer);
   assert.equal(exported.visits.length, 1);
   assert.equal(exported.visits[0].family, "Grandma");
-  assert.equal(exported.profile.name, "Explorer");
+  assert.equal(exported.profile.name, undefined);
+  assert.equal(exported.distances, undefined);
+  await p.getByText("Restore a backup", { exact: true }).click();
   await p
     .getByLabel("Choose JSON backup")
     .setInputFiles({ buffer, name: "test.json", mimeType: "application/json" });
@@ -225,11 +234,49 @@ try {
       adventure.id,
     );
   }
+  // Exercise a completed legacy passport without entering real family data.
+  const completed = {
+    ...exported,
+    profile: { name: "Legacy test nickname", memory: "A family walk" },
+    distances: { "adv-catoctin": 12.5 },
+    visits: guide.adventures.map((a, i) => ({
+      id: "review-" + i,
+      adventure: a.id,
+      awards: guide.collectibles
+        .filter(
+          (c) =>
+            c.adventure === a.id && c.status === "confirmed" && ["badge", "patch"].includes(c.type),
+        )
+        .map((c) => ({ item: c.id, type: c.type })),
+    })),
+  };
+  await nav("Settings");
+  await p.getByText("Restore a backup", { exact: true }).click();
+  await p.getByLabel("Choose JSON backup").setInputFiles({
+    buffer: Buffer.from(JSON.stringify(completed)),
+    name: "earlier.json",
+    mimeType: "application/json",
+  });
+  await click("Replace passport");
+  await p.getByText("Passport restored.").waitFor();
+  await nav("Collection");
+  await p.getByText("View and print certificate", { exact: true }).click();
+  await p.getByText("Presented to", { exact: true }).waitFor();
+  assert.equal(await p.getByText("Legacy test nickname").count(), 0);
+  await p.locator("blockquote").filter({ hasText: "A family walk" }).waitFor();
+  await p.setViewportSize({ width: 1024, height: 1366 });
+  await snap("certificate");
+  await p.emulateMedia({ media: "print" });
+  assert.equal(await p.locator("form").isVisible(), false);
+  assert.equal(await p.locator(".recipient-line").isVisible(), true);
+  await p.emulateMedia({ media: "screen" });
+  await p.setViewportSize({ width: 390, height: 844 });
+  await snap("certificate");
   assert.deepEqual(errors, []);
   console.log(
     "Offline checks passed for " +
       cached.length +
-      " resources, cache repair, solo entry, award, reload, multi-window backup/restore and navigation.",
+      " resources, cache repair, solo entry, award, reload, multi-window backup/restore, navigation, journal privacy and certificate.",
   );
 } finally {
   await browser.close();

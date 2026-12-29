@@ -20,7 +20,7 @@ export function JournalPage() {
         </button>
       </div>
       {adding && (
-        <div className="paper-card panel row">
+        <div className="paper-card panel row journal-picker">
           <select aria-label="Choose an adventure" value={id} onChange={(e) => set(e.target.value)}>
             {adventures.map((a) => (
               <option key={a.id} value={a.id}>

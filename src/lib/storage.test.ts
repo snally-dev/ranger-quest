@@ -137,10 +137,12 @@ it("preserves feelings, older missions and private fields across save and restor
   expect(parseBackup(JSON.parse(createExport(b)))).toEqual(b);
   expect(localStorage.getItem(other)).toBe("untouched");
 });
-it("keeps an optional nickname and certificate memory in one passport", () => {
+it("starts without a name and preserves existing v3 names and certificate memories", () => {
+  expect(emptyBook().profile).not.toHaveProperty("name");
   const b = emptyBook();
   b.profile = { name: "Explorer", memory: "A hawk" };
-  expect(parseBackup(JSON.parse(createExport(b))).profile).toEqual(b.profile);
+  b.distances = { "adv-catoctin": 12.5 };
+  expect(parseBackup(JSON.parse(createExport(b)))).toEqual(b);
 });
 it("rejects incompatible formats, duplicate visits, broken award links and wrong types", () => {
   const b = emptyBook(),

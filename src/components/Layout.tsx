@@ -1,7 +1,7 @@
 import type { ReactNode } from "react";
 import { House, Compass, Award, BookOpen, Settings } from "lucide-react";
 import { useRecords } from "../context/RecordsContext";
-import { assetUrl, poster } from "../data/catalog";
+import { assetUrl } from "../data/catalog";
 import type { Route } from "../lib/router";
 
 const navItems = [
@@ -13,7 +13,7 @@ const navItems = [
 ] as const;
 
 export function Layout({ route, children }: { route: Route; children: ReactNode }) {
-  const { stats, blocked, error, setError } = useRecords();
+  const { blocked, error, setError } = useRecords();
   const activePage =
     route.page === "adventure"
       ? "adventures"
@@ -55,10 +55,6 @@ export function Layout({ route, children }: { route: Route; children: ReactNode 
               </a>
             ))}
           </nav>
-          <div className="profile">
-            <img src={poster("rocr")} alt="" />
-            <b>{stats.profile.name}</b>
-          </div>
         </div>
       </header>
       {blocked && (

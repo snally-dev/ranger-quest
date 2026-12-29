@@ -39,11 +39,13 @@ export const newVisit = (adventure: string) => visit.parse({ id: crypto.randomUU
 const book = z.strictObject({
   app: z.literal("ranger-quest"),
   schemaVersion: z.literal(3),
-  profile: z.strictObject({ name: str.trim().min(1).max(40), memory: str.default("") }),
+  // Preserve names in existing v3 backups. Fresh passports only store the certificate memory.
+  profile: z.strictObject({ name: str.trim().min(1).max(40).optional(), memory: str.default("") }),
   visits: z.array(visit),
   previous: z.array(claim),
   saved: list.default([]),
-  distances: z.record(id, z.number().nonnegative()).default({}),
+  // Retain earlier distance entries on round trips without creating a preference.
+  distances: z.record(id, z.number().nonnegative()).optional(),
 });
 export type Book = z.infer<typeof book>;
 export type Visit = z.infer<typeof visit>;
@@ -51,7 +53,7 @@ export type Claim = z.infer<typeof claim>;
 export function parseBackup(value: unknown): Book {
   const b = book.parse(value);
   if (!unique(b.visits.map((v) => v.id))) throw Error("Duplicate visit");
-  if ([...b.saved, ...Object.keys(b.distances)].some((id) => !findAdventure(id)))
+  if ([...b.saved, ...Object.keys(b.distances ?? {})].some((id) => !findAdventure(id)))
     throw Error("Unknown adventure");
   const types = new Map<string, string>();
   function validate(claims: Claim[], v?: Visit) {
@@ -80,7 +82,7 @@ export const emptyBook = () =>
   parseBackup({
     app: "ranger-quest",
     schemaVersion: 3,
-    profile: { name: "Junior Ranger" },
+    profile: {},
     visits: [],
     previous: [],
   });

@@ -1,7 +1,8 @@
 import { Bookmark, Check, MapPin, Search } from "lucide-react";
+import { awardName } from "../components/Awards";
 import { adventures, guide, tags, poster } from "../data/catalog";
 import { useRecords } from "../context/RecordsContext";
-export const initialBrowse = { search: "", filter: "All", distance: "" };
+export const initialBrowse = { search: "", filter: "All" };
 type Browse = typeof initialBrowse;
 export function AdventuresPage({
   browse,
@@ -11,7 +12,7 @@ export function AdventuresPage({
   update: (next: Browse) => void;
 }) {
   const { book, stats, commit } = useRecords();
-  const { search, filter, distance } = browse;
+  const { search, filter } = browse;
   const results = adventures.filter(
     (a) =>
       [
@@ -19,12 +20,13 @@ export function AdventuresPage({
         a.title,
         a.place.location,
         ...a.programs.map((p) => p.name),
-        ...a.items.map((c) => c.name + " " + c.type),
+        ...a.items.flatMap((c) =>
+          c.type === "choice" ? [awardName(c), c.name + " patch"] : [awardName(c)],
+        ),
       ]
         .join(" ")
         .toLowerCase()
         .includes(search.trim().toLowerCase()) &&
-      (!distance || book.distances[a.id] <= Number(distance)) &&
       (filter === "All" ||
         filter === a.kind ||
         a.tags.some((t) => t === filter) ||
@@ -34,35 +36,16 @@ export function AdventuresPage({
     <>
       <div className="eyebrow">Field guide</div>
       <h1>Adventures</h1>
-      <div className="filters">
-        <label className="search">
-          <Search />
-          <input
-            type="search"
-            placeholder="Search parks, places or awards"
-            aria-label="Search adventures"
-            value={search}
-            onChange={(e) => update({ ...browse, search: e.target.value })}
-          />
-        </label>
-        <select
-          aria-label="Distance from home"
-          value={distance}
-          onChange={(e) => update({ ...browse, distance: e.target.value })}
-        >
-          <option value="">Distance from home</option>
-          {[25, 50, 75, 100, 150].map((d) => (
-            <option key={d} value={d}>
-              Within {d} miles
-            </option>
-          ))}
-        </select>
-      </div>
-      {distance && (
-        <p>
-          Only parks with saved distances appear here. <a href="#settings">Set miles from home</a>
-        </p>
-      )}
+      <label className="search">
+        <Search />
+        <input
+          type="search"
+          placeholder="Search parks, places or awards"
+          aria-label="Search adventures"
+          value={search}
+          onChange={(e) => update({ ...browse, search: e.target.value })}
+        />
+      </label>
       <div className="chips">
         {["All", "Flagship", "Bonus", ...tags, "Saved"].map((t) => (
           <button
@@ -78,7 +61,7 @@ export function AdventuresPage({
         <span role="status">
           {results.length} of {adventures.length} adventures
         </span>
-        {(search || distance || filter !== "All") && (
+        {(search || filter !== "All") && (
           <button onClick={() => update(initialBrowse)}>Clear filters</button>
         )}
       </div>
@@ -98,7 +81,6 @@ export function AdventuresPage({
                   <span className="meta">
                     <MapPin size={16} />
                     {a.place.location}
-                    {book.distances[a.id] != null ? " · " + book.distances[a.id] + " mi" : ""}
                     {!!count && (
                       <>
                         <Check size={16} /> Visited

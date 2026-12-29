@@ -1,6 +1,6 @@
 import { createHash } from "node:crypto";
 import { readdir, readFile, writeFile } from "node:fs/promises";
-import { join, resolve } from "node:path";
+import { join, relative, resolve, sep } from "node:path";
 import { fileURLToPath } from "node:url";
 import type { Plugin } from "vite-plus";
 
@@ -28,12 +28,20 @@ export function offlineBuild(): Plugin {
       const entries = await readdir(output, { recursive: true, withFileTypes: true });
       const files = entries
         .filter((entry) => entry.isFile())
-        .map((entry) => join(entry.parentPath, entry.name).slice(output.length + 1))
+        .map((entry) => relative(output, join(entry.parentPath, entry.name)).split(sep).join("/"))
         .filter((path) => path !== "sw.js")
         .sort();
       const hash = createHash("sha256").update(template);
       const integrity: Record<string, string> = {};
       for (const file of files) {
+        // Vite copies everything in public/, including ignored local backups.
+        // Fail before Pages can upload or the worker can cache an unexpected file.
+        if (
+          !/^(?:index\.html|NOTICE\.txt|branding\/manifest\.webmanifest|assets\/[\w.-]+\.(?:js|css|woff2)|(?:art|badges|maps|branding)\/[\w-]+\.(?:webp|svg|png))$/.test(
+            file,
+          )
+        )
+          throw Error("Unexpected file in public build: " + file);
         const bytes = await readFile(join(output, file));
         integrity[file] = "sha256-" + createHash("sha256").update(bytes).digest("base64");
         hash.update(file).update(integrity[file]);
