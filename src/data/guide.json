@@ -8,7 +8,7 @@
       "guide": "https://www.nps.gov/cato/index.htm",
       "map": "https://www.nps.gov/cato/planyourvisit/maps.htm",
       "directions": "https://www.nps.gov/cato/planyourvisit/directions.htm",
-      "checked": "2026-12-28"
+      "checked": "2026-12-29"
     },
     {
       "id": "anti",
@@ -17,16 +17,16 @@
       "guide": "https://www.nps.gov/anti/index.htm",
       "map": "https://www.nps.gov/anti/planyourvisit/maps.htm",
       "directions": "https://www.nps.gov/anti/planyourvisit/directions.htm",
-      "checked": "2026-12-28"
+      "checked": "2026-12-29"
     },
     {
       "id": "choh",
       "name": "C&O Canal National Historical Park",
-      "location": "Potomac, MD",
+      "location": "Potomac and Williamsport, MD",
       "guide": "https://www.nps.gov/choh/index.htm",
       "map": "https://www.nps.gov/choh/planyourvisit/maps.htm",
       "directions": "https://www.nps.gov/choh/planyourvisit/directions.htm",
-      "checked": "2026-12-28"
+      "checked": "2026-12-29"
     },
     {
       "id": "hafe",
@@ -35,7 +35,7 @@
       "guide": "https://www.nps.gov/hafe/index.htm",
       "map": "https://www.nps.gov/hafe/planyourvisit/maps.htm",
       "directions": "https://www.nps.gov/hafe/planyourvisit/directions.htm",
-      "checked": "2026-12-28"
+      "checked": "2026-12-29"
     },
     {
       "id": "grfa",
@@ -44,16 +44,16 @@
       "guide": "https://www.nps.gov/grfa/index.htm",
       "map": "https://www.nps.gov/grfa/planyourvisit/maps.htm",
       "directions": "https://www.nps.gov/grfa/planyourvisit/directions.htm",
-      "checked": "2026-12-28"
+      "checked": "2026-12-29"
     },
     {
       "id": "shen",
       "name": "Shenandoah National Park",
-      "location": "Blue Ridge, VA",
+      "location": "Dickey Ridge near Front Royal, VA",
       "guide": "https://www.nps.gov/shen/index.htm",
       "map": "https://www.nps.gov/shen/planyourvisit/maps.htm",
       "directions": "https://www.nps.gov/shen/planyourvisit/directions.htm",
-      "checked": "2026-12-28"
+      "checked": "2026-12-29"
     },
     {
       "id": "gett",
@@ -62,7 +62,7 @@
       "guide": "https://www.nps.gov/gett/index.htm",
       "map": "https://www.nps.gov/gett/planyourvisit/maps.htm",
       "directions": "https://www.nps.gov/gett/planyourvisit/directions.htm",
-      "checked": "2026-12-28"
+      "checked": "2026-12-29"
     },
     {
       "id": "fomc",
@@ -71,7 +71,7 @@
       "guide": "https://www.nps.gov/fomc/index.htm",
       "map": "https://www.nps.gov/fomc/planyourvisit/maps.htm",
       "directions": "https://www.nps.gov/fomc/planyourvisit/directions.htm",
-      "checked": "2026-12-28"
+      "checked": "2026-12-29"
     },
     {
       "id": "rocr",
@@ -80,7 +80,7 @@
       "guide": "https://www.nps.gov/rocr/index.htm",
       "map": "https://home.nps.gov/rocr/planyourvisit/maps.htm",
       "directions": "https://www.nps.gov/rocr/planyourvisit/directions.htm",
-      "checked": "2026-12-28"
+      "checked": "2026-12-29"
     },
     {
       "id": "prwi",
@@ -89,7 +89,7 @@
       "guide": "https://www.nps.gov/prwi/index.htm",
       "map": "https://www.nps.gov/prwi/planyourvisit/maps.htm",
       "directions": "https://www.nps.gov/prwi/planyourvisit/directions.htm",
-      "checked": "2026-12-28"
+      "checked": "2026-12-29"
     },
     {
       "id": "mana",
@@ -98,16 +98,16 @@
       "guide": "https://www.nps.gov/mana/index.htm",
       "map": "https://www.nps.gov/mana/planyourvisit/maps.htm",
       "directions": "https://www.nps.gov/mana/planyourvisit/directions.htm",
-      "checked": "2026-12-28"
+      "checked": "2026-12-29"
     },
     {
       "id": "cajo",
-      "name": "Captain John Smith Chesapeake Trail",
+      "name": "Captain John Smith Chesapeake National Historic Trail",
       "location": "Wrightsville, PA",
       "guide": "https://www.nps.gov/cajo/index.htm",
       "map": "https://www.nps.gov/cajo/planyourvisit/maps.htm",
       "directions": "https://home.nps.gov/places/zimmerman-center-for-heritage.htm",
-      "checked": "2026-12-28"
+      "checked": "2026-12-29"
     },
     {
       "id": "hamp",
@@ -116,7 +116,7 @@
       "guide": "https://www.nps.gov/hamp/index.htm",
       "map": "https://www.nps.gov/hamp/planyourvisit/maps.htm",
       "directions": "https://www.nps.gov/hamp/planyourvisit/directions.htm",
-      "checked": "2026-12-28"
+      "checked": "2026-12-29"
     },
     {
       "id": "mono",
@@ -125,7 +125,7 @@
       "guide": "https://www.nps.gov/mono/index.htm",
       "map": "https://www.nps.gov/mono/planyourvisit/maps.htm",
       "directions": "https://www.nps.gov/mono/planyourvisit/directions.htm",
-      "checked": "2026-12-28"
+      "checked": "2026-12-29"
     },
     {
       "id": "glec",
@@ -134,7 +134,7 @@
       "guide": "https://www.nps.gov/glec/index.htm",
       "map": "https://www.nps.gov/glec/planyourvisit/maps.htm",
       "directions": "https://www.nps.gov/glec/planyourvisit/directions.htm",
-      "checked": "2026-12-28"
+      "checked": "2026-12-29"
     },
     {
       "id": "wotr",
@@ -142,8 +142,8 @@
       "location": "Vienna, VA",
       "guide": "https://www.nps.gov/wotr/index.htm",
       "map": "https://www.nps.gov/wotr/planyourvisit/maps.htm",
-      "directions": "https://home.nps.gov/wotr/planyourvisit/directions.htm",
-      "checked": "2026-12-28"
+      "directions": "https://www.nps.gov/wotr/planyourvisit/directions.htm",
+      "checked": "2026-12-29"
     },
     {
       "id": "gree",
@@ -152,7 +152,7 @@
       "guide": "https://www.nps.gov/gree/index.htm",
       "map": "https://www.nps.gov/gree/planyourvisit/maps.htm",
       "directions": "https://www.nps.gov/gree/planyourvisit/directions.htm",
-      "checked": "2026-12-28"
+      "checked": "2026-12-29"
     },
     {
       "id": "keaq",
@@ -161,7 +161,7 @@
       "guide": "https://www.nps.gov/keaq/index.htm",
       "map": "https://www.nps.gov/keaq/planyourvisit/maps.htm",
       "directions": "https://www.nps.gov/keaq/planyourvisit/directions.htm",
-      "checked": "2026-12-28"
+      "checked": "2026-12-29"
     },
     {
       "id": "fowa",
@@ -170,7 +170,7 @@
       "guide": "https://www.nps.gov/fowa/index.htm",
       "map": "https://www.nps.gov/fowa/planyourvisit/maps.htm",
       "directions": "https://www.nps.gov/fowa/planyourvisit/directions.htm",
-      "checked": "2026-12-28"
+      "checked": "2026-12-29"
     },
     {
       "id": "appa",
@@ -179,7 +179,7 @@
       "guide": "https://www.nps.gov/appa/index.htm",
       "map": "https://www.nps.gov/appa/planyourvisit/maps.htm",
       "directions": "https://appalachiantrail.org/experience/visit-us/harpers-ferry-visitor-center/",
-      "checked": "2026-12-28"
+      "checked": "2026-12-29"
     },
     {
       "id": "cebe",
@@ -188,7 +188,7 @@
       "guide": "https://www.nps.gov/cebe/index.htm",
       "map": "https://www.nps.gov/cebe/planyourvisit/maps.htm",
       "directions": "https://www.nps.gov/cebe/planyourvisit/directions.htm",
-      "checked": "2026-12-28"
+      "checked": "2026-12-29"
     },
     {
       "id": "oxhi",
@@ -197,7 +197,7 @@
       "guide": "https://www.nps.gov/oxhi/index.htm",
       "map": "https://www.nps.gov/oxhi/planyourvisit/maps.htm",
       "directions": "https://www.nps.gov/oxhi/planyourvisit/directions.htm",
-      "checked": "2026-12-28"
+      "checked": "2026-12-29"
     },
     {
       "id": "gwmp",
@@ -206,7 +206,7 @@
       "guide": "https://www.nps.gov/gwmp/index.htm",
       "map": "https://www.nps.gov/gwmp/planyourvisit/maps.htm",
       "directions": "https://www.nps.gov/gwmp/planyourvisit/directions.htm",
-      "checked": "2026-12-28"
+      "checked": "2026-12-29"
     },
     {
       "id": "hunt",
@@ -215,7 +215,7 @@
       "guide": "https://www.nps.gov/gwmp/planyourvisit/fort-hunt-park.htm",
       "map": "https://www.nps.gov/gwmp/planyourvisit/maps.htm",
       "directions": "https://www.nps.gov/gwmp/planyourvisit/forthunt.htm",
-      "checked": "2026-12-28"
+      "checked": "2026-12-29"
     },
     {
       "id": "this",
@@ -224,7 +224,7 @@
       "guide": "https://www.nps.gov/this/index.htm",
       "map": "https://www.nps.gov/this/planyourvisit/maps.htm",
       "directions": "https://www.nps.gov/this/planyourvisit/directions.htm",
-      "checked": "2026-12-28"
+      "checked": "2026-12-29"
     },
     {
       "id": "arho",
@@ -233,7 +233,7 @@
       "guide": "https://www.nps.gov/arho/planyourvisit/index.htm",
       "map": "https://www.nps.gov/arho/planyourvisit/maps.htm",
       "directions": "https://www.nps.gov/arho/planyourvisit/directions.htm",
-      "checked": "2026-12-28"
+      "checked": "2026-12-29"
     },
     {
       "id": "whho",
@@ -242,7 +242,7 @@
       "guide": "https://www.nps.gov/whho/index.htm",
       "map": "https://www.nps.gov/whho/planyourvisit/maps.htm",
       "directions": "https://www.nps.gov/whho/planyourvisit/directions.htm",
-      "checked": "2026-12-28"
+      "checked": "2026-12-29"
     },
     {
       "id": "foth",
@@ -251,7 +251,7 @@
       "guide": "https://www.nps.gov/foth/index.htm",
       "map": "https://www.nps.gov/foth/planyourvisit/maps.htm",
       "directions": "https://www.nps.gov/foth/planyourvisit/directions.htm",
-      "checked": "2026-12-28"
+      "checked": "2026-12-29"
     },
     {
       "id": "nama",
@@ -260,7 +260,7 @@
       "guide": "https://www.nps.gov/nama/index.htm",
       "map": "https://www.nps.gov/nama/planyourvisit/maps.htm",
       "directions": "https://www.nps.gov/nama/planyourvisit/directions.htm",
-      "checked": "2026-12-28"
+      "checked": "2026-12-29"
     },
     {
       "id": "frdo",
@@ -269,7 +269,7 @@
       "guide": "https://www.nps.gov/frdo/index.htm",
       "map": "https://www.nps.gov/frdo/planyourvisit/maps.htm",
       "directions": "https://www.nps.gov/frdo/planyourvisit/directions.htm",
-      "checked": "2026-12-28"
+      "checked": "2026-12-29"
     },
     {
       "id": "mamc",
@@ -278,7 +278,7 @@
       "guide": "https://www.nps.gov/mamc/index.htm",
       "map": "https://www.nps.gov/mamc/planyourvisit/maps.htm",
       "directions": "https://www.nps.gov/mamc/planyourvisit/directions.htm",
-      "checked": "2026-12-28"
+      "checked": "2026-12-29"
     },
     {
       "id": "cawo",
@@ -287,7 +287,7 @@
       "guide": "https://www.nps.gov/cawo/index.htm",
       "map": "https://www.nps.gov/cawo/planyourvisit/maps.htm",
       "directions": "https://www.nps.gov/cawo/planyourvisit/directions.htm",
-      "checked": "2026-12-28"
+      "checked": "2026-12-29"
     },
     {
       "id": "clba",
@@ -296,7 +296,7 @@
       "guide": "https://www.nps.gov/clba/index.htm",
       "map": "https://www.nps.gov/clba/planyourvisit/maps.htm",
       "directions": "https://www.nps.gov/clba/planyourvisit/directions.htm",
-      "checked": "2026-12-28"
+      "checked": "2026-12-29"
     },
     {
       "id": "eise",
@@ -312,12 +312,16 @@
     {
       "id": "adv-antietam",
       "park": "anti",
-      "title": "Smoke & Sabers",
+      "title": "A sycamore beside the bridge",
       "art": "anti",
       "kind": "Flagship",
-      "tags": ["History", "Indoor", "Hiking"],
-      "story": "On September 17, 1862, armies fought across farms, woods, a church, a sunken lane and a stone bridge. The battle ended a Confederate campaign into the North, but it did not end the war. Five days later, Abraham Lincoln announced a preliminary plan to free enslaved people in areas still rebelling. The landscape also holds stories away from the generals: families fled, farms were damaged, and Clara Barton arrived with medical supplies while surgeons worked. Photographer Alexander Gardner returned soon after the fighting. His pictures showed a battlefield before the dead had been buried, something many Americans had never seen. Today the quiet road and creek can make it hard to imagine how many different lives crossed this ground.",
-      "explore": "Pick up a battlefield map at the visitor center. Compare an exhibit with the view outside, or visit Burnside Bridge and listen to Antietam Creek.",
+      "tags": [
+        "History",
+        "Indoor",
+        "Hiking"
+      ],
+      "story": "On September 17, 1862, armies fought across farms, woods, a church, a sunken lane and a stone bridge. The battle ended a Confederate campaign into the North, but it did not end the war. Five days later, Abraham Lincoln announced a preliminary plan to free enslaved people in areas still rebelling. The landscape also holds stories away from the generals: families fled, farms were damaged, and Clara Barton arrived with medical supplies while surgeons worked. Photographer Alexander Gardner arrived soon after the fighting. His pictures showed a battlefield before the dead had been buried, something many Americans had never seen. Today the quiet road and creek can make it hard to imagine how many different lives crossed this ground.",
+      "explore": "Pick up a map at the visitor center. The 1.8-mile Snavely Ford loop starts at tour stop 8 and ends with a climb. Look for the marker from the trail. The ford itself is on private land.",
       "missions": {
         "look": "Compare the bridge stones with the living sycamore nearby.",
         "ask": "What might a local family have needed the day after the armies left?",
@@ -329,7 +333,7 @@
       "facts": [
         {
           "text": "A sycamore beside Burnside Bridge appears in Alexander Gardner’s 1862 photograph and still grows there today.",
-          "source": "https://www.nps.gov/articles/000/witness-trees-at-antietam.htm",
+          "source": "https://www.nps.gov/anti/learn/nature/trees-and-shrubs.htm",
           "checked": "2026-12-29"
         },
         {
@@ -343,13 +347,13 @@
           "checked": "2026-12-29"
         },
         {
-          "text": "The Dunker Church was built in 1852 by local German Baptist Brethren families who practiced pacifism.",
-          "source": "https://home.nps.gov/anti/learn/historyculture/dunkerchurch.htm",
+          "text": "Local Dunker farmers built their church in 1852. Members of this religious community believed in peace.",
+          "source": "https://www.nps.gov/anti/learn/historyculture/dunkerchurch.htm",
           "checked": "2026-12-29"
         },
         {
-          "text": "The Dunker Church sheltered wounded people after the battle and was rebuilt in 1961–62 after collapsing in 1921.",
-          "source": "https://home.nps.gov/anti/learn/historyculture/dunkerchurch.htm",
+          "text": "A storm flattened the Dunker Church in 1921. Builders reused its foundation and salvaged materials to restore it for the battle’s centennial in 1962.",
+          "source": "https://www.nps.gov/anti/learn/historyculture/dunkerchurch.htm",
           "checked": "2026-12-29"
         }
       ],
@@ -369,7 +373,11 @@
       "title": "Waterfall Wonders",
       "art": "grfa",
       "kind": "Flagship",
-      "tags": ["Nature", "Hiking", "History"],
+      "tags": [
+        "Nature",
+        "Hiking",
+        "History"
+      ],
       "story": "The Potomac does not simply fall over one cliff. It rushes through a series of steep rapids, drops about 76 feet in less than a mile, then squeezes into Mather Gorge. The water is powerful enough to make the gorge look almost too narrow for a river. Long before the park existed, people tried to make this stretch useful for travel. George Washington backed a canal project to bypass the falls, hoping boats could carry goods around the obstacle. The Patowmack Canal was an ambitious engineering experiment, but keeping it working against the river proved difficult. Today, the overlooks let you study the landscape from a safe distance. The water’s noise is part of the lesson: this is a beautiful place whose force deserves respect.",
       "explore": "Use the Virginia entrance in McLean. Compare the sound at two designated overlooks. Stay behind barriers and away from the water.",
       "missions": {
@@ -385,8 +393,8 @@
           "checked": "2026-12-29"
         },
         {
-          "text": "The river drops about 76 feet in less than a mile at Great Falls.",
-          "source": "https://www.nps.gov/grfa/learn/nature/falls.htm",
+          "text": "Stonecutters left marks on blocks at Locks 1 and 2 to keep track of how much they should be paid.",
+          "source": "https://www.nps.gov/grfa/learn/historyculture/canal.htm",
           "checked": "2026-12-29"
         },
         {
@@ -395,13 +403,13 @@
           "checked": "2026-12-29"
         },
         {
-          "text": "The Patowmack Canal was built to help boats bypass the falls and rapids.",
-          "source": "https://www.nps.gov/grfa/learn/historyculture/index.htm",
+          "text": "Boats could use the Patowmack Canal by 1802. George Washington, one of its greatest supporters, did not live to see it open.",
+          "source": "https://www.nps.gov/grfa/learn/historyculture/canal.htm",
           "checked": "2026-12-29"
         },
         {
-          "text": "Great Falls is a fall-line landscape, where the river meets harder rock and drops into rapids.",
-          "source": "https://www.nps.gov/grfa/learn/nature/falls.htm",
+          "text": "Great Falls lies along the Fall Line, the boundary between the Piedmont and the Atlantic Coastal Plain.",
+          "source": "https://www.nps.gov/grfa/learn/nature/geology.htm",
           "checked": "2026-12-29"
         }
       ],
@@ -421,14 +429,19 @@
       "title": "A mountain park built by many hands",
       "art": "shen",
       "kind": "Bonus",
-      "tags": ["Nature", "Hiking", "Ranger-led", "Indoor"],
+      "tags": [
+        "Nature",
+        "Hiking",
+        "Ranger-led",
+        "Indoor"
+      ],
       "story": "Before Shenandoah National Park had Skyline Drive, people lived, farmed and worked in these mountains. During the Great Depression, the Civilian Conservation Corps built trails, campgrounds and stone overlooks. The park’s creation also meant that hundreds of mountain families had to leave their homes; their stories are part of this landscape too. At Dickey Ridge, the visitor center and nearby overlooks can help you connect a broad view with the people who shaped it. Keep an eye out for the little details in the stonework: the CCC workers made structures that seem to grow from the mountain. The drive can be explored in small pieces, and weather or road conditions may change which places are open.",
       "explore": "Check road access and the ranger program before setting out. Pick one overlook or ask at Dickey Ridge about Fox Hollow. Leave room for a long look.",
       "missions": {
         "look": "Count the layers of mountains fading into the sky.",
         "ask": "Where would a tiny salamander stay cool? Look without lifting rocks."
       },
-      "historySource": "https://www.nps.gov/shen/learn/historyculture/index.htm",
+      "historySource": "https://www.nps.gov/articles/000/skyline_drive.htm",
       "facts": [
         {
           "text": "Skyline Drive’s stone overlooks and walls were built in part by Civilian Conservation Corps workers during the 1930s.",
@@ -436,7 +449,7 @@
           "checked": "2026-12-29"
         },
         {
-          "text": "Skyline Drive construction began in 1931; the first completed section was in the central district.",
+          "text": "Work on Skyline Drive officially began in 1931. Surveyors had started measuring the land months before the groundbreaking.",
           "source": "https://www.nps.gov/articles/000/skyline_drive.htm",
           "checked": "2026-12-29"
         },
@@ -477,7 +490,11 @@
       "title": "Battlefield Stories",
       "art": "gett",
       "kind": "Flagship",
-      "tags": ["History", "Hiking", "Indoor"],
+      "tags": [
+        "History",
+        "Hiking",
+        "Indoor"
+      ],
       "story": "Gettysburg’s battle lasted three days, but the town’s work began again immediately afterward. Residents had to care for wounded people, repair homes and farms, and live beside thousands of graves. On November 19, 1863, President Abraham Lincoln spoke at the dedication of the Soldiers’ National Cemetery. His address was brief; the main speech that day lasted much longer. The battlefield is also a landscape of memory. Monuments were placed by states, regiments and communities, and the park cares for more than a million artifacts and records. A visit can move between a monument, a museum object and an ordinary farm field. Each asks a different question about who remembers a war and how.",
       "explore": "Start at the visitor center information desk. Choose one monument to read slowly or take a quiet walk near the cemetery.",
       "missions": {
@@ -508,8 +525,8 @@
           "checked": "2026-12-29"
         },
         {
-          "text": "The park’s museum collection includes about 1.2 million artifacts, manuscripts and works of art.",
-          "source": "https://www.nps.gov/gett/learn/historyculture/index.htm",
+          "text": "One of Gettysburg’s earliest monuments stands in the center of the Soldiers’ National Cemetery.",
+          "source": "https://home.nps.gov/gett/learn/news/presskit.htm",
           "checked": "2026-12-29"
         }
       ],
@@ -529,15 +546,18 @@
       "title": "Star-Spangled Fortress",
       "art": "fomc",
       "kind": "Flagship",
-      "tags": ["History", "Indoor"],
-      "story": "In 1813, Fort McHenry’s commander ordered two flags: a large garrison flag and a smaller storm flag. Mary Pickersgill, a professional flag maker, worked with her daughter, nieces and Grace Wisher, a young Black indentured servant, to sew them from wool bunting. During the British attack in September 1814, Francis Scott Key watched from a ship in Baltimore Harbor where he was being held. At dawn he saw a large American flag still flying. The flag he saw became a powerful symbol, but the story includes the craft workers who made it and the soldiers who defended the fort. Stand where the harbor is visible and imagine how distance, rain and darkness changed what a person could see.",
+      "tags": [
+        "History",
+        "Indoor"
+      ],
+      "story": "In 1813, Fort McHenry’s commander ordered two flags: a large garrison flag and a smaller storm flag. Flag maker Mary Pickersgill needed help with such a big job. Her team included her daughter, nieces and a young Black indentured servant named Grace Wisher. During the British attack in September 1814, Francis Scott Key watched from an American truce ship in the harbor. On the morning of September 14, he saw the huge garrison flag raised over the fort. The flag he saw became a powerful symbol, but the story includes the craft workers who made it and the soldiers who defended the fort. Stand where the harbor is visible and imagine how distance, rain and darkness changed what a person could see.",
       "explore": "Try the visitor center exhibits before exploring the star fort. Face the harbor and imagine the same scene from the water.",
       "missions": {
         "look": "Compare the size of a flag display with the shape of the fort.",
         "ask": "How does learning who sewed a symbol change the way you understand it?",
         "compare": "Look toward the harbor from a safe public spot and estimate what details would be hard to see in rain."
       },
-      "historySource": "https://www.nps.gov/fomc/learn/historyculture/index.htm",
+      "historySource": "https://www.nps.gov/fomc/learn/historyculture/francis-scott-key.htm",
       "facts": [
         {
           "text": "Mary Pickersgill made both a 30-by-42-foot garrison flag and a smaller 17-by-25-foot storm flag for the fort.",
@@ -545,23 +565,23 @@
           "checked": "2026-12-29"
         },
         {
-          "text": "The garrison flag measured 30 by 42 feet; the storm flag measured 17 by 25 feet.",
-          "source": "https://www.nps.gov/places/flag-pole.htm",
+          "text": "The United States flag had 15 stripes as well as 15 stars in 1814.",
+          "source": "https://www.nps.gov/fomc/learn/historyculture/the-great-garrison-flag.htm",
           "checked": "2026-12-29"
         },
         {
-          "text": "Mary Pickersgill worked with family members and Grace Wisher to make the flags.",
-          "source": "https://home.nps.gov/people/mary-pickersgill.htm",
+          "text": "Grace Wisher was a young Black indentured servant who helped Mary Pickersgill’s family sew the garrison flag.",
+          "source": "https://www.nps.gov/stsp/learn/historyculture/grace-wisher.htm",
           "checked": "2026-12-29"
         },
         {
-          "text": "The garrison flag’s stripes were about two feet wide and its stars about two feet across.",
-          "source": "https://www.nps.gov/places/flag-pole.htm",
+          "text": "Each stripe on the garrison flag was two feet wide. Each star measured two feet from point to point.",
+          "source": "https://www.nps.gov/fomc/learn/historyculture/the-great-garrison-flag.htm",
           "checked": "2026-12-29"
         },
         {
-          "text": "The original garrison flag is now in the Smithsonian’s National Museum of American History.",
-          "source": "https://www.nps.gov/fomc/learn/historyculture/the-star-spangled-banner.htm",
+          "text": "The Smithsonian preserves the great garrison flag. What happened to the storm flag remains a mystery.",
+          "source": "https://www.nps.gov/fomc/learn/historyculture/the-great-garrison-flag.htm",
           "checked": "2026-12-29"
         }
       ],
@@ -581,15 +601,19 @@
       "title": "Urban Forest",
       "art": "rocr",
       "kind": "Flagship",
-      "tags": ["Nature", "Indoor", "Hiking"],
-      "story": "Rock Creek Park is a forest woven through a busy city. One clue to its older working landscape is Peirce Mill, where water once turned a wheel that powered machinery for grinding grain. Corn, wheat and rye became flour; later, the mill’s turbine failed and the building stopped grinding. The park also has a planetarium that once brought the night sky indoors for city visitors. The Nature Center and Planetarium is closed for remediation, so check NPS alerts before making plans around it. The trails, creek and other public park places still invite close observation. Listen for the boundary where traffic fades and water, birds or leaves become easier to hear.",
-      "explore": "Ask at a visitor center about the Nature Center and planetarium. Try a short forest walk and stop where the city sounds begin to fade.",
+      "tags": [
+        "Nature",
+        "Indoor",
+        "Hiking"
+      ],
+      "story": "Rock Creek Park is a forest woven through a busy city. One clue to its older working landscape is Peirce Mill, where water once turned a wheel that powered machinery for grinding grain. Millers ground corn, wheat and rye; later, the mill’s turbine failed and the building stopped grinding. The park also has a planetarium that once brought the night sky indoors for city visitors. The Nature Center and Planetarium is closed for remediation, so check NPS alerts before making plans around it. The trails, creek and other public park places still invite close observation. Listen for the boundary where traffic fades and water, birds or leaves become easier to hear.",
+      "explore": "Check park alerts first. Try a walk near Peirce Mill and listen for the moment the creek sounds louder than the traffic. Check opening days before planning an indoor visit.",
       "missions": {
         "look": "Find a place where city and forest sounds overlap.",
         "ask": "What makes a wild place feel wild when a city is nearby?",
         "compare": "Compare the creek’s direction with a trail or road on the official park map."
       },
-      "historySource": "https://www.nps.gov/rocr/learn/historyculture/adhi2e.htm",
+      "historySource": "https://www.nps.gov/rocr/learn/historyculture/index.htm",
       "facts": [
         {
           "text": "Peirce Mill ground corn, wheat and rye with water power from 1829 until a turbine shaft broke in 1897.",
@@ -597,32 +621,32 @@
           "checked": "2026-12-29"
         },
         {
-          "text": "Peirce Mill operated from 1829 until its turbine shaft broke in 1897.",
+          "text": "In the 1920s, visitors could sit down for tea inside Peirce Mill, complete with electric lights.",
           "source": "https://www.nps.gov/places/peirce-mill.htm",
           "checked": "2026-12-29"
         },
         {
-          "text": "Peirce Mill is one of eight water-powered mills that once stood inside today’s park; it is the only one remaining.",
-          "source": "https://www.nps.gov/rocr/learn/publications.htm",
+          "text": "New Deal workers restored Peirce Mill between 1933 and 1936.",
+          "source": "https://www.nps.gov/places/peirce-mill.htm",
           "checked": "2026-12-29"
         },
         {
-          "text": "The Nature Center and Planetarium has been closed for remediation since April 8, 2026.",
-          "source": "https://www.nps.gov/rocr/planyourvisit/nature-center-and-planetarium.htm",
+          "text": "Rock Creek Park has a visitor center in Georgetown’s Old Stone House, far from the mill and planetarium.",
+          "source": "https://www.nps.gov/rocr/planyourvisit/visitorcenters.htm",
           "checked": "2026-12-29"
         },
         {
-          "text": "NPS lists Passport cancellations at the Nature Center, Old Stone House and Peirce Mill; the Nature Center location is currently closed.",
-          "source": "https://www.nps.gov/rocr/planyourvisit/passportstamps.htm",
+          "text": "Rock Creek Park became a federally managed park in 1890, long before the National Park Service existed.",
+          "source": "https://www.nps.gov/rocr/learn/historyculture/index.htm",
           "checked": "2026-12-29"
         }
       ],
       "hiddenDetail": "At Peirce Mill, follow the route from creek to wheel to grinding stones. The water’s movement once did the hard work.",
       "discover": [
-        "Peirce Mill and Rock Creek",
-        "The Nature Center’s animal exhibits",
-        "The bird observation deck",
-        "A bridge crossing the creek"
+        "Peirce Mill from the creek path",
+        "The mill’s waterwheel",
+        "A bridge across Rock Creek",
+        "A tree reflected in moving water"
       ],
       "rideQuestion": "Which parts of a city should stay wild, and who gets to decide?",
       "littleExplorer": "Listen for one city sound and one natural sound."
@@ -630,32 +654,36 @@
     {
       "id": "adv-prince-william",
       "park": "prwi",
-      "title": "Historic Campwoods",
+      "title": "Summer camps and secret agents",
       "art": "prwi",
       "kind": "Flagship",
-      "tags": ["Nature", "Hiking", "History"],
-      "story": "Before the park had its present name, it was the Chopawamsic Recreation Demonstration Area. During the 1930s, children from Washington, DC came to summer camps here for nature walks, swimming, crafts and time outdoors. In World War II, the forest’s quiet location attracted a very different use: the Office of Strategic Services trained people for secret wartime work in some former camp areas. Those stories can sound like opposites—children learning outside, then adults practicing espionage—but both depended on the woods, cabins and distance from the city. The park later returned to public recreation and was renamed Prince William Forest Park in 1948. A trail can be a good place to ask what remains visible and what only records can tell us.",
+      "tags": [
+        "Nature",
+        "Hiking",
+        "History"
+      ],
+      "story": "Before the park had its present name, it was the Chopawamsic Recreational Demonstration Area. During the 1930s, children from Washington, DC came to summer camps here for nature walks, swimming, crafts and time outdoors. Segregation kept Black and white campers in separate camps. In World War II, the forest’s quiet location attracted a very different use: the Office of Strategic Services trained people for secret wartime work in some former camp areas. Those stories can sound like opposites—children learning outside, then adults practicing espionage—but both depended on the woods, cabins and distance from the city. The park later returned to public recreation and took the name Prince William Forest Park in 1948. A trail can be a good place to ask what remains visible and what only records can tell us.",
       "explore": "Ask at the visitor center about the old camps. Follow a signed woodland path or pick a spot for a picnic under the trees.",
       "missions": {
         "look": "Look for a built feature that hints at an earlier camp use.",
         "ask": "What could an archaeologist learn from a campsite after the cabins were gone?",
-        "compare": "Compare the forest around a cabin-camp area with a more open trail section."
+        "compare": "From a public trail, compare the shade under the trees with a clearing. Where would you put a summer camp?"
       },
-      "historySource": "https://www.nps.gov/prwi/learn/historyculture/index.htm",
+      "historySource": "https://www.nps.gov/articles/600019.htm",
       "facts": [
         {
-          "text": "Before it became Prince William Forest Park, the area was known as Chopawamsic Recreation Area.",
-          "source": "https://www.nps.gov/prwi/learn/historyculture/index.htm",
+          "text": "The camps had a group of young builders. Civilian Conservation Corps crews helped turn the woods into a summer retreat.",
+          "source": "https://www.nps.gov/prwi/learn/historyculture/summer-camps.htm",
           "checked": "2026-12-29"
         },
         {
-          "text": "The park began as Chopawamsic Recreation Area and was renamed Prince William Forest Park in 1948.",
-          "source": "https://home.nps.gov/prwi/learn/historyculture/summer-camps.htm",
+          "text": "Segregation shaped camp life. Camp Goodwill served white families and Camp Pleasant served Black families.",
+          "source": "https://www.nps.gov/prwi/learn/historyculture/summer-camps.htm",
           "checked": "2026-12-29"
         },
         {
           "text": "Summer camps offered children from Washington activities including nature walks, swimming and crafts.",
-          "source": "https://home.nps.gov/prwi/learn/historyculture/summer-camps.htm",
+          "source": "https://www.nps.gov/prwi/learn/historyculture/summer-camps.htm",
           "checked": "2026-12-29"
         },
         {
@@ -671,7 +699,7 @@
       ],
       "hiddenDetail": "Some roads and paths follow routes that existed before the park. Look for a landscape clue, then check its story with a sign or ranger.",
       "discover": [
-        "A former cabin camp landscape",
+        "A map showing the old cabin camps",
         "CCC-era stonework or buildings",
         "A marked forest trail",
         "A sign about the park’s World War II history"
@@ -685,15 +713,19 @@
       "title": "Bull Run Battles",
       "art": "mana",
       "kind": "Flagship",
-      "tags": ["History", "Indoor", "Hiking"],
-      "story": "The first major land battle of the Civil War took place near Manassas in July 1861. Many people expected a quick fight. Instead, the armies collided across farms and hills, and the war kept going. A little over a year later, they returned to the same region for a second battle. The Stone House, built as a home and tavern beside a busy road, became a field hospital during both battles. Soldiers carved names into its upstairs floorboards. The building reminds visitors that battlefields were also places where wounded people needed care and families had to survive. Compare a quiet hillside with the map of troop movements and notice how folds in the land can hide what is just beyond them.",
+      "tags": [
+        "History",
+        "Indoor",
+        "Hiking"
+      ],
+      "story": "The first major land battle of the Civil War took place near Manassas in July 1861. Many people expected a quick fight. Instead, the armies collided across farms and hills, and the war kept going. A little over a year later, they returned to the same region for a second battle. The Stone House, built as a home and tavern beside a busy road, became a field hospital during both battles. Soldiers carved names in an upstairs room. The building reminds visitors that battlefields were also places where wounded people needed care and families had to survive. Compare a quiet hillside with the map of troop movements and notice how folds in the land can hide what is just beyond them.",
       "explore": "Begin at Henry Hill Visitor Center. Compare a map with the hills outside, or look for the Stone House along the park tour.",
       "missions": {
         "look": "At a safe public viewpoint, find one rise that hides part of the landscape.",
         "ask": "How might people at a farm or roadside house experience a battle differently from soldiers?",
         "compare": "Compare the Stone House with a modern building made for a different purpose."
       },
-      "historySource": "https://www.nps.gov/mana/learn/historyculture/index.htm",
+      "historySource": "https://www.nps.gov/places/stone-house-witness-to-war.htm",
       "facts": [
         {
           "text": "The Stone House beside the old Warrenton Turnpike served as a hospital during both battles of Manassas.",
@@ -701,12 +733,12 @@
           "checked": "2026-12-29"
         },
         {
-          "text": "The Stone House was built in 1848 and served as a field hospital during both battles of Manassas.",
+          "text": "Before the battles, travelers on the Warrenton Turnpike could stop at the Stone House tavern.",
           "source": "https://www.nps.gov/places/stone-house-witness-to-war.htm",
           "checked": "2026-12-29"
         },
         {
-          "text": "Wounded soldiers carved their names into upstairs floorboards of the Stone House.",
+          "text": "Two wounded soldiers carved their names in an upstairs room of the Stone House.",
           "source": "https://www.nps.gov/places/stone-house-witness-to-war.htm",
           "checked": "2026-12-29"
         },
@@ -716,12 +748,12 @@
           "checked": "2026-12-29"
         },
         {
-          "text": "The Stone House’s well and location beside a major road helped make it useful as a hospital.",
+          "text": "After the second battle, Union surgeons worked under a flag of truce while Confederate troops processed prisoners at the house.",
           "source": "https://www.nps.gov/places/stone-house-witness-to-war.htm",
           "checked": "2026-12-29"
         }
       ],
-      "hiddenDetail": "The Stone House stood beside a busy road, so it became a place where wounded soldiers could be treated during both battles.",
+      "hiddenDetail": "Notice where the Stone House stands beside a road. Before the house sheltered the wounded, travelers could stop at a tavern here.",
       "discover": [
         "Henry Hill",
         "The Stone House",
@@ -737,19 +769,24 @@
       "title": "River of Stories",
       "art": "cajo",
       "kind": "Flagship",
-      "tags": ["History", "Nature", "Indoor", "Hiking"],
-      "story": "The Chesapeake’s rivers are not blank spaces between towns. They are homelands and travel routes, and Indigenous communities knew these waters long before Captain John Smith mapped parts of them for English colonists. The trail’s Junior Ranger books reflect more than one scale: a trailwide book explores the whole watershed, while the Susquehanna River book at the Zimmerman Center includes a place-based scavenger hunt. At the center, compare a map with the river outside. A map can show bends and distances, but it cannot show every memory, responsibility or relationship people carry with a place. Ask whose knowledge a map includes. That question turns a geography lesson into a story about people and power.",
+      "tags": [
+        "History",
+        "Nature",
+        "Indoor",
+        "Hiking"
+      ],
+      "story": "The Chesapeake’s rivers are not blank spaces between towns. They are homelands and travel routes, and Indigenous communities knew these waters long before Captain John Smith mapped parts of them for English colonists. The trail’s Junior Ranger books reflect more than one scale: a trailwide book explores the Chesapeake region, while the Susquehanna River book at the Zimmerman Center includes a place-based scavenger hunt. At the center, compare a map with the river outside. A map can show bends and distances, but it cannot show every memory, responsibility or relationship people carry with a place. Ask whose knowledge a map includes. That question turns a geography lesson into a story about people and power.",
       "explore": "Choose the Zimmerman Center for Heritage on Long Level Road. Look for the Susquehannock Gallery or compare river paintings with the view outside.",
       "missions": {
         "look": "Compare a map symbol with the actual river view.",
         "ask": "Whose knowledge should be included when a map tells the history of a place?",
         "compare": "Imagine a map made for fishing, travel or meeting. What would each emphasize?"
       },
-      "historySource": "https://www.nps.gov/cajo/learn/historyculture/index.htm",
+      "historySource": "https://www.nps.gov/places/zimmerman-center-for-heritage.htm",
       "facts": [
         {
-          "text": "The Captain John Smith trail includes more than 3,000 miles of water routes explored in 1607–1609.",
-          "source": "https://www.nps.gov/cajo/learn/historyculture/index.htm",
+          "text": "The Zimmerman Center for Heritage is a visitor contact station for the Captain John Smith Chesapeake National Historic Trail.",
+          "source": "https://www.nps.gov/places/zimmerman-center-for-heritage.htm",
           "checked": "2026-12-29"
         },
         {
@@ -763,13 +800,13 @@
           "checked": "2026-12-29"
         },
         {
-          "text": "NPS says completed books can be submitted by mail or email for a physical patch and certificate.",
+          "text": "An adult can submit the completed trail booklet by mail or email. Rangers can also review it in person at Historic Jamestowne in Virginia.",
           "source": "https://www.nps.gov/cajo/learn/kidsyouth/junior-ranger.htm",
           "checked": "2026-12-29"
         },
         {
-          "text": "Smith’s voyages documented thousands of miles of Chesapeake waterways in 1607–1609.",
-          "source": "https://www.nps.gov/cajo/learn/historyculture/index.htm",
+          "text": "A gallery at the Zimmerman Center tells the story of the Susquehannock people. The center also has a collection of paintings of the river.",
+          "source": "https://www.nps.gov/places/zimmerman-center-for-heritage.htm",
           "checked": "2026-12-29"
         }
       ],
@@ -789,9 +826,13 @@
       "title": "The people behind the grand house",
       "art": "hamp",
       "kind": "Bonus",
-      "tags": ["History", "Indoor", "Ranger-led"],
+      "tags": [
+        "History",
+        "Indoor",
+        "Ranger-led"
+      ],
       "story": "Hampton’s mansion can catch your eye first, but it cannot tell the whole story by itself. The Ridgely family’s wealth grew in part from the Northampton ironworks, where enslaved people and indentured servants did dangerous, exhausting work. Later, enslaved families, paid workers and tenant farmers shaped the estate’s fields, gardens and household. Some people’s names survive in records; many others were not recorded as fully as they deserved. Look at the work buildings and the land around the mansion and ask who built, carried, cooked, planted and cared for this place. Hampton is a chance to practice reading history carefully: a beautiful object can be real, while the story of how it was made may reveal unequal power and hard labor.",
-      "explore": "Walk the grounds and Lower Farm at your own pace. Mansion entry requires a tour ticket. Ask about the stories of people who worked here.",
+      "explore": "Start at the visitor center for a mansion tour ticket. You can also explore the grounds and Lower Farm. Ask about the lives of people who worked here.",
       "missions": {
         "look": "Find a detail that someone had to make by hand.",
         "ask": "Can you learn the name of one worker and tell their story?"
@@ -804,13 +845,13 @@
           "checked": "2026-12-29"
         },
         {
-          "text": "The Northampton Furnace began operation in 1762 and made iron goods, including items used by the Continental Army.",
-          "source": "https://www.nps.gov/hamp/learn/types-of-labor.htm",
+          "text": "The Ridgely family opened the Northampton Ironworks in the early 1760s. Workers needed limestone and charcoal as well as iron ore.",
+          "source": "https://www.nps.gov/hamp/learn/historyculture/slavery-at-hampton.htm",
           "checked": "2026-12-29"
         },
         {
-          "text": "Enslaved workers performed dangerous furnace jobs including making charcoal, hauling materials and breaking slag.",
-          "source": "https://www.nps.gov/hamp/learn/types-of-labor.htm",
+          "text": "Enslaved workers felled trees to make charcoal and hauled fuel, ore and finished iron to and from the ironworks.",
+          "source": "https://www.nps.gov/hamp/learn/historyculture/slavery-at-hampton.htm",
           "checked": "2026-12-29"
         },
         {
@@ -824,8 +865,8 @@
           "checked": "2026-12-29"
         },
         {
-          "text": "Hampton’s 1948 designation reflected a growing historic-preservation movement.",
-          "source": "https://www.nps.gov/npgallery/HFC/GetAsset/72a8e20a-610d-4e62-8fdd-7ee4b2559d67/original.pdf",
+          "text": "In 1783, 130 enslaved people worked on the farms and at the ironworks. By 1829, that number was nearly 350.",
+          "source": "https://www.nps.gov/hamp/learn/historyculture/slavery-at-hampton.htm",
           "checked": "2026-12-29"
         }
       ],
@@ -845,11 +886,15 @@
       "title": "The day that bought time",
       "art": "mono",
       "kind": "Bonus",
-      "tags": ["History", "Indoor", "Hiking"],
-      "story": "On July 9, 1864, Union soldiers tried to slow a Confederate force moving toward Washington. The Union lost the Battle of Monocacy, but the delay gave defenders time to prepare the capital. The story here reaches beyond that one day. At the Best Farm, more than 90 enslaved people lived at the former L’Hermitage plantation; in 1862, soldiers found Robert E. Lee’s Special Orders No. 191 nearby, wrapped around cigars. The farm’s fields, river crossings and railroad tell different chapters at once. Start at the visitor center to see how the battlefield fits together, then look carefully at the landscape: roads and bridges were strategic tools, and farms were homes before armies turned them into battle lines.",
-      "explore": "Try a puzzle in the children’s corner or ask about the farm trails. Check trail difficulty before choosing a walk.",
+      "tags": [
+        "History",
+        "Indoor",
+        "Hiking"
+      ],
+      "story": "On July 9, 1864, Union soldiers tried to slow a Confederate force moving toward Washington. The Union lost the Battle of Monocacy, but the delay gave defenders time to prepare the capital. The story here reaches beyond that one day. At the Best Farm, more than 90 enslaved people lived at the former L’Hermitage plantation; in 1862, soldiers found Robert E. Lee’s Special Orders No. 191 nearby, with cigars. The farm’s fields, river crossings and railroad tell different chapters at once. Start at the visitor center to see how the battlefield fits together, then look carefully at the landscape: roads and bridges were strategic tools, and farms were homes before armies turned them into battle lines.",
+      "explore": "Start at the visitor center. Look for the figure eight at Best Farm or ask about the separate 1.9-mile Brooks Hill loop at Worthington Farm. Stay on marked paths, out of farm fields and off railroad tracks.",
       "missions": {
-        "look": "Spot the locomotive in a mural.",
+        "look": "Look for the river and the railroad on the battlefield map. Where do their paths cross?",
         "ask": "How would a family on a farm hear news from far away?"
       },
       "sketch": "monocacy",
@@ -857,13 +902,13 @@
       "historySource": "https://www.nps.gov/mono/learn/historyculture/index.htm",
       "facts": [
         {
-          "text": "The lost Special Orders No. 191 was found wrapped around three cigars near a Confederate camp at the Best Farm in 1862.",
-          "source": "https://www.nps.gov/mono/learn/historyculture/an-invitation-to-battle.htm",
+          "text": "Union soldiers found a copy of Lee’s orders with cigars in 1862. The soldiers’ later accounts disagree about just who spotted the papers.",
+          "source": "https://home.nps.gov/mono/learn/historyculture/an-invitation-to-battle.htm",
           "checked": "2026-12-29"
         },
         {
-          "text": "Confederate soldiers issued Special Orders No. 191 at the Best Farm during the 1862 Maryland Campaign; Union soldiers found a copy there.",
-          "source": "https://www.nps.gov/mono/learn/historyculture/best.htm",
+          "text": "Special Orders No. 191 gave the Union army clues to the movements of Lee’s divided forces during his Maryland campaign.",
+          "source": "https://home.nps.gov/mono/learn/historyculture/an-invitation-to-battle.htm",
           "checked": "2026-12-29"
         },
         {
@@ -883,19 +928,19 @@
         },
         {
           "text": "The farm’s location by the Georgetown Pike and B&O Railroad made it a repeatedly occupied strategic landscape.",
-          "source": "https://www.nps.gov/mono/learn/historyculture/best.htm",
+          "source": "https://home.nps.gov/mono/learn/historyculture/best.htm",
           "checked": "2026-12-29"
         }
       ],
-      "hiddenDetail": "Look for the Best Farm story in the visitor center. The lost orders were found there in 1862, two years before the Battle of Monocacy.",
+      "hiddenDetail": "The lost orders and the Battle of Monocacy belong to different years. Find 1862 and 1864 in the park’s story and see which events happened on the same farm.",
       "discover": [
         "The Best Farm landscape",
         "The railroad bridge or its interpretation",
-        "The visitor-center mural",
+        "The two loops on the Best Farm Trail map",
         "A clue about people enslaved at the Best Farm"
       ],
       "rideQuestion": "When an important document is found, how can historians tell whether the popular story about it is accurate?",
-      "littleExplorer": "Look for a train or farm detail in a mural and name what it might be used for."
+      "littleExplorer": "Trace the figure eight of the Best Farm Trail on a map with your finger."
     },
     {
       "id": "adv-glen-echo",
@@ -903,14 +948,17 @@
       "title": "A carousel, a protest and a new chapter",
       "art": "glec",
       "kind": "Bonus",
-      "tags": ["History", "Ranger-led"],
+      "tags": [
+        "History",
+        "Ranger-led"
+      ],
       "story": "Glen Echo’s story changed several times. In 1891 it opened as a Chautauqua gathering, part of a movement that mixed education, lectures and culture. Later it became a popular amusement park. In 1960, Black students from Howard University and white community members protested the park’s segregation. On June 30, protesters entered the carousel, and their action helped turn a local fight over access into a public question about who could use a place built for fun. Today the old amusement-park buildings have another life as an arts and cultural center. When you see the carousel, notice how the same object can hold memories of music, family outings and civil-rights courage. The park’s two Junior Ranger activities explore different parts of this history.",
-      "explore": "Find the carousel and look for the Candy Corner Ranger Station. Ask about a civil rights walk or choose a booklet for little explorers.",
+      "explore": "Find the carousel. The ranger station is downstairs in the red brick building beside it, but a ranger isn’t always there. Download a booklet before you go.",
       "missions": {
         "look": "Look for a detail that shows this was an amusement park.",
         "ask": "What would you put on a sign welcoming everyone?"
       },
-      "historySource": "https://www.nps.gov/glec/learn/historyculture/index.htm",
+      "historySource": "https://home.nps.gov/places/000/glen-echo-park.htm",
       "facts": [
         {
           "text": "Glen Echo began as a Chautauqua educational retreat in 1891 and later became a major amusement park.",
@@ -918,8 +966,8 @@
           "checked": "2026-12-29"
         },
         {
-          "text": "Glen Echo opened as a Chautauqua educational retreat in 1891.",
-          "source": "https://www.nps.gov/glec/learn/historyculture/index.htm",
+          "text": "The entrance you see today was rebuilt in 2003 to look like the entrance of 1940.",
+          "source": "https://home.nps.gov/places/000/glen-echo-park.htm",
           "checked": "2026-12-29"
         },
         {
@@ -933,8 +981,8 @@
           "checked": "2026-12-29"
         },
         {
-          "text": "The Civil Rights Junior Ranger booklet interprets the 1960 protests and the park’s segregation policy.",
-          "source": "https://www.nps.gov/glec/learn/kidsyouth/upload/CR-Jr-Ranger-Booklet_Final-2-508.pdf",
+          "text": "The carousel protesters kept up the pressure. In March 1961 the park announced it would welcome visitors regardless of skin color.",
+          "source": "https://www.nps.gov/glec/learn/historyculture/upload/Civil-Rights-Site-Bulletin-508-2.pdf",
           "checked": "2026-12-29"
         },
         {
@@ -959,18 +1007,21 @@
       "title": "A national park with a stage",
       "art": "wotr",
       "kind": "Bonus",
-      "tags": ["Nature", "Hiking"],
+      "tags": [
+        "Nature",
+        "Hiking"
+      ],
       "story": "Catherine Filene Shouse bought farmland outside Washington and imagined a place where music and nature could share the same evening. In 1966, at age 71, she donated nearly 100 acres and funds for an outdoor amphitheater to the federal government. The first Filene Center opened in 1971. A fire destroyed it in 1982, and a rebuilt theater opened two years later. Wolf Trap is unusual because the National Park Service protects a place whose main attraction is performing arts. The park’s fields and trees are not just scenery behind the stage: they are part of the experience Shouse wanted to preserve. Even on a quiet visit, look at how the building sits in the landscape and imagine how sound travels across the meadow.",
       "explore": "Check access to the grounds and ranger station. Explore the meadow or try a listening walk outside the performance areas.",
       "missions": {
         "look": "Find the lowest and highest sounds you can hear.",
         "ask": "Can your family copy a rhythm from nature?"
       },
-      "historySource": "https://www.nps.gov/wotr/learn/historyculture/index.htm",
+      "historySource": "https://www.nps.gov/wotr/learn/history-culture.htm",
       "facts": [
         {
-          "text": "Wolf Trap became the first national park devoted to the performing arts.",
-          "source": "https://www.nps.gov/wotr/learn/historyculture/index.htm",
+          "text": "Catherine Filene Shouse was 71 when she gave part of her farm to the United States.",
+          "source": "https://home.nps.gov/wotr/learn/historyculture/shouse.htm",
           "checked": "2026-12-29"
         },
         {
@@ -979,8 +1030,8 @@
           "checked": "2026-12-29"
         },
         {
-          "text": "The first Filene Center performance took place July 1, 1971.",
-          "source": "https://www.nps.gov/wotr/faqs.htm?fullweb=1",
+          "text": "The original Filene Center hosted its first performance in 1971.",
+          "source": "https://home.nps.gov/wotr/learn/historyculture/shouse.htm",
           "checked": "2026-12-29"
         },
         {
@@ -1015,43 +1066,46 @@
       "title": "A forest that grew back",
       "art": "gree",
       "kind": "Bonus",
-      "tags": ["Nature", "Hiking"],
-      "story": "Greenbelt Park is a patch of woods surrounded by a busy region, but the forest has not always looked this way. Before it became a park, parts of the land were cleared for farms. New Deal-era planners later set it aside for public recreation, and it opened in 1950. Today, walking under the trees gives you a chance to notice how forests recover: young trees compete for light, leaves soften the ground, and birds use the cover. Look down at the trail edge without stepping off it. Can you find places where roots hold soil together? Greenbelt is also a useful reminder that a national park can protect a small pocket of nature close to a city, not only a distant wilderness or famous monument.",
-      "explore": "Ask at the ranger station near the campground for a booklet. Choose a signed path and hunt for patterns in the trees.",
+      "tags": [
+        "Nature",
+        "Hiking"
+      ],
+      "story": "Greenbelt Park is a patch of woods surrounded by a busy region, but the forest has not always looked this way. Before it became a park, parts of the land were cleared for farms. Years of planting crops wore out the soil. Trees began growing back before the National Park Service acquired the land in 1950. Today, walking under the trees gives you a chance to notice how forests recover: young trees compete for light, leaves soften the ground, and birds use the cover. Look down at the trail edge without stepping off it. Can you find places where roots hold soil together? Look up again. How many of the trees keep their needles all winter? Now see if you can find a tree with a very different leaf.",
+      "explore": "Pick up a booklet at the ranger station near the campground. Try a marked path such as the Azalea Trail and follow any posted detours.",
       "missions": {
         "look": "Look for a leaf that is almost a skeleton.",
         "ask": "Which forest creature might live under the leaves?"
       },
-      "historySource": "https://www.nps.gov/gree/learn/nature/index.htm",
+      "historySource": "https://www.nps.gov/gree/learn/historyculture/index.htm",
       "facts": [
         {
-          "text": "Greenbelt Park was developed during the New Deal era and opened as a recreation area in 1950.",
+          "text": "Colonists cleared woodland here to grow crops such as corn and tobacco. When farming stopped, rain could wash away the exposed soil.",
           "source": "https://www.nps.gov/gree/learn/historyculture/index.htm",
           "checked": "2026-12-29"
         },
         {
-          "text": "Greenbelt Park was developed as part of New Deal-era recreation planning and opened in 1950.",
+          "text": "The National Park Service acquired the land for Greenbelt Park in 1950.",
           "source": "https://www.nps.gov/gree/learn/historyculture/index.htm",
           "checked": "2026-12-29"
         },
         {
-          "text": "The park preserves a forested setting within the Washington metropolitan region.",
-          "source": "https://www.nps.gov/gree/learn/nature/index.htm",
-          "checked": "2026-12-29"
-        },
-        {
-          "text": "Greenbelt’s trails pass through woodland habitat used by birds and other wildlife.",
-          "source": "https://www.nps.gov/gree/learn/nature/index.htm",
-          "checked": "2026-12-29"
-        },
-        {
-          "text": "The park’s campground and recreation landscape were designed as part of the Greenbelt area’s planned development.",
+          "text": "Today pines grow alongside deciduous trees, the ones that lose their leaves in autumn.",
           "source": "https://www.nps.gov/gree/learn/historyculture/index.htm",
           "checked": "2026-12-29"
         },
         {
-          "text": "The park advises visitors to stay on established trails to protect natural resources.",
-          "source": "https://www.nps.gov/gree/planyourvisit/index.htm",
+          "text": "Sweetgum is the name of a picnic area where visitors can take a break from the trails.",
+          "source": "https://www.nps.gov/thingstodo/experience-an-urban-oasis-at-greenbelt-park.htm",
+          "checked": "2026-12-29"
+        },
+        {
+          "text": "The Perimeter Trail starts at the park entrance. Follow posted detours where erosion has damaged the trail.",
+          "source": "https://www.nps.gov/gree/planyourvisit/hiking.htm",
+          "checked": "2026-12-29"
+        },
+        {
+          "text": "The ranger station has a park brochure with a map to help you choose among four forest trails.",
+          "source": "https://www.nps.gov/thingstodo/experience-an-urban-oasis-at-greenbelt-park.htm",
           "checked": "2026-12-29"
         }
       ],
@@ -1071,38 +1125,40 @@
       "title": "A garden that began with a few lilies",
       "art": "keaq",
       "kind": "Bonus",
-      "tags": ["Nature"],
-      "story": "Walter Shaw came to Washington after serving in the Union Army. In 1879, he and his wife bought land beside the Anacostia River. He planted a dozen hardy white water lilies in an old ice pond. The plants flourished, and Shaw built a business growing and selling water lilies and lotus from ponds he developed with an irrigation system. His daughter Helen later carried on the gardens. What began as one person’s experiment became a public place filled with ponds and wetland wildlife. Look for the difference between a floating leaf and a flower held above the water. The gardens are living collections, so the plants and blooms change with the seasons; the pond edges also provide habitat for birds and other animals.",
+      "tags": [
+        "Nature"
+      ],
+      "story": "Walter Shaw came to Washington after serving in the Union Army. He and his wife bought land beside the Anacostia River. He planted a few hardy water lilies from New England in an old ice pond. The plants flourished, and Shaw built a business growing and selling water lilies and lotus from ponds he developed. His daughter Helen later carried on the gardens. What began as one person’s experiment became a public place filled with ponds and wetland wildlife. Look for the difference between a floating leaf and a flower held above the water. The gardens are living collections, so the plants and blooms change with the seasons; the pond edges also provide habitat for birds and other animals.",
       "explore": "Start at the visitor center. Wander a pond path and look for a sunny log. A quiet wait can reveal more than a long walk.",
       "missions": {
         "look": "Look for ripples with no boat in sight.",
         "ask": "If you were a dragonfly where would you land?"
       },
-      "historySource": "https://www.nps.gov/keaq/learn/nature/index.htm",
+      "historySource": "https://home.nps.gov/articles/600248.htm",
       "facts": [
         {
-          "text": "Kenilworth’s ponds grow lotus and water lilies, and the flowers open in the morning.",
+          "text": "A lotus leaf can clean itself. As water droplets roll away, they take dirt with them.",
           "source": "https://www.nps.gov/keaq/learn/nature/lotus.htm",
           "checked": "2026-12-29"
         },
         {
-          "text": "Walter Shaw planted 12 hardy American white water lilies in an old ice pond.",
-          "source": "https://www.nps.gov/people/walter-shaw.htm",
+          "text": "Walter Shaw worked as a Treasury clerk. Growing water lilies began as a hobby.",
+          "source": "https://home.nps.gov/articles/600248.htm",
           "checked": "2026-12-29"
         },
         {
-          "text": "Shaw and his wife purchased 33 acres in 1879; he later developed irrigation for the ponds.",
-          "source": "https://www.nps.gov/people/walter-shaw.htm",
+          "text": "Earthen banks separate the garden ponds, and underground pipes help control the water level.",
+          "source": "https://home.nps.gov/articles/600248.htm",
           "checked": "2026-12-29"
         },
         {
-          "text": "Shaw collected aquatic plants from several countries, including Egypt, India and Ireland.",
-          "source": "https://www.nps.gov/people/walter-shaw.htm",
+          "text": "Lotus seeds travel by water. Some settle into the mud and others become food for pond creatures.",
+          "source": "https://www.nps.gov/keaq/learn/nature/lotus.htm",
           "checked": "2026-12-29"
         },
         {
           "text": "Shaw transferred ownership of the gardens to his daughter Helen in 1912.",
-          "source": "https://www.nps.gov/people/walter-shaw.htm",
+          "source": "https://home.nps.gov/articles/600248.htm",
           "checked": "2026-12-29"
         },
         {
@@ -1127,14 +1183,17 @@
       "title": "The fort that watched the river",
       "art": "fowa",
       "kind": "Bonus",
-      "tags": ["History", "Nature"],
-      "story": "Fort Washington guards a bend in the Potomac where ships once approached the nation’s capital. Its predecessor, Fort Warburton, was destroyed by its own garrison in 1814 as British forces advanced. The replacement fort was built between 1815 and 1824. It never fought in the Mexican War or Civil War, but it remained an important defense. Walk across the moat bridge and look at the gatehouse, gun positions and thick walls. Then find the darker passage called a caponier: it helped defend the fort’s rear. Later weapons made the old masonry fort obsolete, and newer batteries were built nearby. The site is an engineering puzzle in stone—each doorway, angle and wall was meant to control a different approach.",
+      "tags": [
+        "History",
+        "Nature"
+      ],
+      "story": "Fort Washington guards a bend in the Potomac where ships once approached the nation’s capital. Its predecessor, Fort Warburton, was destroyed by its own garrison in 1814 as British forces advanced. The replacement fort was built between 1815 and 1824. It never fought in the Mexican War or Civil War, but it remained an important defense. From open public areas, look at the gatehouse, gun positions and thick walls. A passage called a caponier helped defend the fort’s rear. Later weapons made the old masonry fort obsolete, and newer batteries were built nearby. The site is an engineering puzzle in stone—each doorway, angle and wall was meant to control a different approach.",
       "explore": "Pick up a booklet at the visitor center. Look across the river from a public viewpoint or compare two sections of wall.",
       "missions": {
         "look": "Find an opening that frames the river.",
         "ask": "Which building material seems oldest? What makes you think so?"
       },
-      "historySource": "https://www.nps.gov/fowa/learn/historyculture/index.htm",
+      "historySource": "https://www.nps.gov/fowa/learn/historyculture/fort-washington.htm",
       "facts": [
         {
           "text": "Fort Washington’s brick defenses were later supplemented by newer concrete batteries as military technology changed.",
@@ -1183,7 +1242,11 @@
       "title": "A trail held together by people",
       "art": "appa",
       "kind": "Bonus",
-      "tags": ["Nature", "Hiking", "Indoor"],
+      "tags": [
+        "Nature",
+        "Hiking",
+        "Indoor"
+      ],
       "story": "The Appalachian Trail is a path, but it is also a long-running idea shared by hikers and volunteers. Forester Benton MacKaye proposed a connected mountain trail in 1921; volunteers and organizations built it into a continuous route by 1937. White blazes painted on trees and rocks help hikers follow the footpath. At Harpers Ferry, the trail crosses the Potomac and Shenandoah and meets a community that has become an important gathering point for hikers. The Appalachian Trail Conservancy visitor center displays a tiny model shelter and trail information. Harpers Ferry is often called the trail’s psychological midpoint, a symbolic halfway place for many hikers; the actual geographic midpoint changes as the trail is rerouted. Look for the simple white marks and think about the many people who repaint, clear and care for this shared path.",
       "explore": "Start at the Appalachian Trail Conservancy visitor center on Washington Street. Look closely at the model before choosing a short walk with your grown-up. Check the center’s opening days first.",
       "missions": {
@@ -1191,26 +1254,26 @@
         "wonder": "Invent a symbol for a place to rest.",
         "imagine": "What would you carry if you had to carry everything?"
       },
-      "historySource": "https://www.nps.gov/appa/learn/kidsyouth/beajuniorranger.htm",
+      "historySource": "https://www.nps.gov/shen/learn/historyculture/at.htm",
       "facts": [
         {
           "text": "The Appalachian Trail was proposed by Benton MacKaye in 1921 and completed as a continuous trail in 1937.",
-          "source": "https://www.nps.gov/appa/aboutus/index.htm",
+          "source": "https://www.nps.gov/appa/index.htm",
           "checked": "2026-12-29"
         },
         {
-          "text": "Benton MacKaye proposed a connected Appalachian mountain trail in 1921.",
-          "source": "https://www.nps.gov/appa/aboutus/index.htm",
+          "text": "Benton MacKaye wanted local groups to care for the trail. His plan even included farming communities to supply camps.",
+          "source": "https://www.nps.gov/shen/learn/historyculture/at.htm",
           "checked": "2026-12-29"
         },
         {
-          "text": "The Appalachian Trail became continuous in 1937 after years of volunteer and organizational work.",
-          "source": "https://www.nps.gov/appa/aboutus/index.htm",
+          "text": "Trail volunteers clear fallen trees and trim bushes as well as painting marks to guide walkers.",
+          "source": "https://www.nps.gov/appa/learn/kidsyouth/upload/AT_HAFE_Adventure_Guide-2.pdf#page=18",
           "checked": "2026-12-29"
         },
         {
           "text": "White blazes are the standard trail markers used along the Appalachian Trail.",
-          "source": "https://www.nps.gov/appa/learn/news/white-blazes.htm",
+          "source": "https://www.nps.gov/appa/learn/kidsyouth/upload/AT_HAFE_Adventure_Guide-2.pdf#page=18",
           "checked": "2026-12-29"
         },
         {
@@ -1224,7 +1287,7 @@
           "checked": "2026-12-29"
         }
       ],
-      "hiddenDetail": "At the Conservancy visitor center, find the miniature trail shelter on the model. It turns a very long trail into a tiny scene you can inspect closely.",
+      "hiddenDetail": "Try looking at the back of the Conservancy’s three-dimensional trail map. A miniature shelter shows what a hiker’s overnight stop might look like.",
       "discover": [
         "A white trail blaze",
         "The model of the Appalachian Trail",
@@ -1240,7 +1303,10 @@
       "title": "A foggy dawn and a sudden return",
       "art": "cebe",
       "kind": "Bonus",
-      "tags": ["History", "Indoor"],
+      "tags": [
+        "History",
+        "Indoor"
+      ],
       "story": "On October 19, 1864, Confederate soldiers crossed Cedar Creek before dawn and surprised Union troops. The fighting scattered part of the Union army. Philip Sheridan rode back from Winchester, rallied soldiers and helped lead a powerful afternoon counterattack. The Union victory ended major Confederate resistance in the Shenandoah Valley. Today the battlefield is a landscape of farms, roads and historic buildings rather than a single fenced field. At the visitor center, use the map to follow how the morning attack and later counterattack moved across the valley. Notice how fog, darkness and the shape of the land affected what soldiers could see. The story also belongs to families who lived and worked here before, during and after the battle.",
       "explore": "Begin at the national park visitor center. Pick a story in an exhibit, then see what the landscape adds to it. Ask which sites are open.",
       "missions": {
@@ -1248,7 +1314,7 @@
         "wonder": "Point to a place that would give a wide view.",
         "imagine": "Tell the valley’s story from a child’s window."
       },
-      "historySource": "https://www.nps.gov/cebe/learn/historyculture/index.htm",
+      "historySource": "https://www.nps.gov/articles/000/battle-of-cedar-creek.htm",
       "facts": [
         {
           "text": "The Cedar Creek battlefield crossed a valley of farms whose crops and homes became part of the war landscape.",
@@ -1271,8 +1337,8 @@
           "checked": "2026-12-29"
         },
         {
-          "text": "The battlefield is also known as the Battle of Belle Grove.",
-          "source": "https://www.nps.gov/civilwar/search-battles-detail.htm?battleCode=va122",
+          "text": "Some Union soldiers were still asleep in their tents when the attack began.",
+          "source": "https://www.nps.gov/articles/000/battle-of-cedar-creek.htm",
           "checked": "2026-12-29"
         },
         {
@@ -1285,7 +1351,7 @@
       "discover": [
         "The 1797 Belle Grove Manor House exterior",
         "A valley viewpoint",
-        "The historic mill area",
+        "The creek crossing on a battlefield map",
         "A battlefield marker or farm landscape"
       ],
       "rideQuestion": "How can the same field mean food and home to one person, and a military advantage to another?",
@@ -1297,8 +1363,11 @@
       "title": "A farm with many lives",
       "art": "oxhi",
       "kind": "Bonus",
-      "tags": ["History", "Nature"],
-      "story": "The fields at Oxon Hill Farm have held many kinds of work. Indigenous people gathered plants and hunted here for thousands of years. In the 1800s, the DeButts family established Mount Welby plantation. Much later, the federal government used the property as Godding Croft, a therapeutic farm connected to St. Elizabeths Hospital. The National Park Service now interprets the farm’s changing history and cares for its animals and buildings. At the visitor barn, notice how tools and structures answer practical questions: where animals ate, how crops were stored and what a worker needed each day. The Junior Ranger books have different age versions, but the park describes one shared award set. The Little Ranger booklet is an activity option, not a separate badge to count twice.",
+      "tags": [
+        "History",
+        "Nature"
+      ],
+      "story": "The fields at Oxon Hill Farm have held many kinds of work. Indigenous people gathered plants and hunted here for thousands of years. In the 1800s, the DeButts family established Mount Welby, a plantation where enslaved people worked. Much later, the federal government used the property as Godding Croft, a therapeutic farm connected to St. Elizabeths Hospital. The National Park Service now interprets the farm’s changing history and cares for its animals and buildings. At the visitor barn, notice how tools and structures answer practical questions: where animals ate, how crops were stored and what a worker needed each day. Now try sorting what you see. Which objects could a worker have used a hundred years ago? Which ones depend on a more recent invention?",
       "explore": "Find the farm visitor center, then explore a building or watch the animals from the visitor areas. Ask how the work has changed.",
       "missions": {
         "notice": "Choose a farm job to learn about.",
@@ -1314,12 +1383,12 @@
         },
         {
           "text": "People have lived on this land for about 10,000 years, according to the NPS history overview.",
-          "source": "https://home.nps.gov/oxhi/learn/historyculture/index.htm",
+          "source": "https://www.nps.gov/oxhi/learn/historyculture/index.htm",
           "checked": "2026-12-29"
         },
         {
-          "text": "The DeButts family established Mount Welby plantation in the early 19th century.",
-          "source": "https://home.nps.gov/oxhi/learn/historyculture/index.htm",
+          "text": "Jacob Shaw was among the many people enslaved on this farm. His story is part of the history of the Underground Railroad.",
+          "source": "https://www.nps.gov/oxhi/learn/historyculture/people.htm",
           "checked": "2026-12-29"
         },
         {
@@ -1338,7 +1407,7 @@
           "checked": "2026-12-29"
         }
       ],
-      "hiddenDetail": "The farm’s tools and buildings show work, but ask whose labor made the farm run in each period.",
+      "hiddenDetail": "Look for the name Mount Welby. That was the name of the plantation before the land became a hospital farm. Ask about Jacob Shaw and his connection to the Underground Railroad.",
       "discover": [
         "A farm animal from the visitor areas",
         "A barn or farm tool",
@@ -1351,32 +1420,36 @@
     {
       "id": "adv-gwmp",
       "park": "gwmp",
-      "title": "A parkway with many stories",
+      "title": "The road that frames a river",
       "art": "gwmp",
       "kind": "Bonus",
-      "tags": ["History", "Nature", "Hiking"],
-      "story": "The George Washington Memorial Parkway is not one ordinary park entrance. It is a collection of river roads, memorials, historic sites and natural places. The NPS Junior Ranger page lists ten distinct books and badges tied to sites or subjects, including Great Falls, Fort Hunt, Arlington House and Glen Echo. Each booklet is a small invitation to look closely at one place. The parkway also has many Passport cancellation locations, so a family can collect a stamp at a visitor center without confusing that stamp with a Junior Ranger award. Pick a booklet that matches the place you are visiting and check its own instructions. The parkway’s separated sites make it especially useful to treat every destination and program as its own record rather than one umbrella adventure.",
+      "tags": [
+        "History",
+        "Nature",
+        "Hiking"
+      ],
+      "story": "How do you build a road that makes people notice something besides the road? Along the Potomac, engineers and landscape designers worked together on that puzzle. In 1932, a highway opened between Arlington Memorial Bridge and George Washington’s Mount Vernon estate. It marked 200 years since Washington’s birth. Farther north, designers used gentle curves, low stone walls and arched bridges. The road was only part of the project. Protecting the riverbank and the views mattered too. On a map, follow the bends of the river and see where the parkway follows along. At a public overlook, try framing a view with your hands. Which parts would you keep in the picture?",
       "explore": "Download the parkway book before choosing a stop. Ask about staff availability at Turkey Run Park. Save your observations for a safe stop away from moving traffic.",
       "missions": {
         "notice": "Find two places linked by the parkway map.",
         "wonder": "Spot a green corridor a bird could follow.",
         "imagine": "Design a postcard for a favorite view."
       },
-      "historySource": "https://www.nps.gov/gwmp/learn/historyculture/index.htm",
+      "historySource": "https://www.nps.gov/gwmp/learn/historyculture/parkway-road-history.htm",
       "facts": [
         {
-          "text": "The Parkway has ten distinct Junior Ranger books and badges, each tied to a particular site or topic.",
-          "source": "https://www.nps.gov/gwmp/learn/kidsyouth/beajuniorranger.htm",
+          "text": "Congress established the George Washington Memorial Parkway in 1930 through a law known as the Capper-Cramton Act.",
+          "source": "https://www.nps.gov/gwmp/learn/historyculture/parkway-road-history.htm",
           "checked": "2026-12-29"
         },
         {
-          "text": "The NPS advertises ten distinct Parkway Junior Ranger books and badges.",
-          "source": "https://www.nps.gov/gwmp/learn/kidsyouth/beajuniorranger.htm",
+          "text": "The southern road used crossings at different levels so vehicles on one road could pass above or below another.",
+          "source": "https://www.nps.gov/gwmp/learn/historyculture/parkway-road-history.htm",
           "checked": "2026-12-29"
         },
         {
-          "text": "The program page names site-specific experiences including George Washington Memorial Parkway, Great Falls, Fort Hunt and Glen Echo.",
-          "source": "https://www.nps.gov/gwmp/learn/kidsyouth/beajuniorranger.htm",
+          "text": "In 1989, the Maryland section of the parkway became the Clara Barton Parkway.",
+          "source": "https://www.nps.gov/gwmp/learn/historyculture/parkway-road-history.htm",
           "checked": "2026-12-29"
         },
         {
@@ -1390,12 +1463,12 @@
           "checked": "2026-12-29"
         },
         {
-          "text": "NPS National Capital Parks–East lists participating site-specific programs and does not establish one umbrella award for every park unit.",
-          "source": "https://www.nps.gov/thingstodo/nace-junior-ranger.htm",
+          "text": "Two stamps tell different Fort Hunt stories. One names the park and another includes its secret wartime address, P.O. Box 1142.",
+          "source": "https://www.nps.gov/gwmp/planyourvisit/passport_stamps.htm",
           "checked": "2026-12-29"
         }
       ],
-      "hiddenDetail": "Many sites along the parkway have separate stories and programs. A stop in the same parkway system does not automatically mean the same book or badge.",
+      "hiddenDetail": "Look for a low stone wall from a public overlook. A tall wall might hide the very river the designers wanted travelers to see.",
       "discover": [
         "A safe public overlook",
         "A site on the Junior Ranger program list",
@@ -1411,7 +1484,10 @@
       "title": "The quiet work at P.O. Box 1142",
       "art": "hunt",
       "kind": "Bonus",
-      "tags": ["History", "Nature"],
+      "tags": [
+        "History",
+        "Nature"
+      ],
       "story": "Fort Hunt’s picnic lawns hide a serious World War II story. In 1942, the U.S. military selected the site for a secret intelligence center where specialists questioned captured German officers and gathered information. The facility was known as P.O. Box 1142. Some staff used careful listening and observation to learn what prisoners knew; the work could affect military planning. Before that, this land belonged to George Washington’s River Farm and later held coastal-defense batteries. Today, the park’s open fields make it hard to picture a restricted wartime operation. Find the interpretation panels and think about how a place can change from plantation to military post to public park. The Junior Ranger booklet offers clues about the site’s hidden history.",
       "explore": "Bring the Fort Hunt book and choose a picnic spot or a view of the old defenses. Read the signs from public paths. Watch for traffic on the shared loop.",
       "missions": {
@@ -1442,7 +1518,7 @@
           "checked": "2026-12-29"
         },
         {
-          "text": "The site had earlier been part of George Washington’s River Farm and later coastal defense.",
+          "text": "Fort Hunt and Fort Washington were designed to work together across the Potomac. Fort Hunt’s guns never fired at an enemy.",
           "source": "https://www.nps.gov/gwmp/learn/historyculture/fort-hunt-history-and-culture.htm",
           "checked": "2026-12-29"
         },
@@ -1452,10 +1528,10 @@
           "checked": "2026-12-29"
         }
       ],
-      "hiddenDetail": "P.O. Box 1142 was the secret World War II name for an interrogation center at Fort Hunt. Its history is told through public interpretation and oral histories.",
+      "hiddenDetail": "Look for the name P.O. Box 1142. Using a mailing address instead of describing the work helped keep the intelligence center secret.",
       "discover": [
         "A coastal-defense battery",
-        "The Potomac view",
+        "An open picnic lawn",
         "A sign about P.O. Box 1142",
         "A clue about the park’s former military purpose"
       ],
@@ -1468,7 +1544,11 @@
       "title": "An island memorial that keeps growing",
       "art": "this",
       "kind": "Bonus",
-      "tags": ["Nature", "Hiking", "History"],
+      "tags": [
+        "Nature",
+        "Hiking",
+        "History"
+      ],
       "story": "Theodore Roosevelt Island is a memorial made partly of living things. The Roosevelt Memorial Association gave the island to the federal government in 1932 so it could remain a natural park honoring the president. Landscape architect Frederick Law Olmsted Jr. shaped the island, and Civilian Conservation Corps workers helped restore it in the 1930s. The memorial plaza, completed in 1967, sits at the island’s highest point. A bronze Roosevelt stands among inscriptions about the qualities he valued. Follow the established paths through marsh, woods and plaza, noticing how the memorial changes from quiet natural habitat to formal stone space. The island’s design fits Roosevelt’s interest in conservation: visitors encounter the landscape as part of the tribute, not just as a background for a statue.",
       "explore": "Approach the footbridge from Virginia. Print the island booklet first and check for path closures. Listen to the city sounds as you move among trees.",
       "missions": {
@@ -1476,11 +1556,11 @@
         "wonder": "Listen for the river and the city.",
         "imagine": "Choose a living thing you would protect."
       },
-      "historySource": "https://www.nps.gov/this/learn/historyculture/index.htm",
+      "historySource": "https://www.nps.gov/articles/getaway-this.htm",
       "facts": [
         {
-          "text": "Civilian Conservation Corps workers began shaping the island’s paths and removing nonnative plants in 1935.",
-          "source": "https://home.nps.gov/this/learn/historyculture/civilian-conservation-corps-at-theodore-roosevelt-island.htm",
+          "text": "The memorial plaza sits on the island’s highest point. The bronze figure shows Theodore Roosevelt giving a speech.",
+          "source": "https://www.nps.gov/places/000/theodore-roosevelt-memorial.htm",
           "checked": "2026-12-29"
         },
         {
@@ -1504,12 +1584,12 @@
           "checked": "2026-12-29"
         },
         {
-          "text": "The island served as a Union Army training area during the Civil War.",
-          "source": "https://www.nps.gov/this/planyourvisit/upload/TRI-Brochure-508.pdf",
+          "text": "Black soldiers of the 1st United States Colored Troops trained on the island during the Civil War.",
+          "source": "https://www.nps.gov/articles/getaway-this.htm",
           "checked": "2026-12-29"
         }
       ],
-      "hiddenDetail": "The island’s natural sanctuary was also designed as a memorial. The woods and paths are part of its tribute to Roosevelt.",
+      "hiddenDetail": "The memorial is bigger than the statue. Landscape architect Frederick Law Olmsted Jr. helped design the woods and paths as part of the tribute.",
       "discover": [
         "The footbridge from Virginia",
         "A statue or inscription",
@@ -1525,7 +1605,10 @@
       "title": "A house with more than one story",
       "art": "arho",
       "kind": "Bonus",
-      "tags": ["History", "Indoor"],
+      "tags": [
+        "History",
+        "Indoor"
+      ],
       "story": "Arlington House was built by enslaved people who made bricks from local clay and gathered shells for the stucco. The house became home to the Custis and Lee families, but the estate also held the lives, work and family relationships of enslaved people, including the Gray, Burke, Parks and Syphax families. During the Civil War, Union forces occupied the property; the government later established Freedman’s Village nearby for people who had escaped slavery. The house and grounds became part of Arlington National Cemetery. Visit the mansion and the quarters exhibits together, and look for names and biographies. The architecture is impressive, but the deeper discovery is understanding who built it, who had power there and how the landscape changed after the war.",
       "explore": "Enter through Arlington National Cemetery. Check access rules and allow time to reach the hill. Look for the stories in the quarters as well as the house.",
       "missions": {
@@ -1536,7 +1619,7 @@
       "historySource": "https://www.nps.gov/arho/learn/historyculture/index.htm",
       "facts": [
         {
-          "text": "Arlington House was built by enslaved workers and later became a memorial to George Washington’s adopted grandson Robert E. Lee.",
+          "text": "George Washington Parke Custis built the house as a memorial to his adoptive grandfather, George Washington. Custis’s daughter Mary married Robert E. Lee here in 1831.",
           "source": "https://www.nps.gov/arho/learn/historyculture/index.htm",
           "checked": "2026-12-29"
         },
@@ -1552,12 +1635,12 @@
         },
         {
           "text": "Selina Gray, an enslaved housekeeper, helped protect objects associated with George Washington during Union occupation.",
-          "source": "https://www.nps.gov/arho/learn/historyculture/union.htm",
+          "source": "https://home.nps.gov/arho/learn/historyculture/union.htm",
           "checked": "2026-12-29"
         },
         {
           "text": "Freedman’s Village was established on the Arlington property in 1863.",
-          "source": "https://www.nps.gov/arho/learn/historyculture/union.htm",
+          "source": "https://home.nps.gov/arho/learn/historyculture/union.htm",
           "checked": "2026-12-29"
         },
         {
@@ -1574,23 +1657,26 @@
         "A detail showing how the house was built"
       ],
       "rideQuestion": "How should a historic house explain both the family that lived there and the people forced to work there?",
-      "littleExplorer": "Find a column and count its vertical lines or grooves from a distance."
+      "littleExplorer": "Point to the tall columns and count how many you can see."
     },
     {
       "id": "adv-whho",
       "park": "whho",
-      "title": "The house that changed names",
+      "title": "Inside the President’s House",
       "art": "whho",
       "kind": "Bonus",
-      "tags": ["History", "Indoor"],
-      "story": "John and Abigail Adams moved into the unfinished President’s House in 1800. It was not yet called the White House. British forces burned the building in 1814, and it was rebuilt. The house has been a home, workplace and public symbol, while nearby streets and memorials have also changed over time. At the White House Visitor Center, exhibits help explain how presidents and their families lived in a building that also became a stage for national events. The center has two different Passport cancellations: President’s Park and the World War I Memorial. A cancellation is a travel keepsake, not a Junior Ranger badge. Look for details in the rooms, objects and photographs that show how a building can carry private family life and public history at once.",
+      "tags": [
+        "History",
+        "Indoor"
+      ],
+      "story": "John and Abigail Adams moved into the unfinished President’s House in 1800. The name White House came into use years later. British forces burned the building in 1814, and it was rebuilt. The house has been a home, workplace and public symbol, while nearby streets and memorials have also changed over time. At the White House Visitor Center, exhibits help explain how presidents and their families lived in a building that also became a stage for national events. The center has two different Passport cancellations: President’s Park and the World War I Memorial. A cancellation is a travel keepsake, not a Junior Ranger badge. Look for details in the rooms, objects and photographs that show how a building can carry private family life and public history at once.",
       "explore": "Explore the White House Visitor Center. You can do this challenge inside the center without a White House tour.",
       "missions": {
         "notice": "Pick an object that makes this building feel like home.",
         "wonder": "Find something used for a president’s work.",
         "imagine": "What would you put in a letter to a president?"
       },
-      "historySource": "https://www.nps.gov/whho/learn/historyculture/index.htm",
+      "historySource": "https://www.nps.gov/places/white-house.htm",
       "facts": [
         {
           "text": "The White House Visitor Center has separate Passport cancellations for President’s Park and the World War I Memorial.",
@@ -1599,26 +1685,26 @@
         },
         {
           "text": "John and Abigail Adams moved into the President’s House in 1800, before it was commonly called the White House.",
-          "source": "https://www.nps.gov/whho/learn/historyculture/white-house-history.htm",
+          "source": "https://www.nps.gov/places/white-house.htm",
           "checked": "2026-12-29"
         },
         {
-          "text": "British forces burned the White House on August 24, 1814.",
+          "text": "British forces burned the White House, the Capitol and the Treasury on August 24, 1814.",
+          "source": "https://www.nps.gov/places/white-house.htm",
+          "checked": "2026-12-29"
+        },
+        {
+          "text": "The room used by John Adams for breakfast became the place where Rutherford B. Hayes took his oath of office in 1877.",
           "source": "https://www.nps.gov/whho/planyourvisit/park-brochure.htm",
           "checked": "2026-12-29"
         },
         {
-          "text": "The building was called the Executive Mansion before Theodore Roosevelt popularized the name White House.",
+          "text": "After the fire of 1814, James Monroe ordered furniture from France for the Blue Room.",
           "source": "https://www.nps.gov/whho/planyourvisit/park-brochure.htm",
           "checked": "2026-12-29"
         },
         {
-          "text": "The White House Visitor Center provides separate Passport cancellations for President’s Park and the World War I Memorial.",
-          "source": "https://www.nps.gov/whho/learn/kidsyouth/index.htm",
-          "checked": "2026-12-29"
-        },
-        {
-          "text": "The White House Junior Ranger activities include four activities and a certificate with a cancellation stamp, according to the NPS youth page.",
+          "text": "At the White House Visitor Center, Junior Rangers complete at least four activities before taking the oath.",
           "source": "https://www.nps.gov/whho/learn/kidsyouth/index.htm",
           "checked": "2026-12-29"
         }
@@ -1639,18 +1725,21 @@
       "title": "A theater, a boarding house and a nation in shock",
       "art": "foth",
       "kind": "Bonus",
-      "tags": ["History", "Indoor"],
-      "story": "Ford’s Theatre began as a church, then became a theater after John T. Ford renovated it in 1862. On April 14, 1865, Abraham Lincoln was shot while watching a play. Helpers carried him across the street to the Petersen House, a boarding house built by William and Anna Petersen. More than 90 people came through the small house that night to see the dying president. The room was part of someone’s home, not a purpose-built hospital. Today, the theater and house help visitors piece together the event through different viewpoints: the stage, the street and the crowded bedroom. Ask what each witness could see and what they might have misunderstood. The bed itself is no longer there; it is held by the Chicago History Museum.",
+      "tags": [
+        "History",
+        "Indoor"
+      ],
+      "story": "John T. Ford opened a theater in a former church in 1862. A fire destroyed it that December. Ford built a new theater that opened in 1863. On April 14, 1865, Abraham Lincoln was shot while watching a play. Helpers carried him across the street to the Petersen House, a boarding house built by William and Anna Petersen. More than 90 people came through the small house that night to see the dying president. The room was part of someone’s home, not a purpose-built hospital. Today, the theater and house help visitors piece together the event through different viewpoints: the stage, the street and the crowded bedroom. Ask what each witness could see and what they might have misunderstood. The bed visitors see is a substitute. The original is in the Chicago History Museum.",
       "explore": "Check tickets and which buildings are open before going. Let your grown-up know if you want a break. You can focus on the theatre itself or a person who helped.",
       "missions": {
         "notice": "Find a detail a person on stage might see.",
         "wonder": "Learn about someone who helped that night.",
         "imagine": "Choose one object that could tell the story."
       },
-      "historySource": "https://www.nps.gov/foth/learn/historyculture/index.htm",
+      "historySource": "https://www.nps.gov/foth/learn/ford-s-theatre-history.htm",
       "facts": [
         {
-          "text": "The Petersen House bed is placed diagonally because Abraham Lincoln was taller than the bed.",
+          "text": "Lincoln was six feet four inches tall. Helpers laid him diagonally across the bed because it was too short.",
           "source": "https://www.nps.gov/foth/learn/historyculture/faq-petersen-house.htm",
           "checked": "2026-12-29"
         },
@@ -1661,7 +1750,7 @@
         },
         {
           "text": "The Petersen family built their house around 1849 and operated upper rooms as a boarding house.",
-          "source": "https://home.nps.gov/foth/the-petersen-house.htm",
+          "source": "https://www.nps.gov/foth/the-petersen-house.htm",
           "checked": "2026-12-29"
         },
         {
@@ -1671,12 +1760,12 @@
         },
         {
           "text": "Lincoln died in the Petersen House at 7:22 a.m. on April 15, 1865.",
-          "source": "https://home.nps.gov/foth/the-petersen-house.htm",
+          "source": "https://www.nps.gov/foth/the-petersen-house.htm",
           "checked": "2026-12-29"
         },
         {
-          "text": "The bed on which Lincoln died is now in the Chicago History Museum collection.",
-          "source": "https://home.nps.gov/foth/the-petersen-house.htm",
+          "text": "A local directory publisher bought the bed for $82. It eventually reached the Chicago History Museum.",
+          "source": "https://www.nps.gov/foth/learn/historyculture/faq-petersen-house.htm",
           "checked": "2026-12-29"
         }
       ],
@@ -1696,7 +1785,10 @@
       "title": "A monument with a visible pause",
       "art": "nama",
       "kind": "Bonus",
-      "tags": ["History", "Hiking"],
+      "tags": [
+        "History",
+        "Hiking"
+      ],
       "story": "The Washington Monument looks like one tall stone, but its color changes partway up. Construction stopped in 1854 because of political conflict and a shortage of money. Work resumed in 1878 with marble from a different source, which weathered differently from the earlier stone. The monument finally opened to visitors in 1888. Look from a distance to find the subtle color band, then imagine how many generations saw the unfinished stump before builders returned. The tiny aluminum capstone at the top is another surprise: engineers used a metal point to help protect the stone structure from lightning. Around the Mall, monuments and memorials tell different kinds of stories, and their materials can reveal the choices and challenges behind their design.",
       "explore": "Choose a memorial together. Ask at the Martin Luther King, Jr. Memorial bookstore information window about the Mall book and where to return it. Allow breaks between sites.",
       "missions": {
@@ -1704,11 +1796,11 @@
         "wonder": "Read a few words aloud quietly.",
         "imagine": "Design a memorial for someone you admire."
       },
-      "historySource": "https://www.nps.gov/nama/learn/historyculture/index.htm",
+      "historySource": "https://www.nps.gov/wamo/learn/historyculture/monumentconstruction.htm",
       "facts": [
         {
           "text": "A small aluminum capstone sits at the top of the Washington Monument.",
-          "source": "https://home.nps.gov/articles/000/wamocap.htm",
+          "source": "https://www.nps.gov/articles/000/wamocap.htm",
           "checked": "2026-12-29"
         },
         {
@@ -1723,12 +1815,12 @@
         },
         {
           "text": "The monument opened to the public in 1888.",
-          "source": "https://www.nps.gov/nama/learn/historyculture/washington-monument.htm",
+          "source": "https://www.nps.gov/wamo/learn/historyculture/monumentconstruction.htm",
           "checked": "2026-12-29"
         },
         {
-          "text": "The monument’s construction history reflects political conflict as well as engineering decisions.",
-          "source": "https://www.nps.gov/nama/learn/historyculture/washington-monument.htm",
+          "text": "When construction paused in 1854, the Washington Monument was only 152 feet tall.",
+          "source": "https://www.nps.gov/wamo/learn/historyculture/monumentconstruction.htm",
           "checked": "2026-12-29"
         }
       ],
@@ -1748,29 +1840,32 @@
       "title": "Cedar Hill and the work of memory",
       "art": "frdo",
       "kind": "Bonus",
-      "tags": ["History", "Indoor"],
-      "story": "Frederick Douglass bought Cedar Hill in 1877, after decades of writing, speaking and working for abolition and civil rights. From this hilltop home he could see Washington, but the house also became a place for family life, study and hospitality. Douglass filled it with books, papers and objects; his descendants and supporters later worked to preserve the home. His second wife, Helen Pitts Douglass, carried forward the effort to make Cedar Hill a memorial. The house’s objects are clues to a person who kept learning and arguing for change throughout his life. Look at a desk, book or photograph and ask what kind of work it represents. A home can help us meet a historical figure as a reader, parent and neighbor—not only as a name in a textbook.",
-      "explore": "Start in the visitor center. Ask about house access or look at Cedar Hill from outside. Find a quieter place to practice saying something you care about.",
+      "tags": [
+        "History",
+        "Indoor"
+      ],
+      "story": "Frederick Douglass bought Cedar Hill in 1877, after decades of writing, speaking and working for abolition and civil rights. From this hilltop home he could see Washington, but the house also became a place for family life, study and hospitality. Douglass filled it with books, papers and objects; his descendants and supporters later worked to preserve the home. His second wife, Helen Pitts Douglass, carried forward the effort to make Cedar Hill a memorial. The house’s objects are clues to a person who kept learning and arguing for change throughout his life. Look at a desk, book or photograph and ask what kind of work it represents. A home can help us meet a historical figure as a reader, parent and neighbor.",
+      "explore": "Start at the visitor center. Entry to the house requires a guided tour. You can also look at Cedar Hill from the grounds and find a quiet place to practice saying something you care about.",
       "missions": {
         "notice": "Find a clue to how Douglass shared his ideas.",
         "wonder": "Imagine a visit from a grandchild.",
         "imagine": "Write a sentence that asks for fairness."
       },
-      "historySource": "https://www.nps.gov/frdo/learn/historyculture/index.htm",
+      "historySource": "https://www.nps.gov/frdo/learn/historyculture/places.htm",
       "facts": [
         {
-          "text": "Frederick Douglass bought Cedar Hill in 1877, and the home later held his books, papers and personal objects.",
-          "source": "https://www.nps.gov/frdo/learn/historyculture/cedar-hill.htm",
+          "text": "Frederick Douglass paid $6,700 for the house and nearly ten acres of land in 1877.",
+          "source": "https://www.nps.gov/frdo/learn/historyculture/places.htm",
           "checked": "2026-12-29"
         },
         {
-          "text": "Frederick Douglass purchased Cedar Hill in 1877.",
-          "source": "https://www.nps.gov/frdo/learn/historyculture/cedar-hill.htm",
+          "text": "The house grew as Douglass made additions. By the time he died it had 21 rooms.",
+          "source": "https://www.nps.gov/frdo/learn/historyculture/places.htm",
           "checked": "2026-12-29"
         },
         {
-          "text": "Cedar Hill held Douglass’s books, papers and personal belongings.",
-          "source": "https://www.nps.gov/frdo/learn/historyculture/cedar-hill.htm",
+          "text": "Builders turned the old kitchen into a dining room and added a new kitchen to the south wing.",
+          "source": "https://www.nps.gov/frdo/learn/historyculture/places.htm",
           "checked": "2026-12-29"
         },
         {
@@ -1779,8 +1874,8 @@
           "checked": "2026-12-29"
         },
         {
-          "text": "The home became a National Historic Site to preserve and interpret Douglass’s life and work.",
-          "source": "https://www.nps.gov/frdo/learn/historyculture/index.htm",
+          "text": "A partition upstairs came down. Two new walls turned a pair of rooms into three smaller bedrooms.",
+          "source": "https://www.nps.gov/frdo/learn/historyculture/places.htm",
           "checked": "2026-12-29"
         },
         {
@@ -1805,8 +1900,11 @@
       "title": "A headquarters in a row house",
       "art": "mamc",
       "kind": "Bonus",
-      "tags": ["History", "Indoor"],
-      "story": "Mary McLeod Bethune used her Washington home as a meeting place for ideas and action. She founded the National Council of Negro Women in 1935. As the organization grew, Bethune and the council bought the Vermont Avenue house in 1943, making it the group’s first permanent headquarters and her residence. The building held meetings, archives and conversations with national and international leaders. Its scale is part of the story: important national work happened in an ordinary-looking neighborhood row house. Today the site preserves archives about Black women and their organizations. Look for the way a home can be arranged for both family life and public work. What would you need in a room where people plan, write letters, welcome visitors and keep records for future generations?",
+      "tags": [
+        "History",
+        "Indoor"
+      ],
+      "story": "Mary McLeod Bethune used her Washington home as a meeting place for ideas and action. She founded the National Council of Negro Women in 1935. As the organization grew, Bethune and the council bought the Vermont Avenue house in 1943, making it the group’s first permanent headquarters and her residence. The building held meetings, archives and conversations with national and international leaders. Its scale is part of the story: important national work happened in an ordinary-looking neighborhood row house. Today the park cares for records about Black women’s history at a separate archive in Maryland. Look for the way a home can be arranged for both family life and public work. What would you need in a room where people plan, write letters, welcome visitors and keep records for future generations?",
       "explore": "Check house access first. Look for clues about meetings and home life, or request the activity book to explore together from home.",
       "missions": {
         "notice": "Find a way people shared ideas before video calls.",
@@ -1816,13 +1914,13 @@
       "historySource": "https://www.nps.gov/mamc/learn/historyculture/index.htm",
       "facts": [
         {
-          "text": "Mary McLeod Bethune founded the National Council of Negro Women in 1935 and used her home as its first headquarters.",
+          "text": "A photograph shows Mary McLeod Bethune and her colleagues working together in the president’s office on the second floor of the Council House.",
           "source": "https://www.nps.gov/mamc/learn/historyculture/index.htm",
           "checked": "2026-12-29"
         },
         {
-          "text": "Bethune founded the National Council of Negro Women in 1935.",
-          "source": "https://home.nps.gov/features/mamc/mamc-web-app/index.html",
+          "text": "Bethune founded the National Council of Negro Women in New York in 1935, years before the council bought the Washington house.",
+          "source": "https://www.nps.gov/articles/mary-mcleod-bethune-council-house.htm",
           "checked": "2026-12-29"
         },
         {
@@ -1836,17 +1934,17 @@
           "checked": "2026-12-29"
         },
         {
-          "text": "The house is now a museum and National Archives for Black Women’s History.",
-          "source": "https://home.nps.gov/articles/mary-mcleod-bethune-council-house.htm",
+          "text": "The National Archives for Black Women’s History is housed in Landover, Maryland, separate from the Council House.",
+          "source": "https://www.nps.gov/mamc/planyourvisit/hours.htm",
           "checked": "2026-12-29"
         },
         {
-          "text": "The NCNW headquarters helped organize advocacy and preserve records about Black women’s history.",
-          "source": "https://home.nps.gov/articles/mary-mcleod-bethune-council-house.htm",
+          "text": "The council kept its headquarters here after Bethune moved out. A fire damaged the house in 1966.",
+          "source": "https://irma.nps.gov/DataStore/FileSource/Get/2316272?filename=NACE_MAMC_CLR_2023_508.pdf",
           "checked": "2026-12-29"
         }
       ],
-      "hiddenDetail": "The council house was also a meeting place. Look for clues showing how a home could become an office for national organizing.",
+      "hiddenDetail": "In old photos of the Council House, the president’s office belonged to the head of the council. Look for the desk and the people gathered around it.",
       "discover": [
         "The council meeting room",
         "A photograph of Bethune with colleagues",
@@ -1862,7 +1960,10 @@
       "title": "A home turned into a history workshop",
       "art": "cawo",
       "kind": "Bonus",
-      "tags": ["History", "Indoor"],
+      "tags": [
+        "History",
+        "Indoor"
+      ],
       "story": "Carter G. Woodson bought this Washington house in 1922 and used it as both home and office. He was a historian and educator who believed Black history deserved careful study and a place in school lessons. The house became the headquarters of the organization now known as the Association for the Study of African American Life and History. Scholars and visitors came to work with its documents and ideas. Imagine a small home transformed into a busy research center: books, correspondence and people learning from one another. The building later stood vacant and needed preservation work. Its story asks an important question about history itself: who decides what gets saved, taught and remembered? Look for clues that show how a residence became a national center for scholarship.",
       "explore": "Look up current tour arrangements. Download the book before going and choose one story you would like another child to discover.",
       "missions": {
@@ -1870,36 +1971,36 @@
         "wonder": "What would you keep in a family archive?",
         "imagine": "Think of a question for an older relative."
       },
-      "historySource": "https://www.nps.gov/cawo/learn/historyculture/index.htm",
+      "historySource": "https://www.nps.gov/cawo/learn/the-office-home.htm",
       "facts": [
         {
-          "text": "Carter G. Woodson helped establish Negro History Week in 1926, decades before it became Black History Month.",
-          "source": "https://www.nps.gov/cawo/learn/historyculture/index.htm",
+          "text": "In 1926 Carter G. Woodson launched Negro History Week, an important step toward Black History Month.",
+          "source": "https://www.nps.gov/cawo/learn/the-office-home.htm",
           "checked": "2026-12-29"
         },
         {
           "text": "Woodson purchased the house in 1922 and lived there until his death in 1950.",
-          "source": "https://home.nps.gov/cawo/learn/the-office-home.htm",
+          "source": "https://www.nps.gov/cawo/learn/the-office-home.htm",
           "checked": "2026-12-29"
         },
         {
           "text": "The house served as headquarters of Woodson’s organization after his death until 1971.",
-          "source": "https://home.nps.gov/cawo/learn/the-office-home.htm",
+          "source": "https://www.nps.gov/cawo/learn/the-office-home.htm",
           "checked": "2026-12-29"
         },
         {
-          "text": "Woodson’s home-office became a research place because of its documents and artifacts.",
-          "source": "https://home.nps.gov/cawo/learn/the-office-home.htm",
+          "text": "Woodson shared this building with a publishing company, the Associated Publishers. Books could be researched, written and published under one roof.",
+          "source": "https://www.nps.gov/cawo/learn/the-office-home.htm",
           "checked": "2026-12-29"
         },
         {
           "text": "The house was built in 1872–73, decades before Woodson bought it.",
-          "source": "https://home.nps.gov/cawo/learn/the-office-home.htm",
+          "source": "https://www.nps.gov/cawo/learn/the-office-home.htm",
           "checked": "2026-12-29"
         },
         {
           "text": "The National Park Service purchased the house in 2005 to support its restoration and interpretation.",
-          "source": "https://home.nps.gov/cawo/learn/the-office-home.htm",
+          "source": "https://www.nps.gov/cawo/learn/the-office-home.htm",
           "checked": "2026-12-29"
         }
       ],
@@ -1919,53 +2020,55 @@
       "title": "Clara Barton’s paper trail",
       "art": "clba",
       "kind": "Bonus",
-      "tags": ["History"],
+      "tags": [
+        "History"
+      ],
       "story": "Clara Barton became known for bringing supplies and care to wounded soldiers during the Civil War. She later founded the American Red Cross and lived in Glen Echo. The Traveling Clara Barton Junior Ranger activity links six places connected to the war and her work. A young visitor can collect a stamp at each location and return the completed traveler and activity sheet to Clara Barton National Historic Site. That makes the booklet more than a worksheet: it is a paper trail connecting places, people and memory. Look closely at the historic house and imagine the practical decisions involved in organizing help—what to carry, where to go and how to keep track of people. Some steps can be completed away from the site, but check the current official directions before planning the full route.",
-      "explore": "Print Traveling Clara Barton and the worksheet. Choose one stop or ask an adult to help send the traveler by post. Check site access and mailing instructions first.",
+      "explore": "Print the traveler and get the worksheet before you start. Check current tour information separately from the old notice on the sheet. Guided access is limited to the unfurnished first floor.",
       "missions": {
         "notice": "Choose three supplies you would pack for a helper.",
         "wonder": "Locate a place on the traveler you have heard of.",
         "imagine": "Which mark would you like to collect next?"
       },
-      "historySource": "https://www.nps.gov/clba/learn/historyculture/index.htm",
+      "historySource": "https://www.nps.gov/clba/planyourvisit/conditions.htm",
       "facts": [
         {
-          "text": "The Traveling Clara Barton Civil War Junior Ranger activity connects six sites and asks visitors to collect a stamp at each.",
-          "source": "https://www.nps.gov/clba/learn/kidsyouth/travelingcb.htm",
+          "text": "Clara Barton lived at Glen Echo from 1897 until her death in 1912.",
+          "source": "https://www.nps.gov/clba/upload/travelingcb-508-2.pdf",
           "checked": "2026-12-29"
         },
         {
-          "text": "Clara Barton organized relief work during the Civil War and later founded the American Red Cross.",
-          "source": "https://www.nps.gov/clba/learn/historyculture/index.htm",
+          "text": "Barton and four assistants traveled by train to Fairfax Station in 1862 to care for wounded soldiers.",
+          "source": "https://www.nps.gov/clba/upload/travelingcb-508-2.pdf",
           "checked": "2026-12-29"
         },
         {
-          "text": "The Traveling Clara Barton program connects six locations with Civil War history.",
-          "source": "https://www.nps.gov/clba/learn/kidsyouth/travelingcb.htm",
+          "text": "At the Missing Soldiers Office, Barton interviewed survivors to help families find out what had happened to loved ones.",
+          "source": "https://www.nps.gov/clba/upload/travelingcb-508-2.pdf",
           "checked": "2026-12-29"
         },
         {
-          "text": "The program asks participants to collect a stamp at each of the six participating sites.",
-          "source": "https://www.nps.gov/clba/learn/kidsyouth/travelingcb.htm",
+          "text": "After leading the American Red Cross, Barton started a new organization in 1905 to teach first aid.",
+          "source": "https://www.nps.gov/clba/upload/travelingcb-508-2.pdf",
           "checked": "2026-12-29"
         },
         {
-          "text": "Completed materials can be returned at Clara Barton National Historic Site or by mail, according to the NPS directions.",
-          "source": "https://www.nps.gov/clba/learn/kidsyouth/travelingcb.htm",
+          "text": "Your paper Clara Barton can travel by mail to collect the six stamps. Return her with the worksheet in person or by post.",
+          "source": "https://home.nps.gov/clba/learn/kidsyouth/travelingcb.htm",
           "checked": "2026-12-29"
         },
         {
-          "text": "Clara Barton lived in Glen Echo, Maryland, in the house that is now the national historic site.",
-          "source": "https://www.nps.gov/clba/learn/historyculture/index.htm",
+          "text": "Barton’s house served three purposes. It was a home, a headquarters and a warehouse for relief supplies.",
+          "source": "https://www.nps.gov/clba/planyourvisit/conditions.htm",
           "checked": "2026-12-29"
         }
       ],
-      "hiddenDetail": "The Traveling Clara Barton booklet can be visited or mailed to participating sites; the six stamps make the journey visible on paper.",
+      "hiddenDetail": "Why would a home need a warehouse? Barton also used this building as American Red Cross headquarters and a place to store supplies.",
       "discover": [
-        "Clara Barton’s home",
-        "A supply or relief-work display",
-        "The traveling booklet’s six-site map",
-        "A clue about how volunteers supported soldiers"
+        "The house exterior at Glen Echo",
+        "The first floor on a guided tour, if available",
+        "The six place names on the traveler",
+        "The nearby Glen Echo Arcade Building stamp desk"
       ],
       "rideQuestion": "What makes someone a helper when the problem is too large for one person?",
       "littleExplorer": "Choose three pretend supplies for a helper’s bag and explain each one."
@@ -1976,24 +2079,29 @@
       "title": "Towpath Time Machine",
       "art": "choh",
       "kind": "Flagship",
-      "tags": ["History", "Hiking", "Nature", "Indoor"],
-      "story": "A loaded canal boat could not climb a hill by itself, so workers built locks—small water elevators. Gates closed around a boat while water flowed in or out until the boat reached the next level. Mules walking on the towpath supplied the pulling power. Near Williamsport, several engineering puzzles sit close together: the Conococheague Aqueduct carries canal water over a creek, the turning basin let boats turn, and a railroad lift bridge crosses the canal. The canal opened for navigation in 1850 after decades of construction. Families lived and worked along its banks. At Great Falls Tavern or Williamsport, choose one feature and trace how water, people and machines had to cooperate.",
-      "explore": "Choose Great Falls Tavern on the Maryland side. Look for the level path where animals towed boats, or study the lock gates from the path.",
+      "tags": [
+        "History",
+        "Hiking",
+        "Nature",
+        "Indoor"
+      ],
+      "story": "A loaded canal boat could not climb a hill by itself, so workers built locks—small water elevators. Gates closed around a boat while water flowed in or out until the boat reached the next level. Mules walking on the towpath supplied the pulling power. Near Williamsport, several engineering puzzles sit close together: the Conococheague Aqueduct carries canal water over a creek, the turning basin let boats turn, and a railroad lift bridge crosses the canal. The entire canal opened in 1850, years after some sections began carrying boats. Families lived and worked along its banks. At Great Falls Tavern or Williamsport, choose one feature and trace how water, people and machines had to cooperate.",
+      "explore": "Choose Great Falls Tavern on the Maryland side for the towpath and lock gates. At Williamsport, look for the turning basin, railroad lift bridge and the aqueduct that carries water over a creek.",
       "missions": {
         "look": "At a lock, identify where the water enters and where it leaves.",
         "ask": "What would a canal family need to do when a flood changed the waterway?",
         "compare": "Compare the path of a mule towpath with the railroad crossing at Williamsport."
       },
-      "historySource": "https://www.nps.gov/choh/learn/historyculture/index.htm",
+      "historySource": "https://www.nps.gov/choh/conococheague-aqueduct.htm",
       "facts": [
         {
-          "text": "Look for a detail that is easy to pass by: a material, shape, sound, or trace of earlier work. Check the park’s official history for the story behind it.",
-          "source": "https://www.nps.gov/choh/learn/historyculture/index.htm",
+          "text": "The canal’s 74 lift locks helped boats climb or descend a total of 605 feet.",
+          "source": "https://www.nps.gov/places/000/c-o-canal-lock-53.htm",
           "checked": "2026-12-29"
         },
         {
-          "text": "The C&O Canal is 184.5 miles long, from Georgetown to Cumberland.",
-          "source": "https://www.nps.gov/choh/learn/historyculture/index.htm",
+          "text": "The Conococheague Aqueduct is the second largest of eleven aqueducts along the 184.5-mile canal.",
+          "source": "https://www.nps.gov/choh/conococheague-aqueduct.htm",
           "checked": "2026-12-29"
         },
         {
@@ -2012,14 +2120,15 @@
           "checked": "2026-12-29"
         }
       ],
-      "hiddenDetail": "Choose one small public feature—an inscription, tool, plant, building detail or landscape mark—and look for its explanation in an official sign or exhibit.",
+      "hiddenDetail": "At Williamsport, look at what crosses the stone arches. The Conococheague Aqueduct was built to carry boats over another stream.",
       "discover": [
-        "Towpath Time Machine",
-        "C&O Canal National Historical Park",
-        "A feature named in the park map"
+        "Lock gates by Great Falls Tavern",
+        "The mule towpath",
+        "The railroad lift bridge at Williamsport",
+        "Three arches of the Conococheague Aqueduct"
       ],
-      "rideQuestion": "What did you notice here that someone hurrying past might miss?",
-      "littleExplorer": "Choose one shape, color or sound you can notice from a public path."
+      "rideQuestion": "If you worked on a canal boat, which part of a journey would you want to teach a new crew member first?",
+      "littleExplorer": "Draw the curve of an arch in the air or find the shape of a lock gate."
     },
     {
       "id": "adv-harpers-ferry",
@@ -2027,60 +2136,71 @@
       "title": "River Crossroads",
       "art": "hafe",
       "kind": "Flagship",
-      "tags": ["History", "Hiking", "Nature", "Indoor"],
+      "tags": [
+        "History",
+        "Hiking",
+        "Nature",
+        "Indoor"
+      ],
       "story": "Harpers Ferry sits where the Potomac and Shenandoah meet, a place that helped make the town a transportation crossroads. The federal armory and arsenal drew John Brown here in 1859, when he tried to seize weapons and begin an uprising against slavery. His raid failed, but the event deepened national conflict. After the Civil War, Storer College opened in town to educate African Americans and others; in 1906, the Niagara Movement met there for a major gathering on US soil. A tiny brick building now known as John Brown’s Fort has itself traveled: it was moved away, displayed elsewhere, and eventually returned to the area. Follow the river view, the rail story and the human history as separate threads that cross in one small town.",
-      "explore": "Begin at the park visitor center for Lower Town access. Peek into an open exhibit or watch two rivers join from a public overlook.",
+      "explore": "Start at the park visitor center for Lower Town access. Check exhibit closures or look for the meeting of the Potomac and Shenandoah from The Point.",
       "missions": {
         "look": "Find where the two rivers meet from a marked public overlook.",
         "ask": "How can one town become important to people with very different hopes?",
         "compare": "Compare a railroad route with a river route on the park map."
       },
-      "historySource": "https://www.nps.gov/hafe/learn/historyculture/index.htm",
+      "historySource": "https://www.nps.gov/hafe/learn/historyculture/the-niagara-movement.htm",
       "facts": [
         {
-          "text": "Look for a detail that is easy to pass by: a material, shape, sound, or trace of earlier work. Check the park’s official history for the story behind it.",
-          "source": "https://www.nps.gov/hafe/learn/historyculture/index.htm",
+          "text": "John Brown’s Fort started out as a fire engine house for the armory.",
+          "source": "https://www.nps.gov/places/000/a-moving-symbol.htm",
           "checked": "2026-12-29"
         },
         {
-          "text": "John Brown’s Fort was moved from Harpers Ferry, displayed in Chicago, and later returned to the area.",
-          "source": "https://www.nps.gov/subjects/culturallandscapes/centennialposterseries_ncr.htm",
+          "text": "The engine house traveled in pieces to Chicago for the 1893 world’s fair. Journalist Kate Field helped raise money to bring it back.",
+          "source": "https://www.nps.gov/places/000/a-moving-symbol.htm",
           "checked": "2026-12-29"
         },
         {
-          "text": "Storer College was founded in 1867 to educate formerly enslaved people and other students.",
-          "source": "https://irma.nps.gov/DataStore/FileSource/Get/2236792?filename=HAFE_Chambers_Murphy_Farm_CLI.pdf",
+          "text": "Storer College opened in 1867 to offer an education to people who had been enslaved and to other students.",
+          "source": "https://www.nps.gov/hafe/learn/historyculture/storer-college.htm",
           "checked": "2026-12-29"
         },
         {
-          "text": "The Niagara Movement held its second meeting and first meeting on US soil at Storer College in 1906.",
-          "source": "https://irma.nps.gov/DataStore/FileSource/Get/2236792?filename=HAFE_Chambers_Murphy_Farm_CLI.pdf",
+          "text": "In 1906, the Niagara Movement held its first public meeting in the United States on the Storer College campus.",
+          "source": "https://www.nps.gov/hafe/learn/historyculture/the-niagara-movement.htm",
           "checked": "2026-12-29"
         },
         {
-          "text": "The Appalachian Trail Conservancy calls Harpers Ferry a psychological midpoint, not the geographic midpoint.",
+          "text": "The Appalachian Trail Conservancy calls Harpers Ferry the trail’s psychological midpoint. That’s a symbolic halfway point for hikers.",
           "source": "https://appalachiantrail.org/experience/visit-us/harpers-ferry-visitor-center/",
           "checked": "2026-12-29"
         }
       ],
-      "hiddenDetail": "Choose one small public feature—an inscription, tool, plant, building detail or landscape mark—and look for its explanation in an official sign or exhibit.",
+      "hiddenDetail": "Look at the doorways of John Brown’s Fort. What kind of equipment would have had to fit through them when this was an engine house?",
       "discover": [
-        "River Crossroads",
-        "Harpers Ferry National Historical Park",
-        "A feature named in the park map"
+        "John Brown’s Fort in Lower Town",
+        "The two rivers from The Point",
+        "The railroad crossing over the Potomac",
+        "A white Appalachian Trail blaze"
       ],
-      "rideQuestion": "What did you notice here that someone hurrying past might miss?",
-      "littleExplorer": "Choose one shape, color or sound you can notice from a public path."
+      "rideQuestion": "If a building moves to another place, how much of its story travels with it?",
+      "littleExplorer": "Trace two rivers with your fingers until they meet and flow together."
     },
     {
       "id": "adv-catoctin",
       "park": "cato",
-      "title": "Mountains & Monsters",
+      "title": "Secrets of Blue Blazes",
       "art": "cato",
       "kind": "Flagship",
-      "tags": ["Nature", "Hiking", "History", "Indoor"],
-      "story": "Catoctin’s forest holds both old industries and newer park history. On July 31, 1929, a raid on the Blue Blazes moonshine operation left Deputy Sheriff Clyde Hauver mortally wounded. Thirteen huge vats held more than 25,000 gallons of mash. The present exhibit is not the same machine that officers found; the NPS explains that today’s still represents a smaller, more typical setup. In the 1930s, federal relief workers and the Civilian Conservation Corps helped build camps and trails as worn mountain land changed into public recreation space. Catoctin later became the site of a presidential retreat now known as Camp David. Walk near Blue Blazes Creek and let the real history compete with local folklore—then keep the two clearly labeled.",
-      "explore": "Start at the visitor center in Thurmont. Try a TRACK Trail booklet or ask about a short walk near Blue Blazes Creek. A quiet listening stop can be the whole adventure.",
+      "tags": [
+        "Nature",
+        "Hiking",
+        "History",
+        "Indoor"
+      ],
+      "story": "Catoctin’s forest holds both old industries and newer park history. On July 31, 1929, a raid on the Blue Blazes moonshine operation left Deputy Sheriff Clyde Hauver mortally wounded. Thirteen huge vats held more than 25,000 gallons of mash. The present exhibit is not the same machine that officers found; the NPS explains that today’s still represents a smaller, more typical setup. In the 1930s, federal relief workers and the Civilian Conservation Corps helped build camps and trails as worn mountain land changed into public recreation space. Catoctin later became the site of a presidential retreat now known as Camp David. On the public trail to the still exhibit, look for the creek. Why might a distiller have chosen a place beside running water?",
+      "explore": "Begin at the park visitor center. Ask about current access to the Blue Blazes Whiskey Still Trail across the road. The NPS describes a 0.6-mile round trip. Look for creek signs along the way.",
       "missions": {
         "look": "Compare the present still exhibit with the scale described in its NPS history.",
         "ask": "Which details in the Blue Blazes story are documented, and which are labeled as rumor?",
@@ -2088,11 +2208,11 @@
       },
       "sketch": "blue-blazes",
       "sketchTitle": "Blue Blazes Whiskey Still",
-      "historySource": "https://www.nps.gov/cato/learn/historyculture/index.htm",
+      "historySource": "https://home.nps.gov/cato/learn/historyculture/blue-blazes-whiskey-still-exhibit.htm",
       "facts": [
         {
-          "text": "Look for a detail that is easy to pass by: a material, shape, sound, or trace of earlier work. Check the park’s official history for the story behind it.",
-          "source": "https://www.nps.gov/cato/learn/historyculture/index.htm",
+          "text": "President Franklin Roosevelt called the mountain retreat Shangri-La. Dwight Eisenhower renamed it Camp David after his grandson.",
+          "source": "https://www.nps.gov/cato/learn/historyculture/retreat.htm",
           "checked": "2026-12-29"
         },
         {
@@ -2116,14 +2236,15 @@
           "checked": "2026-12-29"
         }
       ],
-      "hiddenDetail": "Choose one small public feature—an inscription, tool, plant, building detail or landscape mark—and look for its explanation in an official sign or exhibit.",
+      "hiddenDetail": "Blue Blazes is the name of the still trail, but the trail guide lists no colored blaze. Look for the wooden footbridge and the interpretive signs instead.",
       "discover": [
-        "Mountains & Monsters",
-        "Catoctin Mountain Park",
-        "A feature named in the park map"
+        "The trailhead across from the visitor center",
+        "The wooden footbridge",
+        "Creek ecology signs",
+        "The small still exhibit"
       ],
-      "rideQuestion": "What did you notice here that someone hurrying past might miss?",
-      "littleExplorer": "Choose one shape, color or sound you can notice from a public path."
+      "rideQuestion": "If two witnesses disagree about the same event, what other evidence would you look for?",
+      "littleExplorer": "Listen for running water and point to the direction the sound comes from."
     },
     {
       "id": "adv-eisenhower",
@@ -2131,9 +2252,12 @@
       "title": "The President’s Working Farm",
       "art": "eise",
       "kind": "Flagship",
-      "tags": ["History", "Indoor"],
+      "tags": [
+        "History",
+        "Indoor"
+      ],
       "story": "Dwight and Mamie Eisenhower did not choose Gettysburg by accident. Dwight had served there as a young officer in 1918, and the rolling farmland later became the only home the couple ever owned. They kept it as a working farm, a family place and—while he was president—a retreat where world leaders could visit away from Washington. The story reaches from the Civil War landscape nearby to D-Day and the Cold War. In the Junior Ranger book, one activity asks you to design a five-star flag: the stars once marked Eisenhower’s five-star general rank. The farm makes a presidential life feel wonderfully ordinary in some ways, and very unusual in others.",
-      "historySource": "https://www.nps.gov/eise/learn/historyculture/index.htm",
+      "historySource": "https://www.nps.gov/eise/learn/historyculture/places.htm",
       "facts": [
         {
           "text": "Dwight and Mamie Eisenhower’s Gettysburg farm was the only home they ever owned.",
@@ -2141,18 +2265,18 @@
           "checked": "2026-12-29"
         },
         {
-          "text": "The Eisenhower Junior Ranger book is designed for ages 6–12 and includes a five-star flag activity.",
-          "source": "https://www.nps.gov/eise/learn/youth.htm",
+          "text": "When the Eisenhowers bought their farm in 1950, they had been married for 34 years.",
+          "source": "https://www.nps.gov/eise/learn/historyculture/places.htm",
           "checked": "2026-12-29"
         },
         {
-          "text": "The farm grounds are open daily from sunrise to sunset; tours of the house are seasonal.",
-          "source": "https://www.nps.gov/eise/planyourvisit/hours.htm",
+          "text": "The bank barn on the Eisenhower farm dates to 1887. Ask whether you can look inside.",
+          "source": "https://www.nps.gov/eise/planyourvisit/eisenhower-farm.htm",
           "checked": "2026-12-29"
         },
         {
-          "text": "The Gettysburg farm was the only home Dwight and Mamie Eisenhower ever owned together.",
-          "source": "https://www.nps.gov/eise/learn/historyculture/index.htm",
+          "text": "The farm served as a meeting place for world leaders during Eisenhower’s presidency.",
+          "source": "https://www.nps.gov/eise/learn/historyculture/places.htm",
           "checked": "2026-12-29"
         },
         {
@@ -2175,12 +2299,12 @@
       "discover": [
         "The Eisenhower home from the public grounds",
         "A working-farm building",
-        "A view toward South Mountain",
+        "The bank barn from the grounds",
         "A five-star flag activity in the Junior Ranger book"
       ],
       "rideQuestion": "How might a quiet farm help a president make decisions about a noisy world?",
       "littleExplorer": "Count five things on the farm that are made from different materials.",
-      "explore": "Use the direct Emmitsburg Road entrance at 250 Eisenhower Farm Road. The grounds can be explored when the house is closed; check current house-tour availability before a visit. Ask for the Junior Ranger booklet at the home contact station on tour days, or at park headquarters when it is not open for tours.",
+      "explore": "Follow the park’s directions from Emmitsburg Road to on-site parking. The grounds normally open from sunrise to sunset, even when the house is closed. Check seasonal tours before visiting. Ask about the virtual tour if stairs make the second floor difficult.",
       "missions": {
         "look": "Find one farm feature that shows the property had working uses.",
         "compare": "Compare a room from the virtual house tour with a room you know.",
@@ -2196,70 +2320,76 @@
       "availability": "confirmed",
       "details": "Pick up the all-ages activity book at the visitor center or download it. The park accepts completed books by mail and returns them with a badge.",
       "source": "https://www.nps.gov/cato/learn/kidsyouth/index.htm",
-      "checked": "2026-12-28"
+      "checked": "2026-12-29"
     },
     {
       "id": "prog-angler",
       "adventure": "adv-catoctin",
       "name": "Junior Ranger Angler",
       "availability": "confirmed",
-      "details": "Download the fishing booklet. Follow the mailing instructions on the park page for this separate national award.",
-      "source": "https://www.nps.gov/cato/learn/kidsyouth/index.htm",
-      "checked": "2026-12-28"
+      "details": "Get the free fishing book at a participating site and share what you learned with staff there. The national program offers physical badges on site and a printable badge at home. Catoctin’s page also mentions mail, so check with the park before counting on that option or on local supplies.",
+      "source": "https://www.nps.gov/subjects/fishing/junior-ranger-fishing.htm",
+      "checked": "2026-12-29",
+      "more": "https://www.nps.gov/cato/learn/kidsyouth/index.htm"
     },
     {
       "id": "prog-antietam-jr",
       "adventure": "adv-antietam",
       "name": "Antietam National Battlefield Junior Ranger",
       "availability": "confirmed",
-      "details": "Print the booklet for ages 6 and under, 6–8 or 9 and up. Show your work to a ranger or volunteer at the visitor center for a badge.",
+      "details": "Choose the youngest, ages 6–8 or ages 9+ booklet. For ages 9+, complete any five activities. Show your work at the visitor center information desk for review by a ranger or volunteer. The 6–8 and 9+ books describe both a certificate and a badge.",
       "source": "https://www.nps.gov/anti/learn/kidsyouth/junior-ranger.htm",
-      "checked": "2026-12-28"
+      "checked": "2026-12-29",
+      "more": "https://www.nps.gov/anti/learn/kidsyouth/upload/Jr-Ranger-Booklet-2023-section-508.pdf"
     },
     {
       "id": "prog-co-canal-jr",
       "adventure": "adv-co-canal",
       "name": "C&O Canal Junior Ranger",
       "availability": "confirmed",
-      "details": "Choose the English or Spanish book. An adult can send pictures of the finished pages by email or mail the book to request a signed certificate and badge.",
+      "details": "Pick up, request or download an English or Spanish book. The English guide lists five activities for ages 6 and under, eight for ages 7–9 and ten for ages 10+. Ask an adult to email photos of the completed pages or mail the book for a signed certificate and badge.",
       "source": "https://www.nps.gov/choh/learn/kidsyouth/junior-ranger.htm",
-      "checked": "2026-12-28"
+      "checked": "2026-12-29",
+      "more": "https://www.nps.gov/choh/learn/kidsyouth/upload/C-O-Canal-Junior-Ranger-Book_English_Accessible.pdf"
     },
     {
       "id": "prog-harpers-jr",
       "adventure": "adv-harpers-ferry",
       "name": "Harpers Ferry Junior Ranger",
       "availability": "confirmed",
-      "details": "The NPS booklet is available free at the park Visitor Center and Information Center, and online. The page does not confirm a physical badge, certificate or redemption process; check with a ranger.",
+      "details": "Find the free booklet at the Visitor Center, Information Center or online. For Apprentice, complete all the A activities. Journeyman adds the J activities. Master takes on the whole book. There’s a certificate and a place for a ranger’s signature at the back. Ask about badge availability and how to have your work checked.",
       "source": "https://www.nps.gov/hafe/learn/kidsyouth/beajuniorranger.htm",
-      "checked": "2026-12-28"
+      "checked": "2026-12-29",
+      "more": "https://home.nps.gov/hafe/learn/kidsyouth/upload/HAFE_JuniorRangerBooklet_508Compliant-final.pdf#page=23"
     },
     {
       "id": "prog-greatfalls-jr",
       "adventure": "adv-great-falls",
       "name": "Great Falls Park Junior Ranger",
       "availability": "confirmed",
-      "details": "Choose the Great Falls book from the Parkway collection. Return it to staff or mail it for a badge and certificate.",
+      "details": "Finish both specially marked pages and at least five more activities. Bring your book to a Great Falls ranger or mail it with a return address to Parkway headquarters. The Parkway offers a badge and certificate. The book also mentions a special button for finishing everything.",
       "source": "https://www.nps.gov/gwmp/learn/kidsyouth/beajuniorranger.htm",
-      "checked": "2026-12-28"
+      "checked": "2026-12-29",
+      "more": "https://www.nps.gov/gwmp/learn/kidsyouth/upload/GRFA_Junior_Ranger_Booklet_WEB_05062024_508c.pdf"
     },
     {
       "id": "prog-shenandoah-jr",
       "adventure": "adv-shenandoah",
       "name": "Shenandoah National Park Junior Ranger",
       "availability": "confirmed",
-      "details": "Ages 7–12 with an adult. Pick up a book at Byrd or Dickey Ridge. Do Arrowhead Adventures and five more pages, attend a ranger program, get a signature and return for review.",
+      "details": "The free book is designed for ages 7–12. Pick it up at Dickey Ridge or Byrd. Finish Arrowhead Adventures and five more pages. Attend a ranger program with an adult, write what you learned and ask the ranger to sign. If none runs during your visit, the park allows a virtual program for this step. Take your book to either center or the mobile visitor center for review, or mail it with a return address. The final step is the pledge and badge.",
       "source": "https://www.nps.gov/shen/learn/kidsyouth/junior-ranger.htm",
-      "checked": "2026-12-28"
+      "checked": "2026-12-29",
+      "more": "https://www.nps.gov/shen/planyourvisit/visitorcenters.htm"
     },
     {
       "id": "prog-shen-virtual",
       "adventure": "adv-shenandoah",
       "name": "Shenandoah Virtual Junior Ranger",
       "availability": "confirmed",
-      "details": "Finish the online activities and virtual pledge for a printable souvenir. This digital activity is separate from the in-person badge.",
+      "details": "For the separate online challenge, complete the activities and virtual swearing-in to download a digital badge. This is different from the physical booklet award.",
       "source": "https://www.nps.gov/articles/000/shen-virtual-jr-ranger.htm",
-      "checked": "2026-12-28"
+      "checked": "2026-12-29"
     },
     {
       "id": "prog-gettysburg",
@@ -2268,7 +2398,7 @@
       "availability": "confirmed",
       "details": "Ask at the visitor center information desk for the Activity Guide for Junior Ranger Candidates. Complete at least three of seven activities during your park visit and return it for ranger review. The NPS confirms a patch and certificate.",
       "source": "https://www.nps.gov/gett/learn/kidsyouth/beajuniorranger.htm",
-      "checked": "2026-12-28"
+      "checked": "2026-12-29"
     },
     {
       "id": "prog-mchenry",
@@ -2277,23 +2407,23 @@
       "availability": "confirmed",
       "details": "Download the activity booklet and bring it completed to the fort for your badge. Check for paper copies before you go.",
       "source": "https://www.nps.gov/fomc/planyourvisit/justforkids.htm",
-      "checked": "2026-12-28"
+      "checked": "2026-12-29"
     },
     {
       "id": "prog-banner",
       "adventure": "adv-fort-mchenry",
       "name": "Star-Spangled Banner Trail",
       "availability": "confirmed",
-      "details": "Follow the trail’s separate online activities about the flag and Chesapeake Bay. See the submission instructions for ranger review.",
+      "details": "Download the Star-Spangled Banner Trail booklet. Complete the pages for your age and have an adult mail them with your signed pledge. A ranger will mail a trail badge, separate from the fort’s badge.",
       "source": "https://www.nps.gov/thingstodo/star-spangled-banner-trail-junior-ranger.htm",
-      "checked": "2026-12-28"
+      "checked": "2026-12-29"
     },
     {
       "id": "prog-rockcreek-basic",
       "adventure": "adv-rock-creek",
       "name": "Basic Junior Ranger",
       "availability": "confirmed",
-      "details": "The NPS lists Basic (designed ages 5–8) and Advanced (designed ages 9–12+) books. Another NPS youth page conflicts on ages and mail. The Nature Center and Planetarium is closed for remediation; the current program page says books are picked up at visitor centers but does not identify an open alternative. Confirm availability before making this a program-dependent visit.",
+      "details": "The park suggests the Basic book for younger explorers. One page says under 8 and another says 5–8. They also disagree about mailing books. The Nature Center and Planetarium is closed until further notice. Ask the park which open desk has books before you go.",
       "source": "https://www.nps.gov/rocr/learn/kidsyouth/index.htm",
       "checked": "2026-12-29",
       "more": "https://www.nps.gov/rocr/planyourvisit/conditions.htm"
@@ -2301,9 +2431,9 @@
     {
       "id": "prog-rockcreek-adv",
       "adventure": "adv-rock-creek",
-      "name": "Rock Creek Junior Ranger",
+      "name": "Advanced Junior Ranger",
       "availability": "confirmed",
-      "details": "The NPS lists Basic (designed ages 5–8) and Advanced (designed ages 9–12+) books. Another NPS youth page conflicts on age guidance and mail. The Nature Center and Planetarium is closed for remediation; the current program page says books are picked up at visitor centers but does not identify an open alternative. Confirm availability before making this program-dependent visit. Both age books share one collectible in this passport.",
+      "details": "The Advanced book is suggested for ages 9–12+ here and 8+ on the park’s other youth page. This page calls for visitor-center pickup. Confirm pickup and the award with staff. Both books share one award slot here.",
       "source": "https://www.nps.gov/rocr/learn/kidsyouth/junior-ranger.htm",
       "checked": "2026-12-29",
       "more": "https://www.nps.gov/rocr/planyourvisit/conditions.htm"
@@ -2313,9 +2443,10 @@
       "adventure": "adv-prince-william",
       "name": "Prince William Forest Park Junior Ranger",
       "availability": "confirmed",
-      "details": "All ages can print the workbook or pick one up at the visitor center. Mailing the finished book is an option for the badge.",
+      "details": "Ask at the visitor center or print the workbook. Try as many activities as you can. The book suggests four or more through age 7 and six or more for ages 8+. Return to take the oath for a badge and signed certificate. The park also accepts mailed books for a badge.",
       "source": "https://www.nps.gov/prwi/learn/kidsyouth/junior-ranger.htm",
-      "checked": "2026-12-28"
+      "checked": "2026-12-29",
+      "more": "https://www.nps.gov/prwi/learn/kidsyouth/upload/2023-Junior-Ranger-PRWI_508.pdf"
     },
     {
       "id": "prog-manassas-jr",
@@ -2324,25 +2455,27 @@
       "availability": "confirmed",
       "details": "Pick up the booklet at the Henry Hill Visitor Center. Bring it back to the front desk for the pledge and badge.",
       "source": "https://www.nps.gov/mana/learn/kidsyouth/index.htm",
-      "checked": "2026-12-28"
+      "checked": "2026-12-29"
     },
     {
       "id": "prog-chesapeake",
       "adventure": "adv-chesapeake",
-      "name": "Chesapeake Trail Junior Ranger",
+      "name": "Captain John Smith Chesapeake National Historic Trail Junior Ranger",
       "availability": "confirmed",
-      "details": "The NPS offers a trailwide book and a separate Susquehanna River book for the Zimmerman Center. Both can be downloaded or picked up at the named location; completed work can be submitted by mail or email. The NPS confirms a physical patch and certificate. This is the Captain John Smith Trail program, distinct from the separate Chesapeake Bay thematic booklet.",
+      "details": "Choose the trailwide book or the Susquehanna River scavenger hunt at the Zimmerman Center in Wrightsville. Both list five activities for ages 6–7, nine for 8–9 and twelve for 10–12. The local book allows drop-off at the center. An adult can also submit by mail or email with a return address for a badge.",
       "source": "https://www.nps.gov/cajo/learn/kidsyouth/junior-ranger.htm",
-      "checked": "2026-12-28"
+      "checked": "2026-12-29",
+      "more": "https://www.nps.gov/cajo/learn/kidsyouth/upload/JuniorRanger_Zimmerman_Sep2021-508.pdf"
     },
     {
       "id": "prog-hampton-jr",
       "adventure": "adv-hampton",
       "name": "Hampton National Historic Site Junior Ranger",
       "availability": "confirmed",
-      "details": "Download the booklet before visiting. A grown-up can submit the finished pages digitally to request a badge by mail.",
+      "details": "Download the book before visiting. The park accepts digital submissions and can mail a badge once per person per calendar year. Keep your own copy because the park does not return completed books.",
       "source": "https://www.nps.gov/hamp/learn/kidsyouth/index.htm",
-      "checked": "2026-12-28"
+      "checked": "2026-12-29",
+      "more": "https://www.nps.gov/thingstodo/mansion-tours.htm"
     },
     {
       "id": "prog-monocacy",
@@ -2351,52 +2484,55 @@
       "availability": "confirmed",
       "details": "Complete five activities. Pick up a booklet at the Visitor Center or request one by email, then mail the completed booklet. NPS says it will return the reviewed booklet with a signed, stamped certificate and a badge.",
       "source": "https://www.nps.gov/mono/learn/kidsyouth/beajuniorranger.htm",
-      "checked": "2026-12-28"
+      "checked": "2026-12-29"
     },
     {
       "id": "prog-lil",
       "adventure": "adv-glen-echo",
       "name": "Lil’ Junior Ranger",
       "availability": "confirmed",
-      "details": "This is Glen Echo Park’s separate Lil’ Junior Ranger activity for ages 3–6. The NPS confirms a badge and certificate, with booklets and award pickup on site, at Parkway headquarters, or by mail after completion. It is distinct from Glen Echo’s Civil Rights Junior Ranger program.",
+      "details": "The Lil’ Junior Ranger book is designed for ages 3–6. Complete all its activities for a badge and certificate. Ask at Glen Echo or Parkway headquarters, or download the book. Mail review is also available.",
       "source": "https://www.nps.gov/glec/learn/kidsyouth/beajuniorranger.htm",
-      "checked": "2026-12-28"
+      "checked": "2026-12-29",
+      "more": "https://www.nps.gov/glec/learn/kidsyouth/upload/Lil-Junior-Ranger-Activity-Book-Final-Draft-1-1-508-2.pdf"
     },
     {
       "id": "prog-rights",
       "adventure": "adv-glen-echo",
       "name": "Civil Rights Junior Ranger",
       "availability": "confirmed",
-      "details": "This separate Glen Echo booklet explores the park’s Civil Rights history. The NPS confirms it earns a distinct Civil Rights Junior Ranger badge. A booklet can be picked up at the park or Parkway headquarters, downloaded, and completed work can be mailed.",
+      "details": "Explore the 1960 protests with the Civil Rights booklet. Complete every activity and be ready to share what you learned. Return it to a ranger or by mail for the Civil Rights badge and certificate.",
       "source": "https://www.nps.gov/glec/learn/kidsyouth/beajuniorranger.htm",
-      "checked": "2026-12-28"
+      "checked": "2026-12-29",
+      "more": "https://www.nps.gov/glec/learn/kidsyouth/upload/CR-Jr-Ranger-Booklet_Final-2-508.pdf"
     },
     {
       "id": "prog-wolf",
       "adventure": "adv-wolf-trap",
       "name": "Wolf Trap Junior Ranger",
       "availability": "confirmed",
-      "details": "Ask at the ranger station. Finish the half of the booklet for your age. The park offers a badge or patch. Record the one you receive.",
+      "details": "Pick up a free booklet at the ranger station or ask at the meadow kiosk on Children’s Theatre performance days. Complete the half for your age to earn a patch or badge.",
       "source": "https://www.nps.gov/wotr/learn/kidsyouth/junior-ranger.htm",
-      "checked": "2026-12-28"
+      "checked": "2026-12-29"
     },
     {
       "id": "prog-greenbelt",
       "adventure": "adv-greenbelt",
       "name": "Greenbelt Park Junior Ranger",
       "availability": "confirmed",
-      "details": "Ages 5 and up can get the free booklet near the campground at the ranger station. Ask which award is available.",
+      "details": "The free booklet is listed for ages 5 and up. Pick it up at the ranger station near the campground. The park offers a patch or a badge.",
       "source": "https://www.nps.gov/thingstodo/junior-ranger-booklet-free.htm",
-      "checked": "2026-12-28"
+      "checked": "2026-12-29"
     },
     {
       "id": "prog-keaq",
       "adventure": "adv-kenilworth",
       "name": "Kenilworth Aquatic Gardens Junior Ranger",
       "availability": "confirmed",
-      "details": "Ask for the book at the visitor center. Try the puzzles and scavenger hunt, then bring your work back for a ranger to review.",
-      "source": "https://www.nps.gov/thingstodo/nace-junior-ranger.htm",
-      "checked": "2026-12-28"
+      "details": "Pick up a booklet at the visitor center or contact the park for one by mail. Try the puzzles, picture games and scavenger hunts, then hand your work to a ranger at the visitor center for a badge.",
+      "source": "https://www.nps.gov/keaq/planyourvisit/ranger-programs.htm",
+      "checked": "2026-12-29",
+      "more": "https://www.nps.gov/thingstodo/nace-junior-ranger.htm"
     },
     {
       "id": "prog-fowa",
@@ -2405,16 +2541,17 @@
       "availability": "confirmed",
       "details": "Ask for the park booklet at the visitor center or contact the park to request one by mail. Check the activity requirements and award with staff.",
       "source": "https://www.nps.gov/thingstodo/nace-junior-ranger.htm",
-      "checked": "2026-12-28"
+      "checked": "2026-12-29",
+      "more": "https://www.nps.gov/fowa/learn/kidsyouth/index.htm"
     },
     {
       "id": "prog-appa-jr",
       "adventure": "adv-appa",
       "name": "A.T. Adventure Guide",
       "availability": "confirmed",
-      "details": "The NPS lists the Harpers Ferry A.T. Adventure Guide as a Junior Ranger program. The authorized Appalachian Trail Conservancy visitor center confirms the guide can be downloaded and completed to earn an A.T. Junior Ranger badge. It also documents one Passport to Your National Parks cancellation and two Appalachian Trail Passport stamps. Keep this distinct from Harpers Ferry NHP.",
+      "details": "Start with activities 1 and 2. The guide suggests adding 3–5 for young children or 5–9 for teens. Take your work to the Appalachian Trail Conservancy in Harpers Ferry. The guide lists a badge or patch and the center describes a badge. This is separate from the Harpers Ferry park booklet.",
       "source": "https://www.nps.gov/appa/learn/kidsyouth/beajuniorranger.htm",
-      "checked": "2026-12-28",
+      "checked": "2026-12-29",
       "more": "https://appalachiantrail.org/experience/visit-us/harpers-ferry-visitor-center/"
     },
     {
@@ -2422,9 +2559,9 @@
       "adventure": "adv-cebe",
       "name": "Cedar Creek & Belle Grove Junior Ranger",
       "availability": "confirmed",
-      "details": "Ask for the all-ages book and return it to the national park visitor center. The park also offers mail review and an online activity.",
+      "details": "Get a free booklet at the national park visitor center or request one by email. Follow its instructions and return it to a ranger there or by mail for a badge. The separate online activity ends with a paper badge you print and cut out.",
       "source": "https://www.nps.gov/thingstodo/cebe-be-a-junior-ranger.htm",
-      "checked": "2026-12-28",
+      "checked": "2026-12-29",
       "more": "https://www.nps.gov/articles/000/online-junior-ranger-cedar-creek-and-belle-grove-national-historical-park.htm"
     },
     {
@@ -2441,37 +2578,39 @@
       "adventure": "adv-gwmp",
       "name": "George Washington Memorial Parkway Junior Ranger",
       "availability": "confirmed",
-      "details": "The NPS advertises ten distinct site books and badges. The current page links five books directly: Parkway, Great Falls, Fort Hunt, Glen Echo Civil Rights and Glen Echo Lil’ Junior Ranger. Obtain and complete a site’s own book; hand it in or mail it to headquarters. Do not treat every Parkway stop as a separate program.",
+      "details": "Choose the Parkway book itself. Ages 6–9 complete at least five pages and ages 10+ at least eight. Share your work and return the book to a ranger at a park in the book or mail it to headquarters for review. Several sites also have their own books.",
       "source": "https://www.nps.gov/gwmp/learn/kidsyouth/beajuniorranger.htm",
-      "checked": "2026-12-29"
+      "checked": "2026-12-29",
+      "more": "https://www.nps.gov/gwmp/learn/kidsyouth/upload/GWMP_Junior_Ranger_Booklet_WEB_FINAL_508_03082024.pdf"
     },
     {
       "id": "prog-hunt-jr",
       "adventure": "adv-hunt",
       "name": "Fort Hunt Park Junior Ranger",
       "availability": "confirmed",
-      "details": "Download the Fort Hunt activity book from the parkway list. Arrange review with park staff or mail the book to headquarters. This badge is separate from the general parkway award.",
+      "details": "Use the Fort Hunt booklet. Complete three activities through age 6, five at 7–8, seven at 9–10 or the whole book at 11+. Mail it to Parkway headquarters, or ask staff about in-person review.",
       "source": "https://www.nps.gov/gwmp/learn/kidsyouth/beajuniorranger.htm",
-      "checked": "2026-12-28"
+      "checked": "2026-12-29",
+      "more": "https://home.nps.gov/gwmp/learn/kidsyouth/upload/Fort-Hunt-508-2021-2.pdf"
     },
     {
       "id": "prog-this-jr",
       "adventure": "adv-this",
       "name": "Theodore Roosevelt Island Junior Ranger",
       "availability": "confirmed",
-      "details": "The NPS says visitors can earn a Junior Ranger badge by completing the Theodore Roosevelt Island book. Its youth page does not give current pickup or award handoff instructions; check with the Parkway before relying on a particular desk.",
+      "details": "Download the island booklet. Do three activities at ages 5–6, five at 7–8, seven at 9–10 or all at 11+. The book directs you to mail it to Parkway headquarters for a badge.",
       "source": "https://www.nps.gov/this/learn/kidsyouth/index.htm",
-      "checked": "2026-12-28",
-      "more": "https://www.nps.gov/glec/learn/kidsyouth/beajuniorranger.htm"
+      "checked": "2026-12-29",
+      "more": "https://www.nps.gov/this/learn/kidsyouth/upload/TRI-508-reduced-2.pdf"
     },
     {
       "id": "prog-arho-jr",
       "adventure": "adv-arho",
       "name": "Arlington House Junior Ranger",
       "availability": "confirmed",
-      "details": "Take the Arlington House activity book to a park ranger for review and a Junior Ranger badge. Check the memorial’s own visitor information for access.",
+      "details": "The booklet asks ages 7–8 to complete three activities and ages 9–11 to complete four. Show your work to a park ranger for a badge. Use the map in the book to find the activity stops.",
       "source": "https://www.nps.gov/arho/learn/kidsyouth/upload/ARHO_Junior_Ranger_Booklet_WEB_508.pdf#page=2",
-      "checked": "2026-12-28"
+      "checked": "2026-12-29"
     },
     {
       "id": "prog-whho-jr",
@@ -2480,7 +2619,7 @@
       "availability": "confirmed",
       "details": "Ask at the visitor center desk. Complete at least four activities and share something you learned there for a badge and a certificate you can stamp.",
       "source": "https://www.nps.gov/whho/learn/kidsyouth/index.htm",
-      "checked": "2026-12-28"
+      "checked": "2026-12-29"
     },
     {
       "id": "prog-foth-jr",
@@ -2489,17 +2628,18 @@
       "availability": "confirmed",
       "details": "Ask a ranger for the activity book or request it ahead. Explore the museum, theatre and Petersen House as available. Share your answers and take the pledge with a ranger.",
       "source": "https://www.nps.gov/foth/learn/kidsyouth/kidsyouth.htm",
-      "checked": "2026-12-28",
+      "checked": "2026-12-29",
       "more": "https://www.nps.gov/foth/planyourvisit/index.htm"
     },
     {
       "id": "prog-nama-jr",
       "adventure": "adv-nama",
-      "name": "National Mall & Memorial Parks Junior Ranger activities",
+      "name": "National Mall and Memorial Parks Junior Ranger",
       "availability": "confirmed",
-      "details": "The NPS overview describes several activities and points to a virtual scavenger hunt, Ford’s Theatre, and Belmont-Paul. It does not currently provide a general National Mall physical booklet or a verified parkwide award handoff. The separate Belmont-Paul Junior Suffragist record is not part of this destination. Treat the activity as NPS Junior Ranger content; do not assume a physical award.",
-      "source": "https://www.nps.gov/nama/learn/kidsyouth/beajuniorranger.htm",
-      "checked": "2026-12-29"
+      "details": "Ask for the National Mall booklet at the information window of the Martin Luther King, Jr. Memorial bookstore. It includes activities about the memorial and other places on the Mall. NPS describes a National Mall and Memorial Parks badge. Check current supplies and where to return your work before you start.",
+      "source": "https://www.nps.gov/articles/000/getaway-mlkm.htm",
+      "checked": "2026-12-29",
+      "more": "https://www.nps.gov/mlkm/planyourvisit/things2do.htm"
     },
     {
       "id": "prog-frdo-jr",
@@ -2508,7 +2648,7 @@
       "availability": "confirmed",
       "details": "Choose at least eight activities and return the booklet to the visitor center for a pledge and badge. The park also accepts work by email or post.",
       "source": "https://www.nps.gov/frdo/learn/kidsyouth/index.htm",
-      "checked": "2026-12-28"
+      "checked": "2026-12-29"
     },
     {
       "id": "prog-mamc-jr",
@@ -2517,7 +2657,7 @@
       "availability": "confirmed",
       "details": "Pick up or request the Council House booklet. Have an adult mail the finished book to the address on the program page for the signed certificate and badge.",
       "source": "https://home.nps.gov/mamc/learn/kidsyouth/beajuniorranger.htm",
-      "checked": "2026-12-28",
+      "checked": "2026-12-29",
       "more": "https://www.nps.gov/thingstodo/nace-junior-ranger.htm"
     },
     {
@@ -2527,25 +2667,27 @@
       "availability": "confirmed",
       "details": "Download the site booklet. Ask an adult to email or mail the finished work to the park for a badge and certificate. You can finish away from the house.",
       "source": "https://www.nps.gov/cawo/learn/kidsyouth/index.htm",
-      "checked": "2026-12-28"
+      "checked": "2026-12-29"
     },
     {
       "id": "prog-clba-jr",
       "adventure": "adv-clba",
       "name": "Traveling Clara Barton",
       "availability": "confirmed",
-      "details": "Gather the marks of all six listed sites in person or by mail. Return the traveler and worksheet to Clara Barton NHS. This Civil War award may take several outings.",
-      "source": "https://www.nps.gov/clba/learn/kidsyouth/travelingcb.htm",
-      "checked": "2026-12-28"
+      "details": "Color your paper traveler. Collect stamps in person or by mail from Fairfax Station Railroad Museum, Antietam, Fredericksburg and Spotsylvania, the Missing Soldiers Office Museum, Andersonville and Clara Barton National Historic Site. Return the traveler and Civil War worksheet to Clara Barton NHS in person or by mail for a badge. Check addresses and access first.",
+      "source": "https://home.nps.gov/clba/learn/kidsyouth/travelingcb.htm",
+      "checked": "2026-12-29",
+      "more": "https://www.nps.gov/clba/upload/travelingcb-508-2.pdf"
     },
     {
       "id": "prog-eise-jr",
       "adventure": "adv-eisenhower",
       "name": "Eisenhower National Historic Site Junior Ranger",
       "availability": "confirmed",
-      "details": "The NPS offers an on-site booklet designed for ages 6–12. It explores Dwight and Mamie Eisenhower, the Gettysburg farm, a five-star flag, the home and D-Day. Request a booklet by email; pickup is at the home contact station on tour days and park headquarters when it is not open for tours. The page does not state a badge or patch handoff, so confirm the award with the park.",
+      "details": "The booklet for ages 6–12 explores the farm, the house and D-Day. Design a five-star flag and compare rooms. Try the visitor contact station on house tour days. On other days, try ringing the headquarters doorbell. Staff can help if available. An adult can request a book by email. Ask staff about the award.",
       "source": "https://www.nps.gov/eise/learn/youth.htm",
-      "checked": "2026-12-29"
+      "checked": "2026-12-29",
+      "more": "https://www.nps.gov/thingstodo/eisenhower-junior-ranger-program.htm"
     }
   ],
   "collectibles": [
@@ -2557,7 +2699,7 @@
       "status": "confirmed",
       "source": "https://www.nps.gov/cato/planyourvisit/cognitive-learning-disabilities.htm",
       "checked": "2026-12-29",
-      "details": "Look for the stamp station inside the visitor center on Park Central Road."
+      "details": "Look for the Passport stamp station inside the visitor center."
     },
     {
       "id": "anti-stamp",
@@ -2591,7 +2733,10 @@
       "adventure": "adv-great-falls",
       "type": "stamp",
       "name": "Passport cancellation",
-      "status": "unknown"
+      "status": "confirmed",
+      "source": "https://www.nps.gov/gwmp/planyourvisit/passport_stamps.htm",
+      "details": "The Parkway lists a Great Falls design at headquarters on weekdays. Great Falls Park also has a selection of Parkway cancellations.",
+      "checked": "2026-12-29"
     },
     {
       "id": "shen-stamp",
@@ -2605,14 +2750,20 @@
       "adventure": "adv-gettysburg",
       "type": "stamp",
       "name": "Passport cancellation",
-      "status": "unknown"
+      "status": "confirmed",
+      "source": "https://www.nps.gov/gett/planyourvisit/conditions.htm",
+      "details": "Ask at the Museum and Visitor Center information desk. It has both the Gettysburg and Eisenhower cancellations.",
+      "checked": "2026-12-29"
     },
     {
       "id": "fomc-stamp",
       "adventure": "adv-fort-mchenry",
       "type": "stamp",
       "name": "Passport cancellation",
-      "status": "unknown"
+      "status": "confirmed",
+      "source": "https://www.nps.gov/fomc/planyourvisit/justforkids.htm",
+      "details": "Look for Passport stamps at the fort’s visitor center.",
+      "checked": "2026-12-29"
     },
     {
       "id": "rocr-stamp",
@@ -2620,7 +2771,7 @@
       "type": "stamp",
       "name": "Rock Creek Passport cancellation",
       "status": "confirmed",
-      "details": "Try Old Stone House or Peirce Mill when open. The Nature Center is closed for repairs. Each stop has a different selection.",
+      "details": "Try Old Stone House or Peirce Mill when open. The Nature Center is closed for remediation. Each stop has a different selection.",
       "source": "https://www.nps.gov/rocr/planyourvisit/passportstamps.htm",
       "checked": "2026-12-29"
     },
@@ -2643,7 +2794,10 @@
       "adventure": "adv-chesapeake",
       "type": "stamp",
       "name": "Passport cancellation",
-      "status": "unknown"
+      "status": "confirmed",
+      "source": "https://www.nps.gov/gwmp/planyourvisit/passport_stamps.htm",
+      "details": "The Parkway lists a Captain John Smith Chesapeake National Historic Trail stamp at its headquarters in McLean on weekdays. Check separately before expecting one at the Zimmerman Center in Pennsylvania.",
+      "checked": "2026-12-29"
     },
     {
       "id": "hamp-stamp",
@@ -2664,7 +2818,10 @@
       "adventure": "adv-glen-echo",
       "type": "stamp",
       "name": "Passport cancellation",
-      "status": "unknown"
+      "status": "confirmed",
+      "source": "https://www.nps.gov/glec/planyourvisit/passport-stamp-locations.htm",
+      "details": "Find the NPS desk in the first-floor lobby of the Arcade Building. The desk also has Clara Barton Parkway and Clara Barton National Historic Site designs.",
+      "checked": "2026-12-29"
     },
     {
       "id": "wotr-stamp",
@@ -2685,7 +2842,10 @@
       "adventure": "adv-kenilworth",
       "type": "stamp",
       "name": "Passport cancellation",
-      "status": "unknown"
+      "status": "confirmed",
+      "source": "https://www.nps.gov/keaq/learn/kidsyouth/index.htm",
+      "details": "NPS confirms Passport stamps at the gardens. Ask staff where the stamp station is on your visit.",
+      "checked": "2026-12-29"
     },
     {
       "id": "fowa-stamp",
@@ -2804,7 +2964,7 @@
       "program": "prog-rockcreek-adv",
       "type": "badge",
       "name": "Rock Creek Junior Ranger",
-      "status": "confirmed"
+      "status": "unknown"
     },
     {
       "id": "forest-badge",
@@ -2926,7 +3086,7 @@
       "name": "Junior Ranger",
       "status": "confirmed",
       "source": "https://home.nps.gov/hafe/learn/kidsyouth/upload/HAFE_JuniorRangerBooklet_508Compliant-final.pdf#page=23",
-      "checked": "2026-12-28"
+      "checked": "2026-12-29"
     },
     {
       "id": "appa-jr-choice",
@@ -2936,7 +3096,7 @@
       "name": "Appalachian Trail",
       "program": "prog-appa-jr",
       "source": "https://www.nps.gov/appa/learn/kidsyouth/upload/AT_HAFE_Adventure_Guide-2.pdf#page=18",
-      "checked": "2026-12-28"
+      "checked": "2026-12-29"
     },
     {
       "id": "appa-passport-stamp",
@@ -3041,7 +3201,10 @@
       "adventure": "adv-hunt",
       "type": "stamp",
       "name": "Passport",
-      "status": "unknown"
+      "status": "confirmed",
+      "source": "https://www.nps.gov/gwmp/planyourvisit/passport_stamps.htm",
+      "details": "The Parkway lists Fort Hunt and P.O. Box 1142 stamps at Parkway headquarters on weekdays. Check before visiting the park itself for a stamp.",
+      "checked": "2026-12-29"
     },
     {
       "id": "this-jr-badge",
@@ -3056,7 +3219,10 @@
       "adventure": "adv-this",
       "type": "stamp",
       "name": "Passport",
-      "status": "unknown"
+      "status": "confirmed",
+      "source": "https://www.nps.gov/gwmp/planyourvisit/passport_stamps.htm",
+      "details": "The island cancellation is listed at Parkway headquarters on weekdays. Ask before counting on a stamp on the island.",
+      "checked": "2026-12-29"
     },
     {
       "id": "arho-jr-badge",
@@ -3071,7 +3237,10 @@
       "adventure": "adv-arho",
       "type": "stamp",
       "name": "Passport",
-      "status": "unknown"
+      "status": "confirmed",
+      "source": "https://www.nps.gov/gwmp/planyourvisit/passport_stamps.htm",
+      "details": "The Parkway lists an Arlington House design at headquarters on weekdays. Arlington House and the cemetery visitor center also carry a selection of stamps.",
+      "checked": "2026-12-29"
     },
     {
       "id": "whho-jr-badge",
@@ -3107,7 +3276,7 @@
       "name": "Junior Ranger",
       "program": "prog-foth-jr",
       "source": "https://www.nps.gov/foth/planyourvisit/index.htm",
-      "checked": "2026-12-28"
+      "checked": "2026-12-29"
     },
     {
       "id": "foth-passport-stamp",
@@ -3120,9 +3289,11 @@
       "id": "nama-jr-badge",
       "adventure": "adv-nama",
       "type": "badge",
-      "status": "unknown",
-      "name": "National Mall Junior Ranger physical award (unverified)",
-      "program": "prog-nama-jr"
+      "status": "confirmed",
+      "name": "National Mall Junior Ranger",
+      "program": "prog-nama-jr",
+      "source": "https://www.nps.gov/articles/000/getaway-mlkm.htm",
+      "checked": "2026-12-29"
     },
     {
       "id": "nama-passport-stamp",
@@ -3205,7 +3376,10 @@
       "adventure": "adv-clba",
       "type": "stamp",
       "name": "Passport",
-      "status": "unknown"
+      "status": "confirmed",
+      "source": "https://www.nps.gov/glec/planyourvisit/passport-stamp-locations.htm",
+      "details": "For the historic site cancellation, try the NPS desk in the Arcade Building at neighboring Glen Echo Park. This is separate from the traveler activity.",
+      "checked": "2026-12-29"
     },
     {
       "id": "eise-jr-badge",
@@ -3213,7 +3387,7 @@
       "program": "prog-eise-jr",
       "type": "badge",
       "status": "unknown",
-      "name": "Junior Ranger award (type unverified)"
+      "name": "Junior Ranger"
     },
     {
       "id": "eise-passport-stamp",
@@ -3234,6 +3408,56 @@
       "details": "Look for the memorial design beside the President’s Park stamp at the White House Visitor Center information desk.",
       "source": "https://www.nps.gov/whho/learn/kidsyouth/index.htm",
       "checked": "2026-12-29"
+    },
+    {
+      "id": "antietam-jr-certificate",
+      "adventure": "adv-antietam",
+      "program": "prog-antietam-jr",
+      "type": "certificate",
+      "name": "Junior Ranger",
+      "status": "confirmed",
+      "source": "https://www.nps.gov/anti/learn/kidsyouth/upload/Jr-Ranger-Booklet-2023-section-508.pdf",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "forest-certificate",
+      "adventure": "adv-prince-william",
+      "program": "prog-forest",
+      "type": "certificate",
+      "name": "Junior Ranger",
+      "status": "confirmed",
+      "source": "https://www.nps.gov/prwi/learn/kidsyouth/upload/2023-Junior-Ranger-PRWI_508.pdf",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "rights-certificate",
+      "adventure": "adv-glen-echo",
+      "program": "prog-rights",
+      "type": "certificate",
+      "name": "Civil Rights Junior Ranger",
+      "status": "confirmed",
+      "source": "https://www.nps.gov/glec/learn/kidsyouth/upload/CR-Jr-Ranger-Booklet_Final-2-508.pdf",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "lil-certificate",
+      "adventure": "adv-glen-echo",
+      "program": "prog-lil",
+      "type": "certificate",
+      "name": "Lil’ Junior Ranger",
+      "status": "confirmed",
+      "source": "https://www.nps.gov/glec/learn/kidsyouth/upload/Lil-Junior-Ranger-Activity-Book-Final-Draft-1-1-508-2.pdf",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "arho-jr-certificate",
+      "adventure": "adv-arho",
+      "program": "prog-arho-jr",
+      "type": "certificate",
+      "name": "Junior Ranger",
+      "status": "confirmed",
+      "source": "https://www.nps.gov/arho/learn/kidsyouth/upload/ARHO_Junior_Ranger_Booklet_WEB_508.pdf",
+      "checked": "2026-12-29"
     }
   ],
   "supplementalPrograms": [
@@ -3251,7 +3475,7 @@
       "name": "Junior Cave Scientist",
       "classification": "national-thematic",
       "availability": "confirmed",
-      "details": "The NPS booklet has activities marked for ages 5–7, 8–11 and 12+. Complete the booklet and pledge; the program page confirms a badge and certificate and gives current mail-in instructions. No local cave visit is implied.",
+      "details": "The book asks for at least one activity for each year of your age. Symbols suggest activities for ages 5–7, 8–11 and 12+. Take the pledge with a ranger or educator. The program page describes the certificate and how an adult can request a badge by mail.",
       "source": "https://www.nps.gov/subjects/caves/junior-cave-scientist-program.htm",
       "checked": "2026-12-29"
     },
@@ -3260,7 +3484,7 @@
       "name": "Junior Ranger Night Explorer",
       "classification": "national-thematic",
       "availability": "confirmed",
-      "details": "The current NPS page offers an at-home booklet and a digital high-five. It does not promise a physical badge, so this activity stays outside physical-award totals.",
+      "details": "Designed for ages 5–12. Download the booklet, do as much as you can, then sign it. A ranger can sign too. The online reward is a digital high five.",
       "source": "https://www.nps.gov/subjects/nightskies/juniorrangernight.htm",
       "checked": "2026-12-29"
     },
@@ -3269,7 +3493,7 @@
       "name": "Chesapeake Bay Junior Ranger",
       "classification": "national-thematic",
       "availability": "pending",
-      "details": "A 2021 NPS booklet is described as offering a badge and certificate by submission, but the booklet could not be opened for a current review. Keep on the research watchlist; do not count an award as available.",
+      "details": "The 2021 booklet asks you to do as many activities as you can and have an adult or ranger sign the certificate. It lists mail and email options for a badge and certificate. Have an adult check that the office still accepts submissions before sending personal information.",
       "source": "https://www.nps.gov/locations/chesapeakebaywatershed/upload/Chesapeake-Bay-Junior-Ranger-August2021.pdf",
       "checked": "2026-12-29"
     }

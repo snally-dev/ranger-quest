@@ -49,6 +49,7 @@ describe("field guide", () => {
       (g: typeof guide) => (g.adventures[0].park = "missing"),
       (g: typeof guide) => (g.adventures[0].historySource = "https://example.com"),
       (g: typeof guide) => (g.adventures[0].facts = g.adventures[0].facts.slice(0, 4)),
+      (g: typeof guide) => (g.adventures[0].facts[1] = g.adventures[0].facts[0]),
       (g: typeof guide) =>
         g.programs
           .filter((p) => p.adventure === g.adventures[0].id)
@@ -61,6 +62,19 @@ describe("field guide", () => {
       mutate(g);
       expect(() => parseGuide(g)).toThrow();
     }
+  });
+  it("keeps the printed trail distances and program-specific instructions in the guide", () => {
+    for (const [park, miles] of [["antietam", "1.8"], ["monocacy", "1.9"], ["blue-blazes", "0.6"]]) {
+      const svg = readFileSync("public/maps/" + park + "-map.svg", "utf8");
+      expect(svg).toContain(miles + " mi");
+      expect(svg).not.toMatch(/Provided trail rating|ft gain/);
+    }
+    const details = (id:string) => guide.programs.find(p=>p.id===id)!.details;
+    expect(details("prog-chesapeake")).toContain("nine for 8–9");
+    expect(details("prog-chesapeake")).not.toContain("patch");
+    expect(details("prog-greatfalls-jr")).toMatch(/both specially marked pages/);
+    expect(details("prog-shenandoah-jr")).toMatch(/virtual program/);
+    expect(guide.adventures.find(a=>a.park==="rocr")!.discover.join(" ")).not.toMatch(/Nature Center/);
   });
   it("ships every scene, sketch, and pair of collectible images", () => {
     for (const a of adventures) {

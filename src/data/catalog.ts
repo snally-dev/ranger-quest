@@ -113,6 +113,8 @@ export function parseGuide(raw: unknown) {
   }
   for (const a of g.adventures) {
     if (!!a.sketch !== !!a.sketchTitle) throw Error("Incomplete sketch for " + a.id);
+    if (new Set(a.facts.map((f) => f.text.toLowerCase())).size !== a.facts.length)
+      throw Error("Duplicate fact for " + a.id);
     if (
       !isNps(a.historySource) ||
       a.facts.some((fact) => !isOfficialSource(fact.source)) ||

@@ -68,8 +68,9 @@ export function CollectionPage({ official }: { official: boolean }) {
             ))}
           </div>
           <p>
-            New badges and patches toward the quest · {stats.badges} of {goals.badges}. Record an
-            award through a journal entry. The park illustrations are our own.
+            New badges and patches toward the quest · {stats.badges} of {goals.badges}. Record
+            awards in your journal. Only confirmed badge and patch types count toward the goal.
+            The park illustrations are our own.
           </p>
           <div
             className="collection-shelf-tools"

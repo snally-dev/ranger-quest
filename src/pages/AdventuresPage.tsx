@@ -109,9 +109,8 @@ export function AdventuresPage({
       <details className="paper-card panel other-programs">
         <summary>National and thematic NPS programs</summary>
         <p>
-          These official programs are separate from destination visits. The Night Explorer currently
-          offers a digital award, and the Chesapeake Bay booklet needs a fresh review before its
-          physical award can be confirmed.
+          Try these activities between park visits. They’re separate from the passport goals.
+          Check with the program before mailing a booklet.
         </p>
         <div className="supplemental-list">
           {guide.supplementalPrograms.map((program) => (

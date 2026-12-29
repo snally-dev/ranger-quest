@@ -170,7 +170,7 @@ export function AdventureDetailPage({ slug }: { slug: string }) {
                       {c.status !== "confirmed" && (
                         <p className="muted">
                           {c.status === "unknown"
-                            ? "Check availability with a ranger."
+                            ? "Availability unverified. Check with a ranger."
                             : "Availability · " + c.status}
                         </p>
                       )}

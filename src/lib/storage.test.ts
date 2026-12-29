@@ -107,11 +107,11 @@ it("counts a patch but excludes the accompanying certificate", () => {
   b.visits = [v];
   expect(progress(parseBackup(b)).badges).toBe(1);
 });
-it("keeps unverified physical award records out of the NPS badge goal", () => {
+it("keeps unverified physical awards in the book and counts the documented National Mall badge", () => {
   const b = emptyBook();
   for (const [adventure, item] of [
     ["adv-harpers-ferry", "harpers-jr-badge"],
-    ["adv-nama", "nama-jr-badge"],
+    ["adv-rock-creek", "rockcreek-adv-badge"],
     ["adv-eisenhower", "eise-jr-badge"],
   ]) {
     const v = newVisit(adventure);
@@ -121,6 +121,12 @@ it("keeps unverified physical award records out of the NPS badge goal", () => {
   const stats = progress(parseBackup(b));
   expect(stats.awards.size).toBe(3);
   expect(stats.badges).toBe(0);
+  const mall = newVisit("adv-nama");
+  mall.awards = [{item: "nama-jr-badge", type: "badge"}];
+  b.visits.push(mall);
+  const updated = progress(parseBackup(b));
+  expect(updated.awards.size).toBe(4);
+  expect(updated.badges).toBe(1);
 });
 it("preserves feelings, older missions and private fields across save and restore", () => {
   const b = emptyBook();
