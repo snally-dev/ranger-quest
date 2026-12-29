@@ -8,7 +8,7 @@ import {
 } from "lucide-react";
 import { findAdventure, poster } from "../data/catalog";
 import { IllustratedTrailMap } from "../components/IllustratedTrailMap";
-import { awardName } from "../components/Awards";
+import { awardName, types } from "../components/Awards";
 import { useRecords } from "../context/RecordsContext";
 export function Missing() {
   return (
@@ -150,19 +150,36 @@ export function AdventureDetailPage({ slug }: { slug: string }) {
           </section>
           <section className="paper-card panel">
             <h2>Collectibles</h2>
-            {a.items.map((c) => (
-              <p key={c.id}>
-                {stats.awards.has(c.id) ? "✓ " : ""}
-                {c.source ? (
-                  <a href={c.source} target="_blank" rel="noreferrer">
-                    {awardName(c)}
-                  </a>
-                ) : (
-                  awardName(c)
-                )}
-                {c.status !== "confirmed" ? " · availability " + c.status : ""}
-              </p>
-            ))}
+            <ul className="park-keepsakes">
+              {a.items.map((c) => {
+                const owned = stats.awards.get(c.id);
+                const Icon = types[owned?.type ?? (c.type === "choice" ? "badge" : c.type)];
+                const label = owned ? c.name + " " + owned.type : awardName(c);
+                return (
+                  <li key={c.id} className={c.type}>
+                    <Icon size={22} aria-hidden="true" />
+                    <div>
+                      {c.source ? (
+                        <a href={c.source} target="_blank" rel="noreferrer">
+                          {label} <ExternalLink size={14} />
+                        </a>
+                      ) : (
+                        <strong>{label}</strong>
+                      )}
+                      {owned && <span className="collected">✓ In my book</span>}
+                      {c.status !== "confirmed" && (
+                        <p className="muted">
+                          {c.status === "unknown"
+                            ? "Check availability with a ranger."
+                            : "Availability · " + c.status}
+                        </p>
+                      )}
+                      {c.details && <p>{c.details}</p>}
+                    </div>
+                  </li>
+                );
+              })}
+            </ul>
             <a className="textlink" href={"#record/" + a.id}>
               <NotebookPen /> Add a journal entry
             </a>

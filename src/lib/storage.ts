@@ -85,6 +85,14 @@ export const emptyBook = () =>
     previous: [],
   });
 export const createExport = (b: Book) => JSON.stringify(parseBackup(b), null, 2);
+// A second window may have saved since this one rendered. Never back up a
+// stale snapshot or silently substitute an empty book for lost storage.
+export function exportLatest(expected: string | null) {
+  const latest = loadRecords();
+  if (latest.blocked || (expected !== null && latest.raw === null))
+    throw Error("Cannot read the saved passport.");
+  return { text: createExport(latest.book), changed: latest.raw !== expected };
+}
 export function loadRecords() {
   let raw: string | null = null;
   try {

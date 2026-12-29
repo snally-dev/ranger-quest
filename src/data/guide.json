@@ -2432,7 +2432,7 @@
       "adventure": "adv-oxhi",
       "name": "Oxon Cove Park & Oxon Hill Farm Junior Ranger",
       "availability": "confirmed",
-      "details": "The NPS offers a Junior Ranger book designed for ages 6+ and a Lil’ Ranger book for ages 3–6. Return a completed book to a ranger. The NPS page explicitly describes a badge, patch and certificate; use one shared badge-or-patch collectible rather than duplicating age versions.",
+      "details": "Pick up a book at the Oxon Cove Park Visitor Center or ask the park to mail you one. Choose the Junior Ranger book for ages 6 and up or the Lil’ Ranger book for ages 3–6. Return your completed book to a ranger to earn a badge, a patch and a certificate.",
       "source": "https://www.nps.gov/oxhi/learn/kidsyouth/beajuniorranger.htm",
       "checked": "2026-12-29"
     },
@@ -2553,10 +2553,11 @@
       "id": "cato-stamp",
       "adventure": "adv-catoctin",
       "type": "stamp",
-      "name": "Passport cancellation",
+      "name": "Catoctin Passport cancellation",
       "status": "confirmed",
       "source": "https://www.nps.gov/cato/planyourvisit/cognitive-learning-disabilities.htm",
-      "checked": "2026-12-28"
+      "checked": "2026-12-29",
+      "details": "Look for the stamp station inside the visitor center on Park Central Road."
     },
     {
       "id": "anti-stamp",
@@ -2569,9 +2570,9 @@
       "id": "choh-stamp",
       "adventure": "adv-co-canal",
       "type": "stamp",
-      "name": "C&O Canal Passport cancellations",
+      "name": "C&O Canal Passport cancellation",
       "status": "confirmed",
-      "details": "NPS lists Georgetown, Great Falls Tavern, Brunswick, Williamsport and Cumberland visitor centers; not every cancellation is available at every stop.",
+      "details": "Try the visitor centers at Brunswick, Williamsport, Great Falls Tavern, Georgetown or Cumberland. The selection changes from stop to stop.",
       "source": "https://www.nps.gov/choh/planyourvisit/passport-stamps.htm",
       "checked": "2026-12-29"
     },
@@ -2579,9 +2580,9 @@
       "id": "hafe-stamp",
       "adventure": "adv-harpers-ferry",
       "type": "stamp",
-      "name": "Harpers Ferry NHP Passport cancellations",
+      "name": "Harpers Ferry Passport cancellation",
       "status": "confirmed",
-      "details": "Available at the Lower Town Bookshop; the NPS lists park, 75th anniversary, Junior Ranger, Appalachian Trail, C&O Canal, Potomac Heritage and Underground Railroad cancellations.",
+      "details": "Visit the Lower Town Bookshop. Ask about the Junior Ranger, 75th anniversary and trail designs, too. If the station is closed, contact the park to have a stamp mailed to you.",
       "source": "https://www.nps.gov/hafe/planyourvisit/passportstamps.htm",
       "checked": "2026-12-29"
     },
@@ -2617,9 +2618,9 @@
       "id": "rocr-stamp",
       "adventure": "adv-rock-creek",
       "type": "stamp",
-      "name": "Rock Creek Park Passport cancellations",
+      "name": "Rock Creek Passport cancellation",
       "status": "confirmed",
-      "details": "NPS lists distinct cancellations at the Nature Center (currently closed), Old Stone House and Peirce Mill. Ask at the operating desk for the exact stamp set and current access.",
+      "details": "Try Old Stone House or Peirce Mill when open. The Nature Center is closed for repairs. Each stop has a different selection.",
       "source": "https://www.nps.gov/rocr/planyourvisit/passportstamps.htm",
       "checked": "2026-12-29"
     },
@@ -2941,8 +2942,11 @@
       "id": "appa-passport-stamp",
       "adventure": "adv-appa",
       "type": "stamp",
-      "name": "Passport",
-      "status": "unknown"
+      "name": "Appalachian Trail national parks Passport cancellation",
+      "status": "confirmed",
+      "source": "https://appalachiantrail.org/experience/visit-us/harpers-ferry-visitor-center/",
+      "details": "At the Appalachian Trail Conservancy visitor center in Harpers Ferry, ask for the national scenic trail cancellation. There are also two designs for the separate Appalachian Trail Passport.",
+      "checked": "2026-12-29"
     },
     {
       "id": "cebe-jr-badge",
@@ -3010,9 +3014,9 @@
       "id": "gwmp-passport-stamp",
       "adventure": "adv-gwmp",
       "type": "stamp",
-      "name": "Parkway Passport cancellations (32 related stamps)",
+      "name": "Parkway Passport cancellation",
       "status": "confirmed",
-      "details": "Parkway Headquarters on weekdays; a selection also at Arlington House, Arlington National Cemetery Visitor Center, Clara Barton NHS, Glen Echo Park and Great Falls Park. Distinct site cancellations are not expanded into repetitive default records.",
+      "details": "The Parkway has 32 related designs. Try headquarters on weekdays or look for a selection at Arlington House, Arlington National Cemetery Visitor Center, Clara Barton, Glen Echo or Great Falls.",
       "source": "https://www.nps.gov/gwmp/planyourvisit/passport_stamps.htm",
       "checked": "2026-12-29"
     },
@@ -3091,7 +3095,7 @@
       "type": "stamp",
       "name": "President’s Park / White House Passport cancellation",
       "status": "confirmed",
-      "details": "Available at the White House Visitor Center information desk. A separate World War I Memorial cancellation is also available there.",
+      "details": "Ask at the White House Visitor Center information desk. You can get both designs there.",
       "source": "https://www.nps.gov/whho/learn/kidsyouth/index.htm",
       "checked": "2026-12-29"
     },
@@ -3216,9 +3220,10 @@
       "adventure": "adv-eisenhower",
       "type": "stamp",
       "status": "confirmed",
-      "name": "Eisenhower National Historic Site Passport cancellation",
+      "name": "Eisenhower Passport cancellation",
       "source": "https://www.nps.gov/articles/000/top-ten-tips-for-visiting-eisenhower-nhs.htm",
-      "checked": "2026-12-29"
+      "checked": "2026-12-29",
+      "details": "On house tour days, try the contact station by the home. You can also ask at the ranger desk in the Gettysburg National Military Park Museum and Visitor Center."
     },
     {
       "id": "whho-wwi-passport-stamp",
@@ -3226,7 +3231,7 @@
       "type": "stamp",
       "name": "World War I Memorial Passport cancellation",
       "status": "confirmed",
-      "details": "Available at the White House Visitor Center information desk.",
+      "details": "Look for the memorial design beside the President’s Park stamp at the White House Visitor Center information desk.",
       "source": "https://www.nps.gov/whho/learn/kidsyouth/index.htm",
       "checked": "2026-12-29"
     }

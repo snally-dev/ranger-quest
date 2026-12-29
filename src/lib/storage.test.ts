@@ -9,11 +9,33 @@ import {
   loadRecords,
   storageKey,
   createExport,
+  exportLatest,
   type Claim,
 } from "./storage";
 const badge: Claim = { item: "catoctin-jr-badge", type: "badge" };
 const angler: Claim = { ...badge, item: "angler-badge" };
 beforeEach(() => localStorage.clear());
+it("exports the newest saved passport even from a stale window without allowing stale writes", () => {
+  const first = saveRecords(emptyBook(), null);
+  const latest = { ...first.book, visits: [newVisit("adv-catoctin")] };
+  const saved = saveRecords(latest, first.raw);
+  for (const stale of [null, first.raw]) {
+    const result = exportLatest(stale);
+    expect(result.changed).toBe(true);
+    expect(parseBackup(JSON.parse(result.text))).toEqual(latest);
+    expect(() => saveRecords(first.book, stale)).toThrow(/Another window/);
+  }
+  expect(exportLatest(saved.raw).changed).toBe(false);
+  expect(localStorage.getItem(storageKey)).toBe(saved.raw);
+});
+it("does not download an empty replacement if saved records disappear or become unreadable", () => {
+  const { raw } = saveRecords(emptyBook(), null);
+  localStorage.removeItem(storageKey);
+  expect(() => exportLatest(raw)).toThrow();
+  localStorage.setItem(storageKey, "broken");
+  expect(() => exportLatest(raw)).toThrow();
+  expect(localStorage.getItem(storageKey)).toBe("broken");
+});
 it("counts multiple awards on one outing", () => {
   const b = emptyBook();
   const v = newVisit("adv-catoctin");

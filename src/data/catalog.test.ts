@@ -40,6 +40,9 @@ describe("field guide", () => {
       (g: typeof guide) => (g.programs[0].checked = ""),
       (g: typeof guide) => (g.programs[0].availability = "unknown"),
       (g: typeof guide) => (g.collectibles[0].adventure = "missing"),
+      (g: typeof guide) => delete g.collectibles.find((c) => c.id === "cato-stamp")!.details,
+      (g: typeof guide) =>
+        (g.collectibles.find((c) => c.id === "cato-stamp")!.source = "https://example.com"),
       (g: typeof guide) => (g.adventures[0].park = "missing"),
       (g: typeof guide) => (g.adventures[0].historySource = "https://example.com"),
       (g: typeof guide) => (g.adventures[0].facts = g.adventures[0].facts.slice(0, 4)),

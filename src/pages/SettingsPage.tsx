@@ -3,7 +3,7 @@ import { useState } from "react";
 import { Download } from "lucide-react";
 import { useRecords } from "../context/RecordsContext";
 import { adventures } from "../data/catalog";
-import { createExport, parseBackup, type Book } from "../lib/storage";
+import { exportLatest, parseBackup, type Book } from "../lib/storage";
 function download(text: string) {
   const url = URL.createObjectURL(new Blob([text], { type: "application/json" }));
   const a = document.createElement("a");
@@ -16,7 +16,23 @@ export function SettingsPage() {
   const { book, stats, commit, blocked, raw } = useRecords();
   const [backup, stage] = useState<Book>();
   const [message, say] = useState("");
+  const [exportMessage, reportExport] = useState("");
   const [saved, mark] = useState(false);
+  function exportPassport() {
+    try {
+      const latest = exportLatest(raw);
+      download(latest.text);
+      reportExport(
+        latest.changed
+          ? "This backup includes changes from another window. Reopen this window before editing."
+          : "",
+      );
+    } catch {
+      reportExport(
+        "Backup failed. Check browser storage and keep this window open to copy your notes.",
+      );
+    }
+  }
   return (
     <div className="record-page">
       <div className="eyebrow">Your device</div>
@@ -90,10 +106,11 @@ export function SettingsPage() {
         {blocked ? (
           raw && <button onClick={() => download(raw)}>Download unreadable data</button>
         ) : (
-          <button className="button" onClick={() => download(createExport(book))}>
+          <button className="button" onClick={exportPassport}>
             <Download /> Export JSON
           </button>
         )}
+        {exportMessage && <p role="alert">{exportMessage}</p>}
         <h3>Restore a backup</h3>
         <input
           aria-label="Choose JSON backup"
@@ -123,6 +140,7 @@ export function SettingsPage() {
                 className="button"
                 onClick={() => {
                   if (commit(backup, true)) {
+                    reportExport("");
                     stage(undefined);
                     say("Passport restored.");
                     mark(false);

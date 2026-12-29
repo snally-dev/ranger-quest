@@ -121,6 +121,12 @@ export function parseGuide(raw: unknown) {
   }
   for (const c of g.collectibles) {
     if (!!c.source !== !!c.checked) throw Error("Incomplete source " + c.id);
+    if (
+      c.type === "stamp" &&
+      c.status === "confirmed" &&
+      (!c.details || !c.source || !isOfficialSource(c.source))
+    )
+      throw Error("Missing stamp location or official source for " + c.id);
     if (c.type === "stamp" && !c.program && (c.status === "unknown" || c.source)) continue;
     const p = g.programs.find((p) => p.id === c.program && p.adventure === c.adventure);
     if (!p || (c.status === "confirmed" && p.availability !== "confirmed"))

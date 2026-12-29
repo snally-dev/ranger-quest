@@ -239,6 +239,39 @@ a:hover > .badge-image {
 .stamp svg {
   color: #245472;
 }
+.park-keepsakes {
+  margin: 8px 0 18px;
+  padding: 0;
+  list-style: none;
+}
+.park-keepsakes li {
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr);
+  gap: 12px;
+  padding: 14px 0;
+  border-bottom: 1px dashed var(--line);
+}
+.park-keepsakes p {
+  margin: 5px 0 0;
+  line-height: 1.5;
+}
+.park-keepsakes .collected {
+  display: block;
+  font-weight: 800;
+  color: var(--green);
+  font-size: 0.9rem;
+}
+.collection-shelf-tools {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  margin-top: 16px;
+}
+.collection-shelf-tools .chips {
+  margin: 0;
+}
 .award label {
   display: flex;
   align-items: center;

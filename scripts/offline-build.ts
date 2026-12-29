@@ -32,12 +32,17 @@ export function offlineBuild(): Plugin {
         .filter((path) => path !== "sw.js")
         .sort();
       const hash = createHash("sha256").update(template);
-      for (const file of files) hash.update(file).update(await readFile(join(output, file)));
+      const integrity: Record<string, string> = {};
+      for (const file of files) {
+        const bytes = await readFile(join(output, file));
+        integrity[file] = "sha256-" + createHash("sha256").update(bytes).digest("base64");
+        hash.update(file).update(integrity[file]);
+      }
 
       await writeFile(
         join(output, "sw.js"),
         `const BUILD_ID = ${JSON.stringify(hash.digest("hex").slice(0, 16))};\n` +
-          `const BUILD_FILES = ${JSON.stringify(files)};\n` +
+          `const BUILD_FILES = ${JSON.stringify(integrity)};\n` +
           template,
       );
     },

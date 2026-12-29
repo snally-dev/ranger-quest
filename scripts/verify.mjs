@@ -2,6 +2,9 @@ import { chromium, webkit } from "playwright-core";
 import assert from "node:assert/strict";
 import { readFileSync, readdirSync, mkdirSync } from "node:fs";
 const url = "http://localhost:4173/ranger-quest/";
+const guide = JSON.parse(readFileSync("src/data/guide.json", "utf8"));
+const placeCount = guide.adventures.length;
+const places = (n) => n + (n === 1 ? " place" : " places");
 const engine = process.env.BROWSER === "webkit" ? "webkit" : "chromium";
 const browser =
   engine === "webkit"
@@ -60,9 +63,29 @@ try {
     assert(cached.includes(url + (name ? name + "/" : "") + f.name), "Not cached " + f.name);
   }
   await context.setOffline(true);
+  // Losing even one launch file must clear readiness. Reconnect, repair the
+  // cache, then prove a cold offline launch works with the repaired copy.
+  await p.evaluate(async () => {
+    const key = (await caches.keys()).find((k) => k.startsWith("snally-ranger-quest-"));
+    const cache = await caches.open(key);
+    for (const path of ["index.html", "art/cato.webp"]) {
+      if (!(await cache.delete(new URL(path, location.href).href))) throw Error("Missing " + path);
+    }
+  });
+  await nav("Settings");
+  await p.getByText(/^Offline guide incomplete/).waitFor();
+  await context.setOffline(false);
+  await p.getByText(/^Ready offline/).waitFor({ timeout: 20000 });
+  await nav("Home");
+  await p.waitForSelector(".cover");
+  await context.setOffline(true);
   await p.reload();
   await p.waitForSelector("h1");
   await snap("phone");
+  const stale = await context.newPage();
+  await stale.goto(url + "#settings");
+  await stale.getByText(/^Ready offline/).waitFor();
+  await p.bringToFront();
   assert.equal(await p.getByText(/Next adventure|Park happenings/i).count(), 0);
   await nav("Adventures");
   await p.waitForSelector("article");
@@ -88,6 +111,15 @@ try {
   await p.reload();
   await p.getByText("Test memory", { exact: true }).waitFor();
   await snap("journal");
+  await stale.bringToFront();
+  const [fresh] = await Promise.all([
+    stale.waitForEvent("download"),
+    stale.getByRole("button", { name: "Export JSON" }).click(),
+  ]);
+  assert.equal(JSON.parse(readFileSync(await fresh.path())).visits[0].memory, "Test memory");
+  await stale.getByText(/changes from another window/).waitFor();
+  await stale.close();
+  await p.bringToFront();
   await nav("Collection");
   await click("Official awards");
   await p.getByText(/toward the quest · 1 of/).waitFor();
@@ -96,10 +128,11 @@ try {
   await p.getByText("1 place", { exact: true }).waitFor();
   assert.equal(await p.locator(".album.badges > a").count(), 1);
   await click("Still to discover");
-  await p.getByText("33 places", { exact: true }).waitFor();
-  assert.equal(await p.locator(".album.badges > a").count(), 33);
+  await p.getByText(places(placeCount - 1), { exact: true }).waitFor();
+  assert.equal(await p.locator(".album.badges > a").count(), placeCount - 1);
   await click("All places");
-  await p.getByText("34 places", { exact: true }).waitFor();
+  await p.getByText(places(placeCount), { exact: true }).waitFor();
+  assert.equal(await p.locator(".album.badges > a").count(), placeCount);
   await snap("collection");
   await nav("Settings");
   await p.getByText(/^Ready offline/).waitFor();
@@ -151,7 +184,6 @@ try {
   await p.locator("article").first().waitFor();
   assert.equal(await p.locator("article").count(), 1);
   await click("Clear filters");
-  const guide = JSON.parse(readFileSync("src/data/guide.json", "utf8"));
   assert.equal(await p.locator("article").count(), guide.adventures.length);
   for (const [width, height] of [
     [834, 1210],
@@ -174,6 +206,15 @@ try {
     await hero.waitFor();
     await hero.evaluate((img) => img.decode());
     await p.getByText("A little history", { exact: true }).waitFor();
+    for (const item of guide.collectibles.filter(
+      (c) => c.adventure === adventure.id && c.details,
+    )) {
+      await p.locator(".park-keepsakes").getByText(item.details, { exact: true }).waitFor();
+    }
+    if (adventure.id === "adv-co-canal") {
+      await p.locator(".park-keepsakes").scrollIntoViewIfNeeded();
+      await snap("stamp-locations");
+    }
     const disclosures = p.locator(".story details");
     assert.equal(await disclosures.count(), 6, "Field-guide sections " + adventure.id);
     await disclosures.nth(0).locator("summary").click();
@@ -188,7 +229,7 @@ try {
   console.log(
     "Offline checks passed for " +
       cached.length +
-      " resources, solo entry, award, reload, backup/restore and navigation.",
+      " resources, cache repair, solo entry, award, reload, multi-window backup/restore and navigation.",
   );
 } finally {
   await browser.close();

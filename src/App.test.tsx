@@ -13,10 +13,13 @@ function open(hash: string) {
   );
 }
 afterEach(() => {
+  vi.restoreAllMocks();
   cleanup();
   localStorage.clear();
 });
 it("renders the five navigation links and an undated passport", () => {
+  // Keep the rotating historical fact deterministic for the full-page copy check.
+  vi.spyOn(Math, "random").mockReturnValue(0);
   open("home");
   expect(screen.getByRole("navigation").querySelectorAll("a")).toHaveLength(5);
   expect(document.body.textContent).not.toMatch(
@@ -43,6 +46,15 @@ it("filters bonus trips and searches by park", () => {
   fireEvent.click(screen.getByRole("button", { name: "Bonus" }));
   fireEvent.change(screen.getByRole("searchbox"), { target: { value: "Monocacy" } });
   expect(screen.getAllByRole("article")).toHaveLength(1);
+});
+it("describes all three Oxon Cove awards and shows where to get a stamp offline", () => {
+  open("adventure/adv-oxhi");
+  expect(screen.getByText(/earn a badge, a patch and a certificate/)).toBeVisible();
+  for (const type of ["badge", "patch", "certificate"])
+    expect(screen.getByText("Junior Ranger " + type)).toBeVisible();
+  cleanup();
+  open("adventure/adv-co-canal");
+  expect(screen.getByText(/Try the visitor centers at Brunswick, Williamsport/)).toBeVisible();
 });
 it("never clobbers unreadable data through an ordinary save", () => {
   localStorage.setItem(storageKey, "broken");

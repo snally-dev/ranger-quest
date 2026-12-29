@@ -35,6 +35,13 @@ export default defineConfig(() => ({
     outDir: "dist",
     sourcemap: false,
     target: ["es2020", "safari15.4"],
+    rolldownOptions: {
+      output: {
+        codeSplitting: {
+          groups: [{ name: "field-guide", test: /\/src\/data\/guide\.json$/ }],
+        },
+      },
+    },
   },
   test: {
     include: ["src/**/*.test.{ts,tsx}"],
