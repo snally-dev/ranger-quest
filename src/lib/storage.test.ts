@@ -122,7 +122,7 @@ it("keeps unverified physical awards in the book and counts the documented Natio
   expect(stats.awards.size).toBe(3);
   expect(stats.badges).toBe(0);
   const mall = newVisit("adv-nama");
-  mall.awards = [{item: "nama-jr-badge", type: "badge"}];
+  mall.awards = [{ item: "nama-jr-badge", type: "badge" }];
   b.visits.push(mall);
   const updated = progress(parseBackup(b));
   expect(updated.awards.size).toBe(4);
